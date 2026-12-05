@@ -51,6 +51,18 @@ The article supplements contain the input arrays, fitted models, search and timi
 
 Install the requirements in `S4/requirements-replay.txt` for the S3 and S4 commands. Archive digests are in [evidence.sha256](evidence.sha256). S1 and S2 also contain the original search records. The [extraction notes](src/verification/REFERENCE.md) explain how to replay the original software and compare it with the reference calculation.
 
+## Reproduce the revised Cloth3 figure and the affine radius check
+
+Table 3 reports all candidate evaluations with the original PyTorch extractor, including the two gradient controls. The reference replay above checks the retained pairs. Figure 2 uses the reference margins for Cloth3. To redraw its RGB crops and four bars, use S1 and S2 extracted into one directory. For the CIFAR-10 check, pass the extracted S4 directory containing `source/` and `results/`.
+
+```sh
+python -m pip install reportlab
+python reproduce/figure_cloth3.py /path/to/extracted/S1-and-S2 --output Figure_2.pdf
+python reproduce/affine_radius.py /path/to/extracted/S4
+```
+
+The radius check keeps the selected images and target cell fixed. At radii 0.0005, 0.001 and 0.002 it certifies 28, 25 and 7 of the 48 disjoint affine pairs, and 11, 8 and 1 of the 30 overlapping affine pairs. The S4 replay requirements cover this check.
+
 ## Data sources
 
 The article and the supplement READMEs identify the original providers of the photographs and pretrained weights. Their terms apply to those materials.
