@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these programs, please cite this software and identify the revision you used."
+type: software
+title: "Paired-Image Certificates for Moment Attribution"
+authors:
+  - family-names: Zeglazi
+    given-names: Oussama
+  - family-names: Rziza
+    given-names: Mohammed
+abstract: >-
+  Code for constructing matched image pairs and verifying the dependence of a
+  classifier decision on a fourth-order measurement, with experiments on
+  wavelet galleries, native RGB images and learned filter responses.
+repository-code: "https://github.com/ZEGLAZI/paired-image-moment-certificates"
+url: "https://github.com/ZEGLAZI/paired-image-moment-certificates"
+keywords:
+  - computer vision
+  - moment attribution
+  - higher-order image statistics
+  - image classification
+  - decision verification
+  - reproducibility
