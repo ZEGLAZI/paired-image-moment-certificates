@@ -1,0 +1,47 @@
+[
+  {
+    "file": "S1-S4-derived-tables.zip",
+    "bytes": 4643936,
+    "sha256": "e5e744c80dc78d12009f3758d83dc402fddca5f9c3601c75065cf1925aab360e"
+  },
+  {
+    "file": "S5-confirmation.zip",
+    "bytes": 660681,
+    "sha256": "af1ea5b26ed8d8f18558024b1167a49dff0a3fecc8933be15691a0972ff1ddec"
+  },
+  {
+    "file": "S5-discovery.zip",
+    "bytes": 1378933,
+    "sha256": "8bdd85abd02aa42e572737956c71d10b7bf88e1d13e2b3a1116f176b45cc1e2e"
+  },
+  {
+    "file": "S5-external.zip",
+    "bytes": 1102167,
+    "sha256": "11f5968ccf946637d816cf0fbede8ed80556ca1baf5b553642f7b7f5423de0ca"
+  },
+  {
+    "file": "S5-measurements.zip",
+    "bytes": 4173564,
+    "sha256": "7cdce3ec36aea4ef3d06781f6559adeb68c922043807e1d29eee3e06a0655231"
+  },
+  {
+    "file": "S6-confirmation.zip",
+    "bytes": 4494286,
+    "sha256": "6e0bafd8d6a0b6fb7ea9486670f23dbbbb59cc4f8c3ae9f99c6b7dbe1ae2d3a2"
+  },
+  {
+    "file": "S6-external-classes-0-4.zip",
+    "bytes": 4455245,
+    "sha256": "178ea7e613af0156ae6fee23e04e75fe21701cd31283cc3a9029baf059c71ab0"
+  },
+  {
+    "file": "S6-external-classes-5-9.zip",
+    "bytes": 4431167,
+    "sha256": "fffc3fbb73039f061ea8893ea123f7c9a6739d4ddc2fbf745d10612286c6b968"
+  },
+  {
+    "file": "S6-summary.zip",
+    "bytes": 68477,
+    "sha256": "d4fcca46b05220e4289959e65f8fdda27e6ffca5459d8437ebdc0065ee43607e"
+  }
+]

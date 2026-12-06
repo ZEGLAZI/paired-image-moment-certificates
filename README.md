@@ -4,9 +4,24 @@ Oussama Zeglazi and Mohammed Rziza
 
 Matched RGB pairs isolate a regional fourth-moment ratio in a specified classifier. Permutation families and finite grids of RGB edits address a second question. Can polynomial class scores on all the pixels reproduce the observed decisions? The code verifies the sharp cubic agreement bound and the exclusions obtained on two pretrained ResNets and CifarNet.
 
+## Verify the published measurements from GitHub
+
+The [public dataset](data/README.md) contains the derived S1–S4 tables and the complete S5 and S6 decision grids, held-out predictions and integer proofs. From a Git checkout with Python 3.12, the following commands reproduce the sharp bound, the compact exclusions and the two-panel bootstrap directly from the public files.
+
+~~~sh
+python -m pip install numpy==2.3.5
+python reproduce/prepare_evidence.py measured
+python src/S5/verify_degree.py measured/S5/results
+python src/S6/verify_proofs.py data/compact_proofs.json
+python src/S6/verify_audit.py src/S5 measured/S6/results
+python reproduce/check_audit_bootstrap.py measured/S6/results
+~~~
+
+The journal supplements also include the original study materials needed for image-level and frozen-model replays. The instructions below give those file names and commands.
+
 ## Get the evidence
 
-The six ZIP files are separate supplementary items prepared for review with the manuscript. This repository provides the source code and a [SHA-256 manifest for all six files](evidence.sha256). The manuscript PDF contains the text and figures. The numerical arrays and supporting photographs are in the supplementary ZIP files.
+The six ZIP files are separate supplementary items prepared for review with the manuscript. This repository provides the source code and a [SHA-256 manifest for all six files](evidence.sha256). The manuscript PDF contains the text and figures. The supplementary ZIP files contain the full evidence for the article, including the image-level checks.
 
 | Item | Version | Supplementary filename | Article results |
 | --- | --- | --- | --- |
