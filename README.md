@@ -2,86 +2,69 @@
 
 Oussama Zeglazi and Mohammed Rziza
 
-Matched RGB pairs isolate a regional fourth-moment ratio in a specified classifier. Permutation families and finite grids of RGB edits address a second question. Can polynomial class scores on all the pixels reproduce the observed decisions? The code verifies the sharp cubic agreement bound and the exclusions obtained on two pretrained ResNets and CifarNet.
+The [CVIU experimental release](https://github.com/ZEGLAZI/paired-image-moment-certificates/releases/tag/cviu-v1.19) contains the eight original study archives (S1–S8). They include the image pairs, fitted galleries, held-out predictions, integer proofs, candidate records and study-specific replay programs. Each ZIP can be downloaded separately under **Assets**. The source corresponding to this release is available under the tag `cviu-v1.19`.
 
-## Verify the published measurements from GitHub
+## Reproduce the 11 manuscript tables
 
-The [public dataset](data/README.md) contains the derived S1–S4 tables and the complete S5 and S6 decision grids, held-out predictions and integer proofs. From a Git checkout with Python 3.12, the following commands reproduce the sharp bound, the compact exclusions and the two-panel bootstrap directly from the public files.
+Use Python 3.12. Download and unpack the [source at the article tag](https://github.com/ZEGLAZI/paired-image-moment-certificates/archive/refs/tags/cviu-v1.19.zip), or check out that tag with Git. Run these commands from the directory containing this README.
 
 ~~~sh
-python -m pip install numpy==2.3.5
-python reproduce/prepare_evidence.py measured
-python src/S5/verify_degree.py measured/S5/results
-python src/S6/verify_proofs.py data/compact_proofs.json
-python src/S6/verify_audit.py src/S5 measured/S6/results
-python reproduce/check_audit_bootstrap.py measured/S6/results
+python -m pip install numpy==2.3.5 pandas==2.2.3
+python reproduce/article_tables.py
 ~~~
 
-The journal supplements also include the original study materials needed for image-level and frozen-model replays. The instructions below give those file names and commands.
+The second command downloads the necessary archives into `archives/` (about 411 MB in total), verifies [their digests](reproduce/article_archives.sha256) and reads the records directly from the ZIPs. It prints a labelled row for each result and compares every numeric entry with the [values transcribed from the manuscript](reproduce/article_values.json). A complete run ends with `Verified 11 manuscript table(s).` A mismatch raises an error.
 
-## Get the evidence
+For one table, append its identifier, for example `python reproduce/article_tables.py --table 5` or `--table C.1`. Only the corresponding files are fetched. If you have already downloaded the ZIPs, use `python reproduce/article_tables.py --archives /path/to/archives` to run offline.
 
-The six ZIP files are separate supplementary items prepared for review with the manuscript. This repository provides the source code and a [SHA-256 manifest for all six files](evidence.sha256). The manuscript PDF contains the text and figures. The supplementary ZIP files contain the full evidence for the article, including the image-level checks.
+| Table | Study | Inputs and calculation |
+| --- | --- | --- |
+| 1 | S7 | Pool each candidate's switch, match and robust flags by source. Count candidates before classifier screening. Calculate median CPU times from one recorded generation and scoring pass per source. |
+| 2 | S4 | For each destination, count matching measurements, the same ordered winners and jointly robust pairs among the 30 selected source pairs. |
+| 3 | S5 | Align the two ResNet records by source ID and count exact degree-four classifications and their intersection under the shared screen. |
+| 4 | S6 | Compare the network and cubic predictions on 128 held-out edits per eligible source. Rank and select 40 external or 20 confirmation sources for each rule. |
+| 5 | S1, S2, S8 | Match the 5,968 recipes to the reference decisions. Pool by material or specimen. Recalculate the historical column from the original trial logs. |
+| 6 | S3 | Count correct-to-error pairs, crossed targets, certified physical pairs and distinct specimens from the specimen records and pair–target decisions. |
+| 7 | S4 | Join the small NORB pairs to their tested targets by physical identity, pose and lighting pair. Pool the swap, two-donor and six-donor outcomes. |
+| B.1 | S1 | Count switches and certificates on the same 26 retained pairs under five RGB encodings. |
+| B.2 | S1, S2 | Sum the recorded endpoint, two-light boundary and gain-sweep outcomes for the five acquisition conditions. |
+| B.3 | S1 | Read individual identifications, initial stopping decisions and per-query minimum costs. Form the union of the two control rules. |
+| C.1 | S1 | Compare archived historical and reference winners, including the original order of the two labels, for each platform and encoding. |
 
-| Item | Version | Supplementary filename | Article results |
-| --- | --- | --- | --- |
-| S1 | 1.5.2 | `S1_verification_and_KTH.zip` | Wavelet verification, gallery parameters, KTH pairs, historical searches and controls |
-| S2 | 1.1 | `S2_Drexel_image_evidence.zip` | Drexel pairs, historical search in Table 5, Figure 4 and archived CPU timings in Figure B.1 |
-| S3 | 1.1 | `S3_photographed_pairs.zip` | Recorded-exposure pairs and prototype transfer in Table 6, repeated-exposure checks |
-| S4 | 1.1.2 | `S4_native_RGB_and_learned_features.zip` | Native RGB pairs in Figure 1 and Table 1, transfer in Table 2 and lighting tests in Table 7 |
-| S5 | 1.0 | `S5_decision_degree_and_fidelity.zip` | Theorem 2, dense ResNet grids in Table 3, Figure 2 and held-out cubic/quartic comparison |
-| S6 | 1.0 | `S6_independent_audit_and_compact_proofs.zip` | CifarNet audit in Table 4, five-image exclusion in Figure 3 and compact proofs for all three networks |
+These commands reproduce the tables from the deposited measurements. A CPU timing in Table 1 is the median of the measured times on the original machine. Re-running generation on another machine produces a new timing measurement.
 
-Save all six files with these names in a directory called `supplements`. Run the following commands from the repository root with Python 3.12. The first command verifies every archive before extracting any files. It places S1–S3 in a common directory and S4, S5 and S6 in separate subdirectories of `evidence`.
+## Check the proofs, margins and image measurements
+
+After running the table command, extract the eight verified archives once into an empty directory.
 
 ~~~sh
-python reproduce/unpack_supplements.py supplements evidence
-python -m pip install numpy==2.3.5
+python reproduce/unpack_supplements.py archives evidence --all
 ~~~
 
-## Check the theorem, CNN exclusions and audit offline
-
-The following checks use NumPy and the archived evidence. They can be run without network access after extraction and installation.
+S1, S2 and S3 share the root of `evidence/`. The remaining studies are in `evidence/S4/` through `evidence/S8/`. These commands start from the repository root.
 
 ~~~sh
-python src/S5/verify_degree.py evidence/S5/results
-python src/S6/verify_proofs.py evidence/S6/results/compact_proofs.json
-python src/S6/verify_audit.py src/S5 evidence/S6/results
+python evidence/S5/verify_degree.py evidence/S5/results
+python evidence/S6/verify_proofs.py evidence/S6/results/compact_proofs.json
+python evidence/S6/verify_audit.py evidence/S5 evidence/S6/results
 python reproduce/check_audit_bootstrap.py evidence/S6/results
-python src/S6/analyze_audit.py evidence/S6/results
+python evidence/S7/code/verify_tables.py --root evidence/S7
+python evidence/S8/verify_revision.py
 ~~~
 
-* **Theorem 2 and Table 3.** The verifier traverses the supplied 890-node integer proof. Its optima are 7/8 with half the weight on each family and 33/36 with equal image weights. It also checks the archived polynomial scores and integer exclusions on the dense ResNet grids. Both networks use the ResNet-20 screening rule.
-* **Compact verification.** The 34 model–source cases use 1,023 support variants drawn from 19,050 full-grid variants. The compact check establishes the cubic lower bounds on the observed labels. Quartic agreement is checked on the complete grids by the S5 and S6 verifiers. Instructions for re-evaluating the networks on the support pixels are in [S6](src/S6/README.md).
-* **Table 4.** Each eligible photograph has 128 held-out network decisions, including photographs outside the original top-ranked sets. `results/external/summary.csv` and `results/confirmation/summary.csv` inside S6 index the per-source NPZ files. The audit inspects 40 of 397 eligible external photographs and 20 of 200 eligible confirmation photographs. The bootstrap check independently rebuilds each source's held-out error count and the paired 95% percentile intervals over 5,000 category-stratified draws per panel. The interval for the external gain over cross-validation alone includes zero. The binary change-of-class screen requires fewer upstream network queries.
+The S5 verifier traverses the 890-node proof of the sharp cubic agreement bound and checks the dense ResNet grids. S6 verifies the 34 compact cubic exclusions and the eligible-source held-out predictions. The bootstrap check rebuilds the two paired intervals from the eligible source panels. S7 also checks the alternative candidate budgets and the comparison with the frozen S4 classifiers. The S8 verifier checks the six original-test accuracies against per-image predictions.
 
-For the full inference pipeline from native pixels, use the [S5 instructions](src/S5/README.md) and [S6 instructions](src/S6/README.md). These identify the original images, model checkpoints, environments and commands.
-
-## Reproduce the image and gallery results
+For the wavelet scores, the following commands recalculate the all-rival tests for both descriptors of every logged candidate and re-extract the original retained image pairs. The [reference instructions](src/verification/REFERENCE.md) specify the extraction environment and filter data.
 
 ~~~sh
 python -m pip install -r evidence/verification/requirements-reference.txt
 python -m pip install --no-deps pytorch-wavelets==1.3.0
-python -m pip install -r evidence/S4/requirements-replay.txt
-python evidence/check_tables.py
-python evidence/photographs/replay.py --workers 2
-python evidence/S4/replay.py
+python evidence/S8/verify_revision.py --margins evidence
 python src/verification/reextract_cases.py --evidence evidence --out reproduced/reference
 ~~~
 
-`check_tables.py` checks the historical records, including the two gradient controls in Table 5. The reference extractor checks the retained pairs, including unsuccessful encodings. It recovers the ordered winners for all 17 Drexel and nine KTH fine-grid pairs. On the symmetric 16-bit encoding, 16 pairs pass with the reference arithmetic and ten with the historical Linux extraction. Table C.1 gives the comparison. The [reference instructions](src/verification/REFERENCE.md) include a self-check and reconstruction of the KTH images from the provider's source photographs. The [S4 instructions](src/S4/README.md) cover CIFAR-10 and small NORB.
+For a replay from photographs or new network inference, follow the README inside the corresponding archive. S7 includes the 200 source images and fitted classifiers for all three native constructions. S8 stores the dyadic recipes, direction fields, endpoint descriptors and digests. Its README identifies the original Drexel and KTH exposures used for pixel reconstruction. [S5](src/S5/README.md) and [S6](src/S6/README.md) specify the pretrained checkpoints, input sources and inference commands.
 
-## Regenerate the edited-image figures
+## Derived data and figure scripts
 
-Install the S5 replay requirements and prepare the original inputs as described in S5. Run the following from the repository root. The filenames below follow the figure numbers in the manuscript.
-
-~~~sh
-python -m pip install -r src/S5/requirements.txt
-python src/S5/get_inputs.py inputs
-python src/S5/plot_case.py inputs evidence/S5/results Figure_2.pdf
-python src/S6/plot_five.py src/S5 inputs evidence/S6/results Figure_3.pdf
-python reproduce/figure_cloth3.py evidence --output Figure_4.pdf
-python reproduce/affine_radius.py evidence/S4
-~~~
-
-Figure 2 shows the external ResNet-20 example. Figure 3 shows five CifarNet decisions along a line. Figure 4 uses the archived Cloth3 images and reference margins. Figure 5 shows the measured KTH cotton pair. The affine-radius script keeps the native pairs fixed at each tested radius.
+The smaller [derived dataset](data/README.md) is available directly in the repository for the degree and audit checks. Its nine compressed files can be expanded with `python reproduce/prepare_evidence.py measured`. The two network examples use the [ResNet figure program](src/S5/plot_case.py) and the [five-variant CifarNet program](src/S6/plot_five.py). The [Cloth3 program](reproduce/figure_cloth3.py) draws the retained wavelet pair and its margins. The [affine-radius calculation](reproduce/affine_radius.py) keeps the native pairs fixed at each tested radius.
