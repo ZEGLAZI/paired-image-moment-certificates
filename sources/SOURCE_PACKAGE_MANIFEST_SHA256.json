@@ -1,426 +1,351 @@
 {
-  "version": "2026-12-09-public-scientific-sources",
-  "scope": "Public scientific source payload; submission correspondence and administrative documents omitted. Both manifest files excluded from this JSON to avoid circular hashing.",
-  "files": [
-    {
-      "path": "README.md",
-      "bytes": 4533,
-      "sha256": "d0a1c588a3eb37f3ae144e4b6c82c1067166be68caf7df496b61848f0ef192f7"
-    },
-    {
-      "path": "build.py",
-      "bytes": 2205,
-      "sha256": "31191d7ab37bc8464207f4198aa81c8ea59d4091baf886e2ab027c9780e8c99e"
-    },
-    {
-      "path": "caption-elsarticle.sto",
-      "bytes": 1752,
-      "sha256": "763f74ad990a9bd968d5837683e345d4ea1d35acb1f5e2cd4c915941a9c6b937"
-    },
-    {
-      "path": "caption.sty",
-      "bytes": 56128,
-      "sha256": "94b3a07d83bfdc9171d3fcb5ea510e6a9ce01ff9bebac37a1dc066e55f6ad48f"
-    },
-    {
-      "path": "caption3.sty",
-      "bytes": 72619,
-      "sha256": "73f00aabd0be454c9e552841856c573e096ef42d032fe9fd1801763b1b37bea5"
-    },
-    {
-      "path": "elsarticle.cls",
-      "bytes": 45215,
-      "sha256": "40af0200a8ad6777126f93bf7be6ab3046fa7c3ef1073307f0809703602e59da"
-    },
-    {
-      "path": "figures/Figure_1.pdf",
-      "bytes": 220082,
-      "sha256": "fb534e261cb661b8920b702edea7fb259b8e86f99fe85ce75cae279d1fd4aee5"
-    },
-    {
-      "path": "figures/Figure_2.pdf",
-      "bytes": 108795,
-      "sha256": "58ec85c6da97f13df0f30562d578e29287eb58cb4a83dcb294adf0543f85ba0a"
-    },
-    {
-      "path": "figures/Figure_3.pdf",
-      "bytes": 115807,
-      "sha256": "bd77b580b2060c65ec0e71d160bfde8323a7850b023a8cb900a5a53e84fb0f50"
-    },
-    {
-      "path": "figures/Figure_4.pdf",
-      "bytes": 13995,
-      "sha256": "2927451008a510e837bc712adfc39ef14ad5eb5667e7a71f3cc947be2bb1e4e8"
-    },
-    {
-      "path": "figures/Figure_degree.pdf",
-      "bytes": 17544,
-      "sha256": "323ca4453cfa67aa8e337f36bf7cd63e0cca56507b7ed86d98d4ee77364597ef"
-    },
-    {
-      "path": "figures/Figure_five.pdf",
-      "bytes": 32380,
-      "sha256": "9b5876b4bf5ad82826b83af728496a81ba9f8e2892395b4288f7a26981a45541"
-    },
-    {
-      "path": "figures/PEDAGOGICAL_ASSETS_README.md",
-      "bytes": 5640,
-      "sha256": "e7d4afb00c20adbf571e7038eb6eeaf74fa0063efedfac8b020613255dfafb78"
-    },
-    {
-      "path": "figures/construction_framework.pdf",
-      "bytes": 81788,
-      "sha256": "4a20dbf9b02a2e92d93d75ee743d86cc3238378b56ad62cfa3ed17e8010ad5c8"
-    },
-    {
-      "path": "figures/construction_witnesses.pdf",
-      "bytes": 123205,
-      "sha256": "83459bc4c32a649a4b36e27057ba4f226b7f5a65ce17cb6baaf3f08ac14b1e60"
-    },
-    {
-      "path": "figures/frozen_validation.pdf",
-      "bytes": 45858,
-      "sha256": "fc810d79c88719ad3f6627c54a2a39ae94d4a77c2a2fede491c3e13e66ac1223"
-    },
-    {
-      "path": "figures/frozen_validation_sse.pdf",
-      "bytes": 46201,
-      "sha256": "b67cccc0047704343a28e14b38c28c88ac20c10d72455124a45db307c79d3def"
-    },
-    {
-      "path": "figures/geometric_separation.pdf",
-      "bytes": 35250,
-      "sha256": "2a5743c45243ceac8b2c141dacd41b71e418248a48c246efe83dbb5d86586d6e"
-    },
-    {
-      "path": "figures/native_intervention_overview.pdf",
-      "bytes": 420089,
-      "sha256": "86f151380b103cc07b1201ed518bff267983eb2dc31bc65e1efa07365abca37f"
-    },
-    {
-      "path": "figures/pedagogical_figure_receipt.json",
-      "bytes": 16857,
-      "sha256": "69f93a16d3b8592cc5cc4b46d9566cd134e4b2cec4dd384f7952728cb407be74"
-    },
-    {
-      "path": "figures/pedagogical_visual_review.json",
-      "bytes": 2093,
-      "sha256": "b3b20eeeba846e0c333d6f77aeec95650694f22d749c54955ce26c234ae1100a"
-    },
-    {
-      "path": "figures/pedagogy_inputs/Figure_1_inherited.pdf",
-      "bytes": 220082,
-      "sha256": "fb534e261cb661b8920b702edea7fb259b8e86f99fe85ce75cae279d1fd4aee5"
-    },
-    {
-      "path": "figures/pedagogy_inputs/figure1_annotations.json",
-      "bytes": 411,
-      "sha256": "80e9ebd8502c8b8bd4237d978ce350f0da4d088073d6c881dc0480ade7f29882"
-    },
-    {
-      "path": "figures/pedagogy_inputs/input_manifest.json",
-      "bytes": 3427,
-      "sha256": "9e63b57306df79c1151e196a2d0cad006ca90f559e8d7ebd3d969785a633b06c"
-    },
-    {
-      "path": "figures/pedagogy_inputs/native_figures_original_receipt.json",
-      "bytes": 13395,
-      "sha256": "e251168805559ce04bbbf520f8ff9b82192e2a41d2a2b98ca6476f436c97708f"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase5/pgd_tuning20/t0.0025_s0.25/witnesses.npz",
-      "bytes": 102045,
-      "sha256": "01db8e440c7ec601da157d41d348bafbdab9bf23bb4d20faad0ca625aca5be46"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase5/pilot20_panel.npz",
-      "bytes": 57363,
-      "sha256": "3a78fd3f3f90c89d7255714e11329810df77bac3cb3bfb651798c83b450ced60"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase7/budgeted_exact_axis_paths35/cap_40000/source_651_frontiers.npz",
-      "bytes": 105974,
-      "sha256": "73d468c625165c52e204296527f20742dd65e43b15ad89ce91dc008b9eb2a7ec"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase7/fresh_validation/analysis/coverage_by_source.csv",
-      "bytes": 7931,
-      "sha256": "f44497a50d70d52dfb7495db4c15c439f444fb719892771a58ccfce77e58e82a"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase7/fresh_validation/analysis/results_summary.json",
-      "bytes": 28621,
-      "sha256": "3aaab53f5e3c51134cf4661f5509ac4f9959f7ed2c20e128c004e9a18b13c54b"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase7/global_budget40000_source651/frontiers.npz",
-      "bytes": 425729,
-      "sha256": "ffbaf0243e9abfb5a98a08f05a12c289adf07fa1d799f8e4e15c29bd27dc175e"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase7/math_real_bank_separation/certificate.json",
-      "bytes": 6023,
-      "sha256": "894ec683e6b94bd43df827d729dc05da1b9b3b9cbfe8356f4727dddddecd31ca"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase7/math_real_bank_separation/native_image_pair.npz",
-      "bytes": 9888,
-      "sha256": "ec4d009d78336024a85d1941fff3076468afd8063093c2ea090895ceb0f89aa3"
-    },
-    {
-      "path": "figures/pedagogy_inputs/phase7/math_real_witness_audit.json",
-      "bytes": 15222,
-      "sha256": "e58c1df8339f3d7e8202f651de771da7ad034e36c9ca3b0c3ab3c2a31755b522"
-    },
-    {
-      "path": "figures/photographic_witnesses.pdf",
-      "bytes": 40503,
-      "sha256": "f40b611111b6c2f5902f7b490920d97f6cdd0000103c9f6ad40add3c7e131c8b"
-    },
-    {
-      "path": "fontspec-xetex.sty",
-      "bytes": 162076,
-      "sha256": "7d9dbc9c795bcfe13930a88fc0d6066f064eea04fb1006c6ded73d54c863e12b"
-    },
-    {
-      "path": "fontspec.cfg",
-      "bytes": 1157,
-      "sha256": "7e2fd6735b97fc8cbd2866fa257bb48abd1d2a99bdde93af1ab594535dba53ac"
-    },
-    {
-      "path": "fontspec.sty",
-      "bytes": 1656,
-      "sha256": "a13fef368454be939bc947e688700508adbf75b2b3d3dbe9730521808945fe7e"
-    },
-    {
-      "path": "main.tex",
-      "bytes": 4762,
-      "sha256": "276769acf836b3b5ee66b9caadf0869c5ed24a10267433d5d29fa794e48e40b9"
-    },
-    {
-      "path": "natural_context_bib_additions.bib",
-      "bytes": 1563,
-      "sha256": "640145f2b74160fa80609f53fcfc42f21463aa3ba96fc4796ec03133f7be9242"
-    },
-    {
-      "path": "references_main.tex",
-      "bytes": 9200,
-      "sha256": "ce350218ded0b200328e555b44ae0e47a7321f18a5b3acd1d8b6990962f7e994"
-    },
-    {
-      "path": "references_supplement.tex",
-      "bytes": 8284,
-      "sha256": "f55144b0d7f9ce043d434a5fe2cb81bb39661701923565a31669d11df0ab2e71"
-    },
-    {
-      "path": "reproduce/affine_radius.py",
-      "bytes": 3642,
-      "sha256": "c230206bf87aebd784955c19e95a664a26a846eccb4849fbf49fb412249f33d6"
-    },
-    {
-      "path": "reproduce/figure_cloth3.py",
-      "bytes": 5498,
-      "sha256": "2d00096b1f1aee6a71cef86f98b750c65ed0dea0fa63ff49a75c840f901dcdb8"
-    },
-    {
-      "path": "reproduce/improve_supplement_figures.py",
-      "bytes": 8087,
-      "sha256": "334975d7d2594e2c3024a268b4eddf94ff2cc92e0062b82f989e815066da3bd3"
-    },
-    {
-      "path": "reproduce/make_native_figures.py",
-      "bytes": 15336,
-      "sha256": "7256b276b612d5df5af12aaee86b8e35b02ccbb797b80900dbdf5d36bd6b1eba"
-    },
-    {
-      "path": "reproduce/make_pedagogical_figures.py",
-      "bytes": 26998,
-      "sha256": "eb1c9df5595e8fc0070a1c96869faa2b4a19ea83bf001c1751a75094cbcfbefc"
-    },
-    {
-      "path": "reproduce/native_figures_original_receipt.json",
-      "bytes": 13395,
-      "sha256": "e251168805559ce04bbbf520f8ff9b82192e2a41d2a2b98ca6476f436c97708f"
-    },
-    {
-      "path": "reproduce/original_sources/reproduce/figure_cloth3.py",
-      "bytes": 5498,
-      "sha256": "2d00096b1f1aee6a71cef86f98b750c65ed0dea0fa63ff49a75c840f901dcdb8"
-    },
-    {
-      "path": "reproduce/prepare_pedagogical_figure_inputs.py",
-      "bytes": 4825,
-      "sha256": "09f3aa424eed1f632a95b411b2195cfdf48e42d64216f19324ea35c81acc8efa"
-    },
-    {
-      "path": "reproduce/requirements-figures.txt",
-      "bytes": 155,
-      "sha256": "b5050dbd452de639b5d44ebac26fcd442206908cc9a44097fba7fdf15baa031e"
-    },
-    {
-      "path": "sections/construction.tex",
-      "bytes": 7441,
-      "sha256": "5afd6ad5c4c5f321d0199ae22c5a1b6f03106c75f76caafe0926497dce638972"
-    },
-    {
-      "path": "sections/context_search.tex",
-      "bytes": 3654,
-      "sha256": "1cfb64dcf6ace6fad2d67fc3a28e5d87a5d798515d884413069fd81d1dc43404"
-    },
-    {
-      "path": "sections/declarations.tex",
-      "bytes": 1480,
-      "sha256": "5451de9d5745ef4c5f1d864f76ec41334532f2c9f543183921ddea1fbae25dbe"
-    },
-    {
-      "path": "sections/discussion.tex",
-      "bytes": 3589,
-      "sha256": "b00b0543f2ded42f2ab7ab957408aba9afe4aea8493f9d4b417c16606a08268d"
-    },
-    {
-      "path": "sections/experiments.tex",
-      "bytes": 16240,
-      "sha256": "2cf3a852c26fb74f3779cea66af02f15a5dc00b62aa0a5e2b1d659d83375be0e"
-    },
-    {
-      "path": "sections/fidelity.tex",
-      "bytes": 5233,
-      "sha256": "304b45a94162095e568744baceb96b08b737a54fa4369daef5f8ff5957e51b46"
-    },
-    {
-      "path": "sections/introduction.tex",
-      "bytes": 3860,
-      "sha256": "dc79ee7b437f524a66946846592a70c45d022ef9eb2e238e2241a44dfc4c24eb"
-    },
-    {
-      "path": "sections/native_framework.tex",
-      "bytes": 479,
-      "sha256": "590faa37577a6b6f3b1031f2177f4e667aa7178cb89910451210774216bc84c7"
-    },
-    {
-      "path": "sections/natural_context_results.tex",
-      "bytes": 3562,
-      "sha256": "5a606b2942d38594a381e309008d26ac51ec18211df12dac63af7c39023710dd"
-    },
-    {
-      "path": "sections/problem.tex",
-      "bytes": 5183,
-      "sha256": "ef063f6cd39ec49c3127923c54e9b1a3aac907907e5cd5c0eab2f442b84376c7"
-    },
-    {
-      "path": "sections/quartet.tex",
-      "bytes": 1955,
-      "sha256": "a4b9b992a1ae85a419c37c7357bb28cb67a4a253bf72aa7e2cf262e875bdaae9"
-    },
-    {
-      "path": "sections/realizability.tex",
-      "bytes": 7541,
-      "sha256": "69183b6ea9d02883910d9221615a53bdcdc1d38b2372bc2da6969fbfac06ce57"
-    },
-    {
-      "path": "sections/related_work.tex",
-      "bytes": 3856,
-      "sha256": "8ff6c62148c27f98f974f4fc53059a8b5fe82a4da47967fedd51de8f868427df"
-    },
-    {
-      "path": "size10.clo",
-      "bytes": 8448,
-      "sha256": "dee88bc30609ea53e4004f8baf91a2951050a635751fecf1c9b1eb7cf471302e"
-    },
-    {
-      "path": "submission_files/Figure_captions.md",
-      "bytes": 5444,
-      "sha256": "9ab6900ee3c069032f9c49c62320e83730fb0a6c4e9c24700294d18bbb646713"
-    },
-    {
-      "path": "submission_files/Figure_captions.tex",
-      "bytes": 5509,
-      "sha256": "a2e1d41cf7d42abcba1ffddb1c3f5ee3986da171e6926b79e47a17fc1c70132e"
-    },
-    {
-      "path": "supplement.tex",
-      "bytes": 3496,
-      "sha256": "59cddd5ba71c3628d1282f0e3ec32758529f5e1bb36fb160c8dd7ab6f485f311"
-    },
-    {
-      "path": "supplement_parts/appendix.tex",
-      "bytes": 40187,
-      "sha256": "bfbfdbd9edcbd8678d6d55c28d82281f92332283c031a3087df89ab871844f50"
-    },
-    {
-      "path": "supplement_parts/context_search_details.tex",
-      "bytes": 15340,
-      "sha256": "d5954a4b46f92706070f27483ea39be70e7ce72fc5a3af91cf0aac1dc6b921c8"
-    },
-    {
-      "path": "supplement_parts/degree_appendix.tex",
-      "bytes": 5402,
-      "sha256": "f47be80afdd442729e4ad3747f6dccce01f2c01a83e42b58fa907d2156c6dfa8"
-    },
-    {
-      "path": "supplement_parts/further_summary_results.tex",
-      "bytes": 9802,
-      "sha256": "12c0355150a20f0b3be63f8d6872a52cd7ab42c7808ad6b43f345def0e1947e4"
-    },
-    {
-      "path": "supplement_parts/native_protocol.tex",
-      "bytes": 22636,
-      "sha256": "66f4153b7efdc8428f749da3d99e2f5a0cf5c0ba2dc3baddc8fd997c01bb226a"
-    },
-    {
-      "path": "supplement_parts/native_realizability_proofs.tex",
-      "bytes": 18930,
-      "sha256": "aeb75b4a88868cbffb3c702904b60d36fd4058cf50b9279d922ee6abbbab1e46"
-    },
-    {
-      "path": "supplement_parts/native_results.tex",
-      "bytes": 10613,
-      "sha256": "e8810eec0b52c67f8cda95f42f4b64bf245365dd9396c84ee4b4f7f1b1bee8a2"
-    },
-    {
-      "path": "supplement_parts/natural_context_protocol.tex",
-      "bytes": 13182,
-      "sha256": "30fae1f69402349628da7e1c05e88430ab2f92911cb859c81df886d08045abb7"
-    },
-    {
-      "path": "supplement_parts/photographs.tex",
-      "bytes": 12002,
-      "sha256": "07cff4241728f8c87c322c90e97f1fabe29c22e8aeb03ddce86c4ceb37ed9e95"
-    },
-    {
-      "path": "supplement_parts/polynomial_degree.tex",
-      "bytes": 13316,
-      "sha256": "f28f42b480229c3590e04b5ea0d3073736d3a8009c3da4d6c02a145cd066c917"
-    },
-    {
-      "path": "supplement_parts/reproduction.tex",
-      "bytes": 12814,
-      "sha256": "66587fd47b85e3b53ca1a2315d0cd6b4e2a4363a50d8f9f6c2f9beb7ba6a2ac9"
-    },
-    {
-      "path": "supplement_parts/wavelet_attribution.tex",
-      "bytes": 15644,
-      "sha256": "6062e033d949dde63e65bf8fe82f19eb55fec09a79101be96a39728134c13e1c"
-    },
-    {
-      "path": "validation/CAPTION_EXPORT.json",
-      "bytes": 13138,
-      "sha256": "dae01e675975cbda39b6a4130caf036c01a616c7ac52e35a66d2d677a252ef79"
-    },
-    {
-      "path": "validation/FONT_RUNTIME_RECEIPT.json",
-      "bytes": 849,
-      "sha256": "6d0b6b12092ab83c738e612c0d9159f3205fc6003ca3da57d22f8b9f0e8744cd"
-    },
-    {
-      "path": "validation/PR_FORMAT_COMPLIANCE.json",
-      "bytes": 4387,
-      "sha256": "89cae22526b851d33e34697eb72d5a2b20f09108a12cd2ba8e0e0fda551f5c53"
-    },
-    {
-      "path": "validation/TEX_DEPENDENCY_RECEIPT.json",
-      "bytes": 9832,
-      "sha256": "50f0e1c65265edb89705ef1ead0579b9d5142cb80541374716b21e01691d9d65"
+  "date": "2026-12-09",
+  "edition": "Consolidated manuscript and supplement",
+  "scope": "Public document-source files, excluding this JSON manifest. Submission correspondence and author-only review notes are not included.",
+  "files": {
+    "README.md": {
+      "sha256": "8eedbb132dd280db4e00fea0078a486a614b0015130283463a73c8bde2e0bb30",
+      "bytes": 2939
+    },
+    "build.py": {
+      "sha256": "c8b4213f16c0fadb764861c0072a42d5977f5799b199d39abc3cbdaacda4ba92",
+      "bytes": 2215
+    },
+    "caption-elsarticle.sto": {
+      "sha256": "763f74ad990a9bd968d5837683e345d4ea1d35acb1f5e2cd4c915941a9c6b937",
+      "bytes": 1752
+    },
+    "caption.sty": {
+      "sha256": "94b3a07d83bfdc9171d3fcb5ea510e6a9ce01ff9bebac37a1dc066e55f6ad48f",
+      "bytes": 56128
+    },
+    "caption3.sty": {
+      "sha256": "73f00aabd0be454c9e552841856c573e096ef42d032fe9fd1801763b1b37bea5",
+      "bytes": 72619
+    },
+    "elsarticle.cls": {
+      "sha256": "40af0200a8ad6777126f93bf7be6ab3046fa7c3ef1073307f0809703602e59da",
+      "bytes": 45215
+    },
+    "figures/Figure_1.pdf": {
+      "sha256": "fb534e261cb661b8920b702edea7fb259b8e86f99fe85ce75cae279d1fd4aee5",
+      "bytes": 220082
+    },
+    "figures/Figure_2.pdf": {
+      "sha256": "58ec85c6da97f13df0f30562d578e29287eb58cb4a83dcb294adf0543f85ba0a",
+      "bytes": 108795
+    },
+    "figures/Figure_3.pdf": {
+      "sha256": "bd77b580b2060c65ec0e71d160bfde8323a7850b023a8cb900a5a53e84fb0f50",
+      "bytes": 115807
+    },
+    "figures/Figure_4.pdf": {
+      "sha256": "2927451008a510e837bc712adfc39ef14ad5eb5667e7a71f3cc947be2bb1e4e8",
+      "bytes": 13995
+    },
+    "figures/Figure_degree.pdf": {
+      "sha256": "323ca4453cfa67aa8e337f36bf7cd63e0cca56507b7ed86d98d4ee77364597ef",
+      "bytes": 17544
+    },
+    "figures/Figure_five.pdf": {
+      "sha256": "9b5876b4bf5ad82826b83af728496a81ba9f8e2892395b4288f7a26981a45541",
+      "bytes": 32380
+    },
+    "figures/PEDAGOGICAL_ASSETS_README.md": {
+      "sha256": "346e305f5dfcb9c4c6abf2b731f932a5d0f8432b8a0a1e60bdaf3333f0845d28",
+      "bytes": 5253
+    },
+    "figures/construction_framework.pdf": {
+      "sha256": "4a20dbf9b02a2e92d93d75ee743d86cc3238378b56ad62cfa3ed17e8010ad5c8",
+      "bytes": 81788
+    },
+    "figures/construction_witnesses.pdf": {
+      "sha256": "83459bc4c32a649a4b36e27057ba4f226b7f5a65ce17cb6baaf3f08ac14b1e60",
+      "bytes": 123205
+    },
+    "figures/frozen_validation.pdf": {
+      "sha256": "fc810d79c88719ad3f6627c54a2a39ae94d4a77c2a2fede491c3e13e66ac1223",
+      "bytes": 45858
+    },
+    "figures/frozen_validation_sse.pdf": {
+      "sha256": "15cb8209c2d53df9991be99890b0de5a16678c5dd6b691d8482af50ff09a77f1",
+      "bytes": 45610
+    },
+    "figures/geometric_separation.pdf": {
+      "sha256": "2a5743c45243ceac8b2c141dacd41b71e418248a48c246efe83dbb5d86586d6e",
+      "bytes": 35250
+    },
+    "figures/native_intervention_overview.pdf": {
+      "sha256": "86f151380b103cc07b1201ed518bff267983eb2dc31bc65e1efa07365abca37f",
+      "bytes": 420089
+    },
+    "figures/pedagogical_figure_receipt.json": {
+      "sha256": "c91109f09c8e9e7c24846956e74a564285bc146826cbcc4cd8e068fe8bda2864",
+      "bytes": 18209
+    },
+    "figures/pedagogical_visual_review.json": {
+      "sha256": "b3b20eeeba846e0c333d6f77aeec95650694f22d749c54955ce26c234ae1100a",
+      "bytes": 2093
+    },
+    "figures/pedagogy_inputs/Figure_1_inherited.pdf": {
+      "sha256": "fb534e261cb661b8920b702edea7fb259b8e86f99fe85ce75cae279d1fd4aee5",
+      "bytes": 220082
+    },
+    "figures/pedagogy_inputs/figure1_annotations.json": {
+      "sha256": "80e9ebd8502c8b8bd4237d978ce350f0da4d088073d6c881dc0480ade7f29882",
+      "bytes": 411
+    },
+    "figures/pedagogy_inputs/input_manifest.json": {
+      "sha256": "9e63b57306df79c1151e196a2d0cad006ca90f559e8d7ebd3d969785a633b06c",
+      "bytes": 3427
+    },
+    "figures/pedagogy_inputs/native_figures_original_receipt.json": {
+      "sha256": "e251168805559ce04bbbf520f8ff9b82192e2a41d2a2b98ca6476f436c97708f",
+      "bytes": 13395
+    },
+    "figures/pedagogy_inputs/phase5/pgd_tuning20/t0.0025_s0.25/witnesses.npz": {
+      "sha256": "01db8e440c7ec601da157d41d348bafbdab9bf23bb4d20faad0ca625aca5be46",
+      "bytes": 102045
+    },
+    "figures/pedagogy_inputs/phase5/pilot20_panel.npz": {
+      "sha256": "3a78fd3f3f90c89d7255714e11329810df77bac3cb3bfb651798c83b450ced60",
+      "bytes": 57363
+    },
+    "figures/pedagogy_inputs/phase7/budgeted_exact_axis_paths35/cap_40000/source_651_frontiers.npz": {
+      "sha256": "73d468c625165c52e204296527f20742dd65e43b15ad89ce91dc008b9eb2a7ec",
+      "bytes": 105974
+    },
+    "figures/pedagogy_inputs/phase7/fresh_validation/analysis/coverage_by_source.csv": {
+      "sha256": "f44497a50d70d52dfb7495db4c15c439f444fb719892771a58ccfce77e58e82a",
+      "bytes": 7931
+    },
+    "figures/pedagogy_inputs/phase7/fresh_validation/analysis/results_summary.json": {
+      "sha256": "3aaab53f5e3c51134cf4661f5509ac4f9959f7ed2c20e128c004e9a18b13c54b",
+      "bytes": 28621
+    },
+    "figures/pedagogy_inputs/phase7/global_budget40000_source651/frontiers.npz": {
+      "sha256": "ffbaf0243e9abfb5a98a08f05a12c289adf07fa1d799f8e4e15c29bd27dc175e",
+      "bytes": 425729
+    },
+    "figures/pedagogy_inputs/phase7/math_real_bank_separation/certificate.json": {
+      "sha256": "894ec683e6b94bd43df827d729dc05da1b9b3b9cbfe8356f4727dddddecd31ca",
+      "bytes": 6023
+    },
+    "figures/pedagogy_inputs/phase7/math_real_bank_separation/native_image_pair.npz": {
+      "sha256": "ec4d009d78336024a85d1941fff3076468afd8063093c2ea090895ceb0f89aa3",
+      "bytes": 9888
+    },
+    "figures/pedagogy_inputs/phase7/math_real_witness_audit.json": {
+      "sha256": "e58c1df8339f3d7e8202f651de771da7ad034e36c9ca3b0c3ab3c2a31755b522",
+      "bytes": 15222
+    },
+    "figures/photographic_witnesses.pdf": {
+      "sha256": "f40b611111b6c2f5902f7b490920d97f6cdd0000103c9f6ad40add3c7e131c8b",
+      "bytes": 40503
+    },
+    "fontspec-xetex.sty": {
+      "sha256": "7d9dbc9c795bcfe13930a88fc0d6066f064eea04fb1006c6ded73d54c863e12b",
+      "bytes": 162076
+    },
+    "fontspec.cfg": {
+      "sha256": "7e2fd6735b97fc8cbd2866fa257bb48abd1d2a99bdde93af1ab594535dba53ac",
+      "bytes": 1157
+    },
+    "fontspec.sty": {
+      "sha256": "a13fef368454be939bc947e688700508adbf75b2b3d3dbe9730521808945fe7e",
+      "bytes": 1656
+    },
+    "main.tex": {
+      "sha256": "dca1879d3ac872b645870bdcbbdba995b3bc34a5a37f238dba34bfd5d7ce9eaf",
+      "bytes": 4967
+    },
+    "natural_context_bib_additions.bib": {
+      "sha256": "640145f2b74160fa80609f53fcfc42f21463aa3ba96fc4796ec03133f7be9242",
+      "bytes": 1563
+    },
+    "references_main.tex": {
+      "sha256": "c63ec0691706f97ed6987452d5f796582614ccd0e39d53d4693c504bbecf8ee5",
+      "bytes": 9415
+    },
+    "references_supplement.tex": {
+      "sha256": "f029ee981b7e2ad78b5e57eb8c5b435b5853d5ab93cc2a75ecfbe118d6b19672",
+      "bytes": 8485
+    },
+    "reproduce/affine_radius.py": {
+      "sha256": "c230206bf87aebd784955c19e95a664a26a846eccb4849fbf49fb412249f33d6",
+      "bytes": 3642
+    },
+    "reproduce/figure_cloth3.py": {
+      "sha256": "2d00096b1f1aee6a71cef86f98b750c65ed0dea0fa63ff49a75c840f901dcdb8",
+      "bytes": 5498
+    },
+    "reproduce/improve_supplement_figures.py": {
+      "sha256": "334975d7d2594e2c3024a268b4eddf94ff2cc92e0062b82f989e815066da3bd3",
+      "bytes": 8087
+    },
+    "reproduce/make_native_figures.py": {
+      "sha256": "7256b276b612d5df5af12aaee86b8e35b02ccbb797b80900dbdf5d36bd6b1eba",
+      "bytes": 15336
+    },
+    "reproduce/make_pedagogical_figures.py": {
+      "sha256": "5f618ac857fb08936723883372654a6c0ed332b624c5b6297aa08755f13411ac",
+      "bytes": 26993
+    },
+    "reproduce/native_figures_original_receipt.json": {
+      "sha256": "e251168805559ce04bbbf520f8ff9b82192e2a41d2a2b98ca6476f436c97708f",
+      "bytes": 13395
+    },
+    "reproduce/original_sources/reproduce/figure_cloth3.py": {
+      "sha256": "2d00096b1f1aee6a71cef86f98b750c65ed0dea0fa63ff49a75c840f901dcdb8",
+      "bytes": 5498
+    },
+    "reproduce/prepare_pedagogical_figure_inputs.py": {
+      "sha256": "09f3aa424eed1f632a95b411b2195cfdf48e42d64216f19324ea35c81acc8efa",
+      "bytes": 4825
+    },
+    "reproduce/requirements-figures.txt": {
+      "sha256": "b5050dbd452de639b5d44ebac26fcd442206908cc9a44097fba7fdf15baa031e",
+      "bytes": 155
+    },
+    "sections/construction.tex": {
+      "sha256": "ab728a3e255c243ff03526a96852e11a0502ac4ef4bb6da4f29a81e50b0f0e45",
+      "bytes": 7459
+    },
+    "sections/context_search.tex": {
+      "sha256": "3832793dfa9285d53687110c60f9d8b49bc6de93a7860677e7e92b1e364d816b",
+      "bytes": 3540
+    },
+    "sections/declarations.tex": {
+      "sha256": "9a69d83eb1e63724e4a142a4a32ffc759dfb8dae6cb4799fb5089f513370bfd4",
+      "bytes": 1710
+    },
+    "sections/discussion.tex": {
+      "sha256": "c2ef81535373d9bc8197a83eea2a763809bdf45d627e2d3f609f2e2a188661b9",
+      "bytes": 3774
+    },
+    "sections/experiments.tex": {
+      "sha256": "9618ad4bb8111153f6df02a79dd46d83db3b5f11ca117ab3dbce68598cc0e7f5",
+      "bytes": 16956
+    },
+    "sections/fidelity.tex": {
+      "sha256": "397b9f06963f7a131d147048817cc73139b43ceda2dd106670461eaca7638161",
+      "bytes": 5309
+    },
+    "sections/introduction.tex": {
+      "sha256": "98dfdf18ccb5955e4c8e7556b5baf08b552096caef1f79dbc3cbaee2e5f79617",
+      "bytes": 3952
+    },
+    "sections/native_framework.tex": {
+      "sha256": "590faa37577a6b6f3b1031f2177f4e667aa7178cb89910451210774216bc84c7",
+      "bytes": 479
+    },
+    "sections/natural_context_results.tex": {
+      "sha256": "1b45334cf2fe90cfcfa14d88fb62bd2527de465b1d8a6e8fbb793d7d76ed3f1c",
+      "bytes": 3241
+    },
+    "sections/problem.tex": {
+      "sha256": "cbf3f84c6bdbbc252276af19882fc414b11a8089a2ea572133d7092408e5a628",
+      "bytes": 5233
+    },
+    "sections/quartet.tex": {
+      "sha256": "a4b9b992a1ae85a419c37c7357bb28cb67a4a253bf72aa7e2cf262e875bdaae9",
+      "bytes": 1955
+    },
+    "sections/realizability.tex": {
+      "sha256": "69183b6ea9d02883910d9221615a53bdcdc1d38b2372bc2da6969fbfac06ce57",
+      "bytes": 7541
+    },
+    "sections/related_work.tex": {
+      "sha256": "8ff6c62148c27f98f974f4fc53059a8b5fe82a4da47967fedd51de8f868427df",
+      "bytes": 3856
+    },
+    "size10.clo": {
+      "sha256": "dee88bc30609ea53e4004f8baf91a2951050a635751fecf1c9b1eb7cf471302e",
+      "bytes": 8448
+    },
+    "submission_files/Figure_captions.md": {
+      "sha256": "8b966af7aaaacea8f17207546e0fe48f7f40c77f00f9d9259e9bae83c3ba7083",
+      "bytes": 5450
+    },
+    "submission_files/Figure_captions.tex": {
+      "sha256": "f6cf50229b4a8f5b15d5eb9aa5541f64af57b466d6c3e4a1007ee7a19ec7d938",
+      "bytes": 5515
+    },
+    "supplement.tex": {
+      "sha256": "163e0a60b5ac0b572708033cb92f52b12298b8bd196eca05e4d7472be6f8369c",
+      "bytes": 3570
+    },
+    "supplement_parts/appendix.tex": {
+      "sha256": "4fa0b170fdfead2ee988190d7899869d856c1c9caf7cb67fcc4b0e9b5be97eaa",
+      "bytes": 40359
+    },
+    "supplement_parts/context_search_details.tex": {
+      "sha256": "ada6e7bb15341c108e07e2856e250e31469d0947d0f1aeb9cff0ab88b9f9d5bd",
+      "bytes": 15356
+    },
+    "supplement_parts/degree_appendix.tex": {
+      "sha256": "7acee3c3779e48f63a239364c26298c7c655e6716b0466be4d4c8d8b842106f3",
+      "bytes": 5434
+    },
+    "supplement_parts/equal_cpu_transfer.tex": {
+      "sha256": "049a4b7ab364c72ddebe805149d1770a8b58ea8016e25f146c93794fe79660e1",
+      "bytes": 12703
+    },
+    "supplement_parts/further_summary_results.tex": {
+      "sha256": "02bde269e60f151548bda0cb6fe15639250ed0cfdbccd8caaf02c2e96c83148b",
+      "bytes": 9801
+    },
+    "supplement_parts/native_protocol.tex": {
+      "sha256": "291eaf4cc4ba83bc151eae19dc9f967ed5e09af1f5e93197c4b046ec62c8e3e8",
+      "bytes": 22847
+    },
+    "supplement_parts/native_realizability_proofs.tex": {
+      "sha256": "ec93a11bd449a3e0d53759fc10c8c5fbeb2243e43cbebc376ad222b076ff84f9",
+      "bytes": 18998
+    },
+    "supplement_parts/native_results.tex": {
+      "sha256": "2d2eefdb19d3d8444aa017cd167fe01f672a434d60506ce0814f017d4f5997ab",
+      "bytes": 13387
+    },
+    "supplement_parts/natural_context_protocol.tex": {
+      "sha256": "eede10d19fc5d0c0072408e9b4185eb931fa26e23ecb0ef9963d950f7f74a163",
+      "bytes": 13493
+    },
+    "supplement_parts/photographs.tex": {
+      "sha256": "0dd4b7184346506eed4afea807640c45b8476e69c6ea9ff409b96df56defcbfe",
+      "bytes": 12010
+    },
+    "supplement_parts/polynomial_degree.tex": {
+      "sha256": "ab7a3473b5991e223414c571c3b381467fc57b58594f68bad61fc3e795c6063a",
+      "bytes": 13323
+    },
+    "supplement_parts/reproduction.tex": {
+      "sha256": "ea6cefeb7acdf973c9cded1e20cbb6443e000e145fce15a45629f489fa20e360",
+      "bytes": 15253
+    },
+    "supplement_parts/wavelet_attribution.tex": {
+      "sha256": "d36ad1e8c7e5c6643a6f7f45add1d8df5412209423e1bb3ecb0b377d9fbdf982",
+      "bytes": 15660
+    },
+    "validation/CAPTION_EXPORT.json": {
+      "sha256": "6bfc86ce407aa07e8d925c2860d8a65a0969b038a1b79e2a3e68c5ebe84dd668",
+      "bytes": 13698
+    },
+    "validation/FONT_RUNTIME_RECEIPT.json": {
+      "sha256": "6d0b6b12092ab83c738e612c0d9159f3205fc6003ca3da57d22f8b9f0e8744cd",
+      "bytes": 849
+    },
+    "validation/PR_FORMAT_COMPLIANCE.json": {
+      "sha256": "72b267896e32d0d368ae74ace91021dec2932b37e65ee4d23bee8823fb254ea5",
+      "bytes": 5111
+    },
+    "validation/TEX_DEPENDENCY_RECEIPT.json": {
+      "sha256": "50f0e1c65265edb89705ef1ead0579b9d5142cb80541374716b21e01691d9d65",
+      "bytes": 9832
+    },
+    "MANIFEST_SHA256.txt": {
+      "sha256": "ef175537de6093df11db560188957807e55aa6a4246a5630119c54a177043685",
+      "bytes": 8621
     }
-  ]
+  }
 }

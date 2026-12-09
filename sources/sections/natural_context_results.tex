@@ -37,8 +37,7 @@ evaluations. All 367 families compatible with the target receive 720 evaluations
 \caption{Outcomes and costs over all 400 attempts. $A_i$ (sequential)
 and $B_i$ (exhaustive) denote the indicated cost for attempt $i$.
 Savings $(\sum_i B_i-\sum_i A_i)/\sum_i B_i$ are ratios of sums;
-positive values favour the sequential path. Intervals resample the 400 paired sources.
-Time is host elapsed phase time during GPU execution, not GPU-kernel time.}
+positive values favour the sequential path. Intervals resample the 400 paired sources.}
 \label{tab:natural_context}
 \begin{tabularx}{\linewidth}{@{}Xrr@{}}
 \toprule
@@ -51,16 +50,12 @@ Ineligible (repeated patch contents) & 5 & 1.25\% \\
 \midrule
 Relative cost saving & Estimate & 95\% interval \\
 Teacher image evaluations & $4.431\%$ & $[2.865,6.137]\%$ \\
-Host elapsed phase time & $-19.770\%$ & $[-21.821,-17.504]\%$ \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-The obstruction needs no model-informed context adjustment. Fewer image
-evaluations yield no elapsed-time advantage: exhaustive evaluation and the
-sequential prefix use batches of 32, while adaptive continuation uses single
-images. These interventions establish fixed-interface fidelity limits,
+This obstruction requires no model-informed adjustment of the context. These interventions establish fixed-interface fidelity limits,
 not fourth-moment attribution, learned-partition gains or recognition
 accuracy on unmodified photographs.
 Supplementary Section~\ref{S-app:natural_context_rules} details the separate
-statistical comparator, timing conventions and verification scope.
+statistical comparator and verification scope.

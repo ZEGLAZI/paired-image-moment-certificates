@@ -1,8 +1,10 @@
-# Research data for Matched RGB images certify moment dependence and the limits of cubic decision rules
+# Historical derived data: cviu-v1.19
 
 Oussama Zeglazi and Mohammed Rziza
 
-These are the numerical measurements used in the paper. All nine ZIP files have SHA-256 digests in [manifest.json](manifest.json). Measurements are grouped by study and source panel. The files inside each archive match the corresponding entries in the S1–S6 study archives.
+This directory contains numerical measurements from the historical `cviu-v1.19` release, originally accompanying *Matched RGB images certify moment dependence and the limits of cubic decision rules*. For the current manuscript, *Moment-Preserving Image Interventions: Exact Realization and Decision Certificates*, see the [reproduction guide](../docs/REPRODUCING.md) and [current experimental packages](pr/README.md).
+
+All nine ZIP files have SHA-256 digests in [manifest.json](manifest.json). Measurements are grouped by study and source panel. The files inside each archive match the corresponding entries in the historical S1–S6 study archives.
 
 | Files | Contents |
 | --- | --- |
@@ -24,4 +26,4 @@ python reproduce/check_audit_bootstrap.py measured/S6/results
 
 The unpacker verifies each archive against the published manifest. The two S6 source indexes are under `measured/S6/results/external/summary.csv` and `measured/S6/results/confirmation/summary.csv`. An NPZ per eligible photograph holds its controls, network predictions and cubic predictions. The cohort CSVs include the three external sources that did not admit four edit directions.
 
-The [full replay instructions](../README.md) index all eight study archives, the original image providers and the public network checkpoints. These sources are needed for re-inference from RGB or extraction of the early wavelet features.
+The [historical replay instructions](../docs/HISTORICAL_RELEASE_README.md) index all eight original study archives, the image providers and the public network checkpoints. These sources are needed for re-inference from RGB or extraction of the early wavelet features.

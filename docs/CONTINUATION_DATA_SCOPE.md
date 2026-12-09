@@ -1,34 +1,36 @@
-# Current-paper continuation: scope and data review
+# Supplementary study data: scope and provenance
 
-This package is limited to the exact context40 experiment (Supplement S10, Table S15), the internal400 Transformer certificates (S12.1), and the reported spatial studies and exact-capacity claims (S12.2–S12.3, Table S16). It retains original numerical bytes and removes unrelated historical empirical campaigns. No new model training or inference was performed.
+The continuation archive contains the exact context-search experiment (Supplement S10, Table S15), the 400-case internal Transformer certificates (S12.1), and the reported spatial studies and exact-capacity claims (S12.2–S12.3, Table S16). It retains the original numerical records for these studies. Preparing the public archive did not involve new model training or inference. The [reproduction guide](REPRODUCING.md) gives the download and replay commands.
 
-## Why the query and prediction records are included
+## Spatial records and reported comparisons
 
-The 450 spatial families come from 240 selected public benchmark sources and two model-specific constructions. The480-row registry retains30 failed model–source registrations. Each family has720 native patch permutations. Its144 prediction records represent three declared capacities, eight query checkpoints and six methods, giving64,800 records in total. Query records contain orbit indices and algorithm events. Prediction records contain class-ID vectors, fibre assignments, exact decoder codewords, fidelity/oracle metrics, description lengths and timing counters. They are outputs of the archived algorithms, not customer queries, user messages or personal profiles.
+The 450 spatial families come from 240 selected public benchmark sources and two model-specific constructions. The 480-row registry retains 30 failed model–source registrations. Each family has 720 native patch permutations. Its 144 prediction records represent three declared capacities, eight query checkpoints and six methods, giving 64,800 records in total. Query records contain orbit indices and algorithm events. Prediction records contain class-ID vectors, fibre assignments, exact decoder codewords, fidelity/oracle metrics, description lengths and timing counters. These are numerical outputs of the archived algorithms.
 
-The four primary S16 contrasts use the210 Fashion model-families at B60 and the optimized/gradient comparison. Keeping the full450-family original records is necessary to audit the reported coverage, controls, common information access, description costs, Q64 fidelity/oracle gaps, and391/379 exact-capacity counts without selecting only favorable rows. The supplied frozen estimator worker reconstructs its inputs and reproduces these records without a new encoder run.
+The four primary S16 contrasts use the 210 Fashion-MNIST families at B60 and the optimized/gradient comparison. The complete 450-family records support checks of the reported coverage, controls, common information access, description costs, Q64 fidelity/oracle gaps, and 391/379 exact-capacity counts. The supplied frozen estimator worker reconstructs its inputs and reproduces these records without a new encoder run.
 
 ## Public benchmark origin and identifier meaning
 
-CIFAR-10 is a public ten-class image benchmark. CIFAR-10.1 v6 is its public2000-image additional test set. Fashion-MNIST contains labeled clothing-product images. The original source selectors load these declared datasets, use array indices as source IDs, and map Fashion 28×28 grayscale pixels to 32×32 RGB by zero-padding and channel repetition.
+CIFAR-10 is a public ten-class image benchmark. CIFAR-10.1 v6 is its public 2,000-image additional test set. Fashion-MNIST contains labeled clothing-product images. The original source selectors load these declared datasets, use array indices as source IDs, and map Fashion-MNIST 28×28 grayscale pixels to 32×32 RGB by zero-padding and channel repetition.
 
-All 100 CIFAR-10.1 and 100 Fashion-MNIST internal-panel images, all 240 later spatial-panel images, and all 40 first spatial-panel images were compared with already retrieved files from the dataset maintainers: every pixel array and source label matched. The provider file hashes and exact checks are in the JSON report. The separate 10-source native context panel is bound to the original CIFAR-10 test protocol and source registry; a new full-provider-pixel comparison was not performed for that panel.
+All 100 CIFAR-10.1 and 100 Fashion-MNIST internal-panel images, all 240 later spatial-panel images, and all 40 first spatial-panel images were compared with files retrieved from the dataset maintainers: every pixel array and source label matched. The [benchmark identity report](../reproduce/verified_runs/2026-12-09/continuation_benchmark_identity.json) records the provider file hashes and exact checks. The separate 10-source native context panel is bound to the original CIFAR-10 test protocol and source registry; a new full-provider-pixel comparison was not performed for that panel.
 
 Dataset references: [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html), [CIFAR-10.1](https://github.com/modestyachts/CIFAR-10.1), [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist). Source IDs, source keys and class labels are benchmark indices/class IDs. Teacher labels are computed as the argmax of stored integer score vectors.
 
-## Complete text and numeric-schema inspection
+## Recorded archive checks
 
-All 6412 original members were read. All 4282 UTF-8/gzip-text members and all string-valued NumPy arrays were screened for email/contact data, personal/account/customer fields, private file locators, credentials, conversation markers, URLs and absolute paths. All 2129 NumPy files were opened with allow_pickle=False and their array shapes/types inspected. No object arrays were found.
+The documented content review covered all 6,412 original archive members, including 4,282 UTF-8/gzip-text members and 2,129 NumPy files. The NumPy files were opened with `allow_pickle=False`, and their array shapes and types were inspected; no object arrays were found. Text and string-valued arrays were also inspected. The recorded URLs refer to public scientific resources, benchmarks and models; absolute paths identify historical temporary workspaces and artifacts.
 
-Fifteen email-like regex matches were all Python matrix-multiplication expressions; AST inspection verified their code context. No actual contact/email records, person/account/customer fields, private provider locators, credential markers or conversation/instruction records were identified. URLs are public scientific/benchmark/model references. Absolute paths are original ephemeral workspace/tmp artifact paths, not personal home or customer identifiers. The report lists only paths and reasons, not matched private values. Generated bytecode was removed.
+The [archive scope receipt](../reproduce/verified_runs/2026-12-09/continuation_public_scope_receipt.json) records the public archive's digest, member counts and saved-replay status. These checks concern the inspected archive and selected benchmark panels; they do not establish properties of other image collections.
 
-## What was deliberately removed
+## Archive selection
 
-Unreported paid-query refusal curves, palette feasibility campaigns, old n5/n6/scaling/acquisition result campaigns, RGB/live-cost diagnostics, duplicate reporting outputs, complete benchmark matrices beyond selected panels, superseded receipts and bytecode are absent. Shared numerical source files remain where needed for the frozen worker, mathematics or optional regeneration. The full-label family-capacity evidence used for 379/391, the first 40 independent audit, the four full internal traces, and the context40 witnesses remain. Every omitted path and hash is listed in PUBLIC_CURATION.json.
+The archive excludes unreported exploratory results for paid-query refusal, palette feasibility, n5/n6/scaling/acquisition and RGB/live-cost diagnostics, together with duplicate reports, complete benchmark matrices beyond the selected panels, superseded verification records and generated bytecode. It retains the numerical code needed for the frozen worker, mathematical results and optional regeneration. The full-label family-capacity evidence used for the 379/391 counts, the independent analysis of the first 40 sources, the four complete internal traces and the native context witnesses are included. Every omitted path and hash is listed in `PUBLIC_CURATION.json` at the root of the extracted continuation package.
 
 ## Group-by-group mapping
 
-| Group | Retained files | Retained bytes | Omitted files | Current-paper role |
+Paths in both tables below are relative to the continuation archive root. The [artifact manifest](../data/pr/manifest.json) identifies the archive and its byte parts.
+
+| Group | Retained files | Retained bytes | Omitted files | Manuscript role |
 | --- | ---: | ---: | ---: | --- |
 | `[root documentation, wrappers and manifests]` | 4 | 32999 | 0 | Reproduction of Supplement S10/S12 and Tables S15/S16: Public replay adapters, version requirements, provenance, scope and integrity documentation. |
 | `__pycache__` | 0 | 0 | 1 | Reproduction of Supplement S10/S12 and Tables S15/S16: Public replay adapters, version requirements, provenance, scope and integrity documentation. |
@@ -53,17 +55,17 @@ Unreported paid-query refusal curves, palette feasibility campaigns, old n5/n6/s
 | `research/pr_extension/phase6` | 5 | 56431 | 0 | Main exact-context-search section; Supplement S10, Table S15: Native constructor/placement code, fixed affine model, forty domains, enumeration and saved pixel witnesses. |
 | `research/pr_extension/phase7` | 4 | 51200 | 0 | Main exact-context-search section; Supplement S10, Table S15: Native constructor/placement code, fixed affine model, forty domains, enumeration and saved pixel witnesses. |
 | `spatial_followup/compact_inputs` | 451 | 26435264 | 0 | Supplement S12.3 and Table S16: All 450 constructed families, six decoders, three registered capacities, eight query checkpoints, integer teacher scores and exact geometry; source/coverage tables and primary stratified intervals. |
-| `spatial_followup/data/collection` | 1432 | 13475884 | 0 | Supplement S12.3 source construction and coverage; first 40 and subsequent240-source panels: Selected public-benchmark pixels/indices, class-stratified sampling records, four frozen heads, geometric catalogues and original model-specific context-construction records. |
+| `spatial_followup/data/collection` | 1432 | 13475884 | 0 | Supplement S12.3 source construction and coverage; first 40 and subsequent 240-source panels: Selected public-benchmark pixels/indices, class-stratified sampling records, four frozen heads, geometric catalogues and original model-specific context-construction records. |
 | `spatial_followup/data/evaluation` | 1 | 519919 | 3 | Supplement S12.2–S12.3, 391 nonconstant maps and 379 requiring 720 signatures: Only full-label family capacity evidence and its crosscheck; unreported paid-refusal/palette curves removed. |
-| `spatial_followup/data/fresh_source_pool` | 250 | 3272202 | 0 | Supplement S12.3 source construction and coverage; first 40 and subsequent240-source panels: Selected public-benchmark pixels/indices, class-stratified sampling records, four frozen heads, geometric catalogues and original model-specific context-construction records. |
+| `spatial_followup/data/fresh_source_pool` | 250 | 3272202 | 0 | Supplement S12.3 source construction and coverage; first 40 and subsequent 240-source panels: Selected public-benchmark pixels/indices, class-stratified sampling records, four frozen heads, geometric catalogues and original model-specific context-construction records. |
 | `spatial_followup/data/live_cost` | 0 | 0 | 30 | Reproduction of Supplement S10/S12 and Tables S15/S16: Public replay adapters, version requirements, provenance, scope and integrity documentation. |
 | `spatial_followup/data/partial_certification` | 1 | 1181902 | 459 | Supplement S12.2–S12.3, 391 nonconstant maps and 379 requiring 720 signatures: Only full-label family capacity evidence and its crosscheck; unreported paid-refusal/palette curves removed. |
 | `spatial_followup/data/rgb_diagnostic` | 0 | 0 | 7 | Reproduction of Supplement S10/S12 and Tables S15/S16: Public replay adapters, version requirements, provenance, scope and integrity documentation. |
 | `spatial_followup/ijcv_reprise/stage4_spatial_repair` | 10 | 290181 | 0 | Supplement S12.2–S12.3 shared numerical dependencies: Unchanged geometry, score model, partition/decoder and model-adapter implementations imported by the retained frozen worker or regeneration path; unrelated empirical outputs removed. |
 | `spatial_followup/ijcv_reprise/stage5_native_response` | 3 | 15028 | 0 | Supplement S12.2–S12.3 shared numerical dependencies: Unchanged geometry, score model, partition/decoder and model-adapter implementations imported by the retained frozen worker or regeneration path; unrelated empirical outputs removed. |
 | `spatial_followup/ijcv_reprise/stage6_summary_acquisition` | 1 | 15570 | 0 | Supplement S12.2–S12.3 shared numerical dependencies: Unchanged geometry, score model, partition/decoder and model-adapter implementations imported by the retained frozen worker or regeneration path; unrelated empirical outputs removed. |
-| `spatial_followup/ijcv_reprise/stage7_targeted_estimation/evaluation` | 40 | 13466207 | 35 | Supplement S12.3 first 40-source comparison and statistical methods: Complete first 40 independent audit supporting78 families and four AUC intervals containing zero; shared numerical analysis code. |
-| `spatial_followup/ijcv_reprise/stage7_targeted_estimation/fresh_source_pool` | 47 | 518786 | 4 | Supplement S12.3 source construction and coverage; first 40 and subsequent240-source panels: Selected public-benchmark pixels/indices, class-stratified sampling records, four frozen heads, geometric catalogues and original model-specific context-construction records. |
+| `spatial_followup/ijcv_reprise/stage7_targeted_estimation/evaluation` | 40 | 13466207 | 35 | Supplement S12.3 first 40-source comparison and statistical methods: Complete first 40 independent audit supporting 78 families and four AUC intervals containing zero; shared numerical analysis code. |
+| `spatial_followup/ijcv_reprise/stage7_targeted_estimation/fresh_source_pool` | 47 | 518786 | 4 | Supplement S12.3 source construction and coverage; first 40 and subsequent 240-source panels: Selected public-benchmark pixels/indices, class-stratified sampling records, four frozen heads, geometric catalogues and original model-specific context-construction records. |
 | `spatial_followup/ijcv_reprise/stage7_targeted_estimation/large_orbits` | 2 | 37330 | 0 | Supplement S12.2–S12.3 shared numerical dependencies: Unchanged geometry, score model, partition/decoder and model-adapter implementations imported by the retained frozen worker or regeneration path; unrelated empirical outputs removed. |
 | `spatial_followup/ijcv_reprise/stage7_targeted_estimation/partial_certification` | 14 | 130859 | 113 | Supplement S12.2, exact fibre/partition guarantees: Mathematical derivations and reusable certificate code; ancillary empirical detection curves removed. |
 | `spatial_followup/ijcv_reprise/stage7_targeted_estimation/partition_replication_n12` | 38 | 2329601 | 48 | Supplement S12.3/Table S16 protocol, confidence intervals and exact-capacity counts: Original collection/analysis code, statistical freeze/protocol and one exact-symmetry output; old diagnostics and duplicate report outputs removed. |
@@ -76,7 +78,7 @@ Unreported paid-query refusal curves, palette feasibility campaigns, old n5/n6/s
 
 ## Every retained original file of at least 1 MiB
 
-| File | Bytes | Current-paper role |
+| File | Bytes | Manuscript role |
 | --- | ---: | --- |
 | `research/ijcv_stage2/attention_certificate/affine_post_confirmation/dinov3_9349.npz` | 1152534 | Supplement S12.1, conditional internal Transformer preservation |
 | `research/ijcv_stage2/attention_certificate/fresh_confirmation/deit_tiny/cifar10_1/summary.json` | 4893716 | Supplement S12.1, conditional internal Transformer preservation |
@@ -92,10 +94,10 @@ Unreported paid-query refusal curves, palette feasibility campaigns, old n5/n6/s
 | `research/ijcv_stage2/neural_utility/fresh_execution/dinov3/fashion_mnist/traces.npz` | 29751720 | Supplement S12.1, conditional internal Transformer preservation |
 | `research/ijcv_stage2/neural_utility/tail_parameters.npz` | 4954123 | Supplement S12.1, conditional internal Transformer preservation |
 | `spatial_followup/compact_inputs/index.json` | 1440299 | Supplement S12.3 and Table S16 |
-| `spatial_followup/data/collection/results/dinov3/summary.json` | 1769466 | Supplement S12.3 source construction and coverage; first 40 and subsequent240-source panels |
-| `spatial_followup/data/collection/results/resnet18/summary.json` | 1782208 | Supplement S12.3 source construction and coverage; first 40 and subsequent240-source panels |
-| `spatial_followup/data/collection/results/summary.json` | 3645866 | Supplement S12.3 source construction and coverage; first 40 and subsequent240-source panels |
-| `spatial_followup/data/fresh_source_pool/eligible_inventory_before_selection.json` | 1051892 | Supplement S12.3 source construction and coverage; first 40 and subsequent240-source panels |
+| `spatial_followup/data/collection/results/dinov3/summary.json` | 1769466 | Supplement S12.3 source construction and coverage; first 40 and subsequent 240-source panels |
+| `spatial_followup/data/collection/results/resnet18/summary.json` | 1782208 | Supplement S12.3 source construction and coverage; first 40 and subsequent 240-source panels |
+| `spatial_followup/data/collection/results/summary.json` | 3645866 | Supplement S12.3 source construction and coverage; first 40 and subsequent 240-source panels |
+| `spatial_followup/data/fresh_source_pool/eligible_inventory_before_selection.json` | 1051892 | Supplement S12.3 source construction and coverage; first 40 and subsequent 240-source panels |
 | `spatial_followup/data/partial_certification/results_secondary/family_evaluation.json` | 1181902 | Supplement S12.2–S12.3, 391 nonconstant maps and 379 requiring 720 signatures |
 | `spatial_followup/ijcv_reprise/stage7_targeted_estimation/evaluation/fresh_partition_independent_audit.json` | 12733643 | Supplement S12.3 first 40-source comparison and statistical methods |
 | `spatial_followup/ijcv_reprise/stage7_targeted_estimation/partition_replication_n12/reporting/output_en/exact_symmetry_diagnostics.json` | 1925863 | Supplement S12.3/Table S16 protocol, confidence intervals and exact-capacity counts |
@@ -105,6 +107,6 @@ Unreported paid-query refusal curves, palette feasibility campaigns, old n5/n6/s
 
 ## Integrity and replay
 
-`PUBLIC_CURATION.json` binds the original archive, every retained original member, and every omission. `PUBLIC_MANIFEST_SHA256.json` binds this delivered package. The numerical source, inputs and reported results are not silently edited. `public_replay.py verify` checks the native witnesses, internal counts, 450 compact families and exact-capacity result; the repository table runner reproduces S15/S16 and the full article table set. These checks are distinct from a new neural execution.
+The extracted package contains two integrity records at its root: `PUBLIC_CURATION.json` binds the original archive, every retained original member and every omission; `PUBLIC_MANIFEST_SHA256.json` binds the distributed package. The retained numerical source, inputs and reported results preserve their original bytes.
 
-This content and provenance review supports the identified benchmark-only scientific scope. It does not claim that arbitrary image collections are free of every conceivable privacy concern.
+`public_replay.py verify` checks the native witnesses, internal counts, 450 compact families and exact-capacity result. Its [saved verification receipt](../reproduce/verified_runs/2026-12-09/continuation_saved_replay.json) records the completed checks. The repository table runner reproduces S15/S16 and the full article table set. These checks are distinct from a new neural execution; the [reproduction guide](REPRODUCING.md) separates their commands and requirements.

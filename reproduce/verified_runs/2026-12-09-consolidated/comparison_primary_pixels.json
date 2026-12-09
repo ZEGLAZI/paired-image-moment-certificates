@@ -1,0 +1,1059 @@
+{
+  "all_saved_events_numerically_identical": true,
+  "budgets_consistent_with_saved_event_times": true,
+  "dataset": "CIFAR-10",
+  "distinct_unordered_source_pairs_across_arms": 123,
+  "identities": {
+    "manifest": {
+      "path": "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/native/research/pr_extension/phase7/fresh_validation/primary50_manifest.json",
+      "sha256": "4681bd9e5b146c6a34b80d36532304837c24730c2c57d13f05e7c27f4a5d8e81"
+    },
+    "model/native_affine_fourth.npz": {
+      "path": "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/native/research/pr_extension/data/S4/results/native/native_affine_fourth.npz",
+      "sha256": "8110d1c2ae1b5eab5d1e9f06c573cb635e093f6b3570424cb5ce0394b83d0645"
+    },
+    "model/native_preprocess.npz": {
+      "path": "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/native/research/pr_extension/data/S4/results/native/native_preprocess.npz",
+      "sha256": "ebc901fcbceaa6f459dee651b3c53880e627b4bde64b31fe3034decc80682b5d"
+    },
+    "panel": {
+      "path": "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/comparison/PR_Experiences_CPU_2026-12-09/inputs/primary50.npz",
+      "sha256": "18250e9191d7faf93d08defdf23d9a56b0e292b253337e79a82be28a987d423c"
+    },
+    "protocol": {
+      "path": "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/comparison/PR_Experiences_CPU_2026-12-09/equal_cpu_work/FROZEN_PRIMARY50.json",
+      "sha256": "a2b4f32bd812caded86661f255d8bdbb4d1c751677d71a6b58d055638be3cf34"
+    },
+    "runner_copy": {
+      "path": "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/comparison/PR_Experiences_CPU_2026-12-09/equal_cpu_work/equal_cpu_runner.py",
+      "sha256": "6bb7a7bc0da42f925a1fe8f45fad51bac454c7aa2d0d882e2a249aca34157bdf"
+    }
+  },
+  "input_files": [
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_0/source_231/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 231,
+      "summary_sha256": "e6222b515fc54a95f0cac78e2d7dea3224f74b09ff4a53eaf19f64c70bca48b9"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_0/source_231/coupled/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 231,
+      "summary_sha256": "cc437ed81e87d501a6594a49824503de686a004ad5eb59c9626acd0bfb4896f3"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e42496a4af4554b7b0f5595959328d6fd7bbdf6e62dcca7dd84071a2b733c85b",
+      "pairs": 3,
+      "path": "shard_1/source_309/reference_expanded/improving_witnesses.npz",
+      "sha256": "6fff00c82c0ed3a486fba0f21d584923c68a89b918f83e7c1e646613f7ed2305",
+      "source": 309,
+      "summary_sha256": "4550edd4d233797dd93480f205f4599f7e3130ae75d280d59736a5fcded69d2f"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "47403eb5d57876e481eefdb704abde713a83786ccca5aac7ff9a437479ec0e50",
+      "pairs": 3,
+      "path": "shard_1/source_309/coupled/improving_witnesses.npz",
+      "sha256": "83dc97b08dcd5f0405fa0b4cbe2bbde5a78f08ef9b2456ff77a8dbc867483ebf",
+      "source": 309,
+      "summary_sha256": "62bd240ab33debee92d074592ee017238dbffbee97a1a416653b279f04189415"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_2/source_351/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 351,
+      "summary_sha256": "8b6c7320bc49028cf86aa2eced1923e49e7540baf2390ab8cd753d7707cc75a7"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "f2fe326fddec9d514fd75a25c7a7232747f9b1b9cffe0169e68e0d0a77bf5862",
+      "pairs": 4,
+      "path": "shard_2/source_351/coupled/improving_witnesses.npz",
+      "sha256": "b34ae78f650e3ab681c8f9345da7f40b260db13e52068f326f503593f6dc26ba",
+      "source": 351,
+      "summary_sha256": "507fc1b19b5e73118c9dd250c717c3a58e10fa9b7b420b51b6b24786e231329e"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "7b30fc6dec9af89a7f5600dfba3a7feefebd05beee0c749bde6149e034ca4669",
+      "pairs": 2,
+      "path": "shard_3/source_675/reference_expanded/improving_witnesses.npz",
+      "sha256": "01b578de32e48396bab01ddef944d2645143bda6f85d97ac1580e9168f364d96",
+      "source": 675,
+      "summary_sha256": "7943960b6e646c44a4678b07ff943dd516f44c7155456cb976a1eb36e6bdd3b6"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "31e198826947fbb0b4cc3655e47fd660ad3cc16ab6eb2ee80f5db785391096ea",
+      "pairs": 2,
+      "path": "shard_3/source_675/coupled/improving_witnesses.npz",
+      "sha256": "01b578de32e48396bab01ddef944d2645143bda6f85d97ac1580e9168f364d96",
+      "source": 675,
+      "summary_sha256": "9361b2e2fd83bf6365e889a146dabc6f5cbfd382f63fc158101354349255cece"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "44683898144c5adc1af1532ac8ec2c8d036bbd71eb6f62a3ddb28bd7c2807405",
+      "pairs": 1,
+      "path": "shard_0/source_1213/reference_expanded/improving_witnesses.npz",
+      "sha256": "dd26e2d07eff54d6dc31fd41dcb6530174043b048543381697c4c9e9d8163e21",
+      "source": 1213,
+      "summary_sha256": "0c17f87a90547fa8d23aff5f890a9644c53b5882e651821f992d7718f1dae7d2"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "316aa6b2713042308d23e97b58c5e6b784cb9ea2c01f89a4d9298f52327a1b3c",
+      "pairs": 1,
+      "path": "shard_0/source_1213/coupled/improving_witnesses.npz",
+      "sha256": "dd26e2d07eff54d6dc31fd41dcb6530174043b048543381697c4c9e9d8163e21",
+      "source": 1213,
+      "summary_sha256": "399d0ed96319d14a5936fcd2d61e589785cbbbac84f66f881e85a8f949af918c"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "7a076c8332568abfea6c951312f3a7a4aa4e5f907647365f2294585c3f54453a",
+      "pairs": 1,
+      "path": "shard_1/source_1381/reference_expanded/improving_witnesses.npz",
+      "sha256": "d7002015bd91ecff3324e670ec21e3c2038a31a20103c947eb2eb7a2d343c275",
+      "source": 1381,
+      "summary_sha256": "b1e5b195572392e2df366b1386fd600dc1fe1b855124d3df90b0ca98ed24d5c9"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "1df9048ae93935fd0661266eee4c90a9caf0ff4989636a204eaa7f459c3dfb39",
+      "pairs": 1,
+      "path": "shard_1/source_1381/coupled/improving_witnesses.npz",
+      "sha256": "d7002015bd91ecff3324e670ec21e3c2038a31a20103c947eb2eb7a2d343c275",
+      "source": 1381,
+      "summary_sha256": "3a4b2b775e6ff89fdcc41bfd33abe1c78b585a16792b51c2bdf9c87426ca51ce"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "d7d6d59c2aa582ef3500061dc8a361feddeb6f6db009766ea3a397f5b57193cb",
+      "pairs": 2,
+      "path": "shard_2/source_1825/reference_expanded/improving_witnesses.npz",
+      "sha256": "d7c4d1967733f24a4ed201b6675c123760551f043903277cb5c80996f2527121",
+      "source": 1825,
+      "summary_sha256": "952fa4459b8f2e5958da0de434ed59a643e2024fd0626228e95c4c26d7681679"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "19f1f214802ff723ecbfda5b152bb66d5812b6a9dd5c9cb35ee0953196746dbd",
+      "pairs": 2,
+      "path": "shard_2/source_1825/coupled/improving_witnesses.npz",
+      "sha256": "d7c4d1967733f24a4ed201b6675c123760551f043903277cb5c80996f2527121",
+      "source": 1825,
+      "summary_sha256": "f2c0c02b1627108c15add61fe249c9b861c98e3d2f2b0e251fe01d7d03b39ef0"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "595cc9157fe76b702ba4e235f84758624c777f6ea93614a0381be0198de54bf1",
+      "pairs": 3,
+      "path": "shard_3/source_2196/reference_expanded/improving_witnesses.npz",
+      "sha256": "8b291f61cda606f3938a4e21a46ef106d0949fb218616fece87cf7b74252c77a",
+      "source": 2196,
+      "summary_sha256": "a30a06a46bf6c172d78b1020fdb6bb7d6d45e647b053761b34396cadb6ad9f5c"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "5860894e16e77576493250aa2467d3d70f69bd5d3c18cffb0a42aa644446371d",
+      "pairs": 3,
+      "path": "shard_3/source_2196/coupled/improving_witnesses.npz",
+      "sha256": "69004a00aff8cf44295428ce22415de826f0dd8c195e32cd0d6211dac5359c7e",
+      "source": 2196,
+      "summary_sha256": "f9adaf5944edee4ffd3d5e60b087cc36e3102f7e7a9bc1cd8c5bfddb0c7cbdef"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "bcee34b9dbf02c3e8d19d91e79ed43c075d8188743e5ce6c10c95213904cf006",
+      "pairs": 3,
+      "path": "shard_0/source_2473/reference_expanded/improving_witnesses.npz",
+      "sha256": "501e062fed0aec707f20d4113072285faaf44ee6268b142ad111f9cf9ad8c5a3",
+      "source": 2473,
+      "summary_sha256": "f3a8171bd3d6e292ac2ea4f558e880c76f0db60c9cdaa2d3fed3d2327fbe8f6a"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "771eedd6610cd0b9f04eb4f85794b2a82ab9e1a9795f82d7101df297d7f91d54",
+      "pairs": 3,
+      "path": "shard_0/source_2473/coupled/improving_witnesses.npz",
+      "sha256": "d30abf75e3410473fe001c25dc1bc0d61edc9bd44a3c357b255f0a233bab286d",
+      "source": 2473,
+      "summary_sha256": "64d47a9fc9b4c2f5d44a742ccc4dcf01dca8b89593058a9bd8b8c0a93aa51608"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "72c5f47aa1b9b31b6b3c6d23b26397a8dcc9d170476c088a2ba8968983502099",
+      "pairs": 2,
+      "path": "shard_1/source_3006/reference_expanded/improving_witnesses.npz",
+      "sha256": "ba0d04c9c053e38f47397d790f5febbffd739f4d37d8aaccafbb51ef4138da70",
+      "source": 3006,
+      "summary_sha256": "c74a992bf4f5feda399435330fbb8e048b02b0ffa2701ac2b9b2375531a84f14"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "80de99157582e4a3abc02f3083331c69aa469224d3df6ff59f014bd3c3054974",
+      "pairs": 2,
+      "path": "shard_1/source_3006/coupled/improving_witnesses.npz",
+      "sha256": "ba0d04c9c053e38f47397d790f5febbffd739f4d37d8aaccafbb51ef4138da70",
+      "source": 3006,
+      "summary_sha256": "127d0ecb3151cf2bda63ab283bd6f1260a2138d6f2ee63feaba04a1b8e780840"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "55d9421919fd5a50e448e9cba08abe122446a8896773c3bcecad2f6be63e1cdc",
+      "pairs": 1,
+      "path": "shard_2/source_3033/reference_expanded/improving_witnesses.npz",
+      "sha256": "76b5436dad62c6a459f1ad45f4d130f72dc3ac064a899777762616b90d0ec5f8",
+      "source": 3033,
+      "summary_sha256": "4bedb342b7d846b32cc3afe0981258765aaf7f541a1b0194d99e4d4b078505e3"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "d156fc81f4521da09d276337ce4969f6fe376c3528f25d5fed012e90a42a1df0",
+      "pairs": 1,
+      "path": "shard_2/source_3033/coupled/improving_witnesses.npz",
+      "sha256": "53a3ebd0cfd6837097a9ca9054ab2b251fbbf3cc9c0282c998ad9c9989385623",
+      "source": 3033,
+      "summary_sha256": "0818a1db56549c0040935f3e9192381bed5bdf4743cb95086bd16cd0ad6fef8e"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "8b7f8f49914113f901180a4e84b6699e2a4a76e4da93b2f6789b4a689bfdedb5",
+      "pairs": 3,
+      "path": "shard_3/source_3191/reference_expanded/improving_witnesses.npz",
+      "sha256": "19001ee5d1885c79af474ee7bb4ed868b1ffa4685ac3f49427dc47bca1c56b58",
+      "source": 3191,
+      "summary_sha256": "32c95c685084cf5311128c9d78731bb3422d03d9c89e6359b529a3d0a84d4ef3"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "c32d28f52b511bcd86761ddf52af5ce743b2ac17a64b35316d9e4d7a050a80b2",
+      "pairs": 3,
+      "path": "shard_3/source_3191/coupled/improving_witnesses.npz",
+      "sha256": "407df9f89ec1fdf39ef1e836afd35676e8792ad9305a05bf7e261bcd5a7598c0",
+      "source": 3191,
+      "summary_sha256": "bd5450a3d8e9747b3352ebc66126c5eb10c8596dcf292085c35ec09a420c3d44"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "ef3d192cf1ff3401af032c605fcc83dd74fcd7aa8226b6e704c87c1f99f7c62c",
+      "pairs": 2,
+      "path": "shard_0/source_3465/reference_expanded/improving_witnesses.npz",
+      "sha256": "be49ddd874a0ac195bb668b7f14d890a962b73f7d16e8e002e5031089b2376bd",
+      "source": 3465,
+      "summary_sha256": "0f7a89af812dd9cf1484a2e4965d7dab8df0c20e2b3f1bfb843dafb5c47006f1"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "93b8f8757cb6fd79b5bbc9aff70cd087978170982629e92ec45c3750dca4b827",
+      "pairs": 2,
+      "path": "shard_0/source_3465/coupled/improving_witnesses.npz",
+      "sha256": "be49ddd874a0ac195bb668b7f14d890a962b73f7d16e8e002e5031089b2376bd",
+      "source": 3465,
+      "summary_sha256": "8928c8c1a4783e29fd53c841ea5a1e06476f3e10ed41d0c8680212d657a656f9"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "d5a93e1b33f73e9dd965d3e7105e3fb1a8e0be75bf4b4b21a04cf5a56b9ccdb1",
+      "pairs": 1,
+      "path": "shard_1/source_3648/reference_expanded/improving_witnesses.npz",
+      "sha256": "94f9e5f3bb3b59fcda995e945a5d8782be442fb857a836028d5fd63ba81e11ee",
+      "source": 3648,
+      "summary_sha256": "0e211d38f81ba3f202c1f555428949c0ea71ec9586e7a8f869c8ececf9883521"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "09a92491803e4a8a8da02f7246a11b7044dec784aea777529daf3fbdd3609c4b",
+      "pairs": 1,
+      "path": "shard_1/source_3648/coupled/improving_witnesses.npz",
+      "sha256": "94f9e5f3bb3b59fcda995e945a5d8782be442fb857a836028d5fd63ba81e11ee",
+      "source": 3648,
+      "summary_sha256": "49efe1cced7ec710217da9ff913d46099f5d71e67061790708a6f681c025ae19"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "b2b98d59b15214eddd63074078a0533e4a08ec400248069969aa37e0f0ba0324",
+      "pairs": 2,
+      "path": "shard_2/source_3868/reference_expanded/improving_witnesses.npz",
+      "sha256": "eeac7105f85648c32a44ec86692ec4d7712181abd59d28b164fedc5a53e48891",
+      "source": 3868,
+      "summary_sha256": "871e397584773ddda760fe7f9519401f045fa8e9e31bfcda9b377a5185e65b3c"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "0f0b0e50450c9964c26badcd9593f2629d976afc07007ea407ac239a5fa82856",
+      "pairs": 2,
+      "path": "shard_2/source_3868/coupled/improving_witnesses.npz",
+      "sha256": "542b24245ec9bd63fbe0fdda827a4474b7ec921329e50ece3fafae95281b3b04",
+      "source": 3868,
+      "summary_sha256": "e147196ff3c4b815601ca0dbc0a6660fc812c1ffe562971d510c27555814059a"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_3/source_3961/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 3961,
+      "summary_sha256": "7e1c7691ba955fe2bea25fcdc8f9bf5c9dd5a478791d986617bcb83e0c7c830d"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "e2e01ad31808e608a88d2ac9dcffeae162c512257f7aa054ecd2a765e7fa2587",
+      "pairs": 2,
+      "path": "shard_3/source_3961/coupled/improving_witnesses.npz",
+      "sha256": "aaa6c14f47e09919e3e2bb7eb0f09787e5cdbfe78004a86cf34982c77a4cc049",
+      "source": 3961,
+      "summary_sha256": "f4df514c90dc57284687ddbfd21f1e046d714d97fe2ca18659f6dde1eda37e46"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_0/source_4142/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 4142,
+      "summary_sha256": "97b791d11c2f76e5c3a79755f458e5a47a06ddc0f8e0ef2a1c8a223ee2651f6f"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "b7d863f456bf54d079aa75bce6921dc3a0fd2d32b2311221d1f01fb81cb17e57",
+      "pairs": 2,
+      "path": "shard_0/source_4142/coupled/improving_witnesses.npz",
+      "sha256": "3103927cbb42f5e9b7eef168592de57611af9d1719bc1a494a1af9360a655542",
+      "source": 4142,
+      "summary_sha256": "50396629c293076fe88c5531e8c707e908baeea62e40e3ca8722e36b83fea01b"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "9de83d73687354b1b8e06916d61b7a8861a4ca67b7cbba4bf9e1172fc5daf574",
+      "pairs": 7,
+      "path": "shard_1/source_4439/reference_expanded/improving_witnesses.npz",
+      "sha256": "21e267eed48a19bf1df32b4a68a0473ff3cf2eb9f3b8c7320835ac6d0f81e825",
+      "source": 4439,
+      "summary_sha256": "a0cc9c2d632d71973941f848bcefd588e0c21f8714be154cb202769e4b762a0d"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "81013e44c40f2fb8aa47d904c89faf627691214bed49a80ac7385b8f8565891a",
+      "pairs": 7,
+      "path": "shard_1/source_4439/coupled/improving_witnesses.npz",
+      "sha256": "b8f5b17e7530acf22c2e8ee5bc08e9a148d754e5dcd3c0bbf62e61d1bacb9827",
+      "source": 4439,
+      "summary_sha256": "76ba22d7f6268ebcbabc0abdd7d606b54466628a073dc27382387ce9fb8065fc"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "137a11056d57079efb569ff34f53adca11638e9977fe211cadc13c1a598f1bdc",
+      "pairs": 3,
+      "path": "shard_2/source_4647/reference_expanded/improving_witnesses.npz",
+      "sha256": "9b21092f50a7e2af8a5f4b6aa1dfb15bcc8eaeff3e44fdaa40f4506c8a036823",
+      "source": 4647,
+      "summary_sha256": "291bb8595b3fa84612225713980dca6f627619ddfa1b4d70b0296a3a3bfc8833"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "1c63bd19ac079c639a925e49f5469d4f4bd9f02ca6fa564f4cad0672a217234a",
+      "pairs": 3,
+      "path": "shard_2/source_4647/coupled/improving_witnesses.npz",
+      "sha256": "bafb7573fa98cce7ab869ea00d1789ea0e2288d9dd52a71b44129d00d8785b9f",
+      "source": 4647,
+      "summary_sha256": "de98a96ae8b06beb586173596a5561366eac1b41a04443950bbecf68fa1ede2f"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "d1435f499e45a5a405e79f6f80fdbc0d9803f5cefc8ded418225460bab77ca57",
+      "pairs": 1,
+      "path": "shard_3/source_4836/reference_expanded/improving_witnesses.npz",
+      "sha256": "20316edf2bd6cbf8b552c5bed2d0d0359604f9507350d002a0a5736623c8eb6d",
+      "source": 4836,
+      "summary_sha256": "70511ec7646e53227f7bfbc94d7aff9a9413c6163bdb80432c07af1f54ddd7d9"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "601ebbe46a2d463ba3b31a5753cb467f3b809a6eec313f897f6eaa984c3f27b4",
+      "pairs": 1,
+      "path": "shard_3/source_4836/coupled/improving_witnesses.npz",
+      "sha256": "20316edf2bd6cbf8b552c5bed2d0d0359604f9507350d002a0a5736623c8eb6d",
+      "source": 4836,
+      "summary_sha256": "47023eb8112f456cf7fd2efbe8ad64cc5e48e8b2064ae373468b880d89147daf"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "5e13f9e438c181481e14fd8009449806c4f977230f07fdce7ea970dc5572db35",
+      "pairs": 1,
+      "path": "shard_0/source_4979/reference_expanded/improving_witnesses.npz",
+      "sha256": "3c32563fd181a4c34e2425ee07b8cf07e55ecaa5c73f476a496ebfa21aa95ab1",
+      "source": 4979,
+      "summary_sha256": "64b95ef620120f1277a8dde2ce713a5161f49935c4ab4b7a4628e9d0bdf78bc3"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "0b5a9b51ddbee43a5af9eed44ccf60c8f1d138679956a867ff0e398727dffbcb",
+      "pairs": 1,
+      "path": "shard_0/source_4979/coupled/improving_witnesses.npz",
+      "sha256": "95f9841ce04e14864305747f87c2b85b2a636ddfded6f17b8225c9d66cec0f48",
+      "source": 4979,
+      "summary_sha256": "3237dbcd6de4f5f9ae9c62a473a09ef4095f6dff4ea64683d42c1db96e9fff70"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "3fbd46b61c4206ee727c2a9b008d5b8f369388e58c5a275b8022a984260a61d8",
+      "pairs": 3,
+      "path": "shard_1/source_4993/reference_expanded/improving_witnesses.npz",
+      "sha256": "888084a70108045c5bdea66eec74d3335ff04f57e59a15685e5091ad5bf9e28e",
+      "source": 4993,
+      "summary_sha256": "a991228030d1cad1896f79368da79233d724d2ed6850afa0b68854d216080e3c"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "81b0ad2a065d2502f50a8c6cd5b150287d8511c7bb8e6de265f80d4908a1ef96",
+      "pairs": 3,
+      "path": "shard_1/source_4993/coupled/improving_witnesses.npz",
+      "sha256": "a69cdcf011c35e983339842ff82725a107318d3f844110ea1f599fa389bd793f",
+      "source": 4993,
+      "summary_sha256": "20b6d1ce66ce12af38a0586cea2f8885e91e5d98b778c64ad1e62c57d7e15e12"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "ed53dc6556861c7ba0c78863e47ca4d750a14b8e3e0105bef1a226ac21134f7b",
+      "pairs": 2,
+      "path": "shard_2/source_5155/reference_expanded/improving_witnesses.npz",
+      "sha256": "3096bdf1fbba5f06136680f55dda2707dcc73adb0c14aebbf0af76c61eda3ded",
+      "source": 5155,
+      "summary_sha256": "b163200f545772c3d58481ed2bdec21c068e3667bdde023a0d34af132d84c545"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "073022ebb4c85cfef73b4d7d6d07fb5f9b805517e45171d1f7a26169c7aff57a",
+      "pairs": 2,
+      "path": "shard_2/source_5155/coupled/improving_witnesses.npz",
+      "sha256": "f07e0003a427e26ae72067addf5fcad6456ff6a669218560937a4d8d01b88670",
+      "source": 5155,
+      "summary_sha256": "c917b43c0f7019c544e97fdb4a5fb6fb811161562ea6e8676d9faa4be7edb631"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_3/source_5694/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 5694,
+      "summary_sha256": "585720bd9f763a4af612346aad3a6f110742b0e0367d3dbcf36e2022ae8774e2"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_3/source_5694/coupled/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 5694,
+      "summary_sha256": "7be7cfa1663ce0a3615829f1f1e22a8f11acf4e46285f75c6ad7455ef04f0f97"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "998a483bed07febf50b6f789abee3e87f86f9ca6df6ba24a959e3bf2511a3667",
+      "pairs": 2,
+      "path": "shard_0/source_6514/reference_expanded/improving_witnesses.npz",
+      "sha256": "71723be9d33cc410ac0e6461031bbc6d68832a69b319ae8991bf949e0550eda5",
+      "source": 6514,
+      "summary_sha256": "3471632c44c7d04219c6df6205803a4db5bdc6369874e0bdc2a3f5d334423163"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "267d540fe9782f0b3f970dcb6d14d7b468992557de506d34e9d0a8d2864fb061",
+      "pairs": 2,
+      "path": "shard_0/source_6514/coupled/improving_witnesses.npz",
+      "sha256": "2d990ca5cbf946f6ab8a7ca67abe21b807485307225521d339a0de33dbee5d1a",
+      "source": 6514,
+      "summary_sha256": "1871652e494336f53275108a5ef8e2276f07d17d337b44287e72ba7aa784d8dd"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_1/source_6532/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 6532,
+      "summary_sha256": "dd8529bbf2469d93f868d60099a6addd208ad0040251a47528d4a6f90b08ccad"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_1/source_6532/coupled/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 6532,
+      "summary_sha256": "23ff9d5bf985c34e024c8f37321a39cf3972ff0d6e3a4c04b06c23fa4a4520e1"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "bb62c8463cf5b35d203e5cd3d5ab407183ef01ffe844ecc9e7825a45cb803aff",
+      "pairs": 1,
+      "path": "shard_2/source_6708/reference_expanded/improving_witnesses.npz",
+      "sha256": "31dcb7faed37799611974c711c12a87d5aaee4945ca69d8dc4becae7fe36c70d",
+      "source": 6708,
+      "summary_sha256": "2f20e6e56f1e318f242b71b70d1333670a4fe85f0631e3aa0eb936bae084badd"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "efea88729e0542fe72aefdd5cd0cd3c4045258847d3c048b122da1cbfaccb882",
+      "pairs": 1,
+      "path": "shard_2/source_6708/coupled/improving_witnesses.npz",
+      "sha256": "31dcb7faed37799611974c711c12a87d5aaee4945ca69d8dc4becae7fe36c70d",
+      "source": 6708,
+      "summary_sha256": "f83a4ad94a221e79e507f6f97bcbcd76a7605680f61f226b7e6655b58e264316"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "2b9e41780b7649652c2a65e075ea72b4c9d586f6bfc99a79946b74dfdb647005",
+      "pairs": 2,
+      "path": "shard_3/source_6853/reference_expanded/improving_witnesses.npz",
+      "sha256": "32ea7498ecbaa5ddc33f11207c2bf53d00e6f5c6dd4c06c986d0545ae3ebbf1f",
+      "source": 6853,
+      "summary_sha256": "9a9f7361541717010f214c7a74f89e08df9b99a0907ca02495a5b3ac9c8e233a"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "aab8963edb09a23f096057557d08d4740375becc34a28990d573633ddc371cc6",
+      "pairs": 2,
+      "path": "shard_3/source_6853/coupled/improving_witnesses.npz",
+      "sha256": "32ea7498ecbaa5ddc33f11207c2bf53d00e6f5c6dd4c06c986d0545ae3ebbf1f",
+      "source": 6853,
+      "summary_sha256": "d68d7f8d4b6634d3014432a8b5035d91d39065bac01df3f282c52c539e637838"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "9d1d9bc49289e9997239d7b52a06f94e17ccef135abd0652702f21de92d4543a",
+      "pairs": 5,
+      "path": "shard_0/source_6955/reference_expanded/improving_witnesses.npz",
+      "sha256": "c3b6799907a2faa7e5edd3bb313a3aa9015181c0d1a99481c03388dcd4553b7c",
+      "source": 6955,
+      "summary_sha256": "44438b7c0f02d4ceb568b7aa2e32243560f4db111ac647bf76ae2d57b6be5d22"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "03347d395b876e3c4be10cc1140442f2ca72e1f70e1d172d6250d59a5378ca6f",
+      "pairs": 5,
+      "path": "shard_0/source_6955/coupled/improving_witnesses.npz",
+      "sha256": "5230b01537680e7b977304134995037c6112182cde9097a599bf5f92728d319e",
+      "source": 6955,
+      "summary_sha256": "3d41f4c13e6ae269574d524a02a166358f8239e75dfbd8eee2b0274deca4159c"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "62df3c895df5fba0d8f7fc2575cdab40d9e62d88b63f43a0cc3c4d2447a136e8",
+      "pairs": 2,
+      "path": "shard_1/source_7115/reference_expanded/improving_witnesses.npz",
+      "sha256": "72652f7d8a6215f1c84e3002a0f2d5590c694572dbc189da2f7d59d51857dcfb",
+      "source": 7115,
+      "summary_sha256": "338edeba21a0c4b1e296a2304eb592afb80f7e94f73b1af588809360851f1060"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "cf6fffb6306860fcf8b5d9a4b786034f5f84c506698f8b69156a35860b07f99b",
+      "pairs": 2,
+      "path": "shard_1/source_7115/coupled/improving_witnesses.npz",
+      "sha256": "a177f8822420dbd40823ccd227552f0deadcca149e77eea808dc5234e8c084fb",
+      "source": 7115,
+      "summary_sha256": "4f2c758710bbc17a5bc2a5edf9e7db8d9367abec76bf71b65eed1162c155996e"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "5f0b5716ade280aa5d340355dc64fd4ca298e483e2ff19da87a61e9c7012dcbd",
+      "pairs": 5,
+      "path": "shard_2/source_7365/reference_expanded/improving_witnesses.npz",
+      "sha256": "c6cb38c86a611cad643d157382b257a3474763fa5a3d028912cef6e110fedee3",
+      "source": 7365,
+      "summary_sha256": "1ade2319fe8f15cbbb161f5869e7ed12b6ba662c08f63e2a86761e0d74bc58ed"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "6aeea2fddcd73947b7c4751a67c60c343c182561d8b72411902be8a8b016db10",
+      "pairs": 5,
+      "path": "shard_2/source_7365/coupled/improving_witnesses.npz",
+      "sha256": "c6cb38c86a611cad643d157382b257a3474763fa5a3d028912cef6e110fedee3",
+      "source": 7365,
+      "summary_sha256": "5aba19c093d84397f727ae60fca159c28603ac0fffddf4e78fcc1213a17f923f"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "2bc2fcd00646a5afed7555b567790f41f85da8ed538a09c74aa7116c4eb65552",
+      "pairs": 1,
+      "path": "shard_3/source_7646/reference_expanded/improving_witnesses.npz",
+      "sha256": "b3a1e9a7431d296646050e5d7dfc02251af66ee66be3ec62cd81be97a1f7764c",
+      "source": 7646,
+      "summary_sha256": "b05b845a09e4e54f206f70b291e4124bd1bcd8e2450b1236e07e5dace1869d69"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "a97a78c7228f81396c186371b4a75b022a2b26d364dbe2b498a546d9fc689c82",
+      "pairs": 1,
+      "path": "shard_3/source_7646/coupled/improving_witnesses.npz",
+      "sha256": "b3a1e9a7431d296646050e5d7dfc02251af66ee66be3ec62cd81be97a1f7764c",
+      "source": 7646,
+      "summary_sha256": "464eab12aebc03c6b1bb36620d3490253fd1ef53c265d208ce82cfac449b5b0c"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "162648aa0e6e7e9dd1b5c7ada8f2a7850ced29af032f9f06450ebd0aa09de0bf",
+      "pairs": 2,
+      "path": "shard_0/source_7763/reference_expanded/improving_witnesses.npz",
+      "sha256": "7bb15fdfcc1fa86730cc0d99ccc1e53d8106be3f4743489304f99fd4e57726c2",
+      "source": 7763,
+      "summary_sha256": "cd18eb5f714501dda45570e0295aa3fe11b4492af454cda1f5376cfa0ff339cf"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "df12179e9060170aa5d6afc52a3aabdf12d82632c87de09ca51d8a0b4c0c577f",
+      "pairs": 2,
+      "path": "shard_0/source_7763/coupled/improving_witnesses.npz",
+      "sha256": "43551792e8e18b5764ef86a9112670492234c15e831768bf0a148e7ec25c07bf",
+      "source": 7763,
+      "summary_sha256": "c8f0c855d02ddfb1dc0c6c83bec60d9bfbf9526032e71ba5bb3c64e37228c126"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "b74e8cf40938a203be7e310d71be2f39754ee0000ed89123323e02067ee15a12",
+      "pairs": 4,
+      "path": "shard_1/source_7800/reference_expanded/improving_witnesses.npz",
+      "sha256": "7e8ba6a8fd98f064995742d6b4fc820708948ba2c75ed495bc3d8b4896e28b1e",
+      "source": 7800,
+      "summary_sha256": "ec632b0c73ec0ba0f0de8b2afa9b8b34d782cdca102be4089077573b3091a50a"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "5daa135860bad089bc48da0d6e9f2b48310fc42cbf30524e48e635111b1e6689",
+      "pairs": 4,
+      "path": "shard_1/source_7800/coupled/improving_witnesses.npz",
+      "sha256": "17139b8b77fcd0604ddd2593d72a6f800ade35abd7739e43099aff230eec96c5",
+      "source": 7800,
+      "summary_sha256": "b63e2f1c0e4f4f3b9de4322af8b021c6f866cd73ea90eb03b9956a98abe7ae7f"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "d8ed3a6c18496d5d32334fd13280a67d68800f173267b4804063b03a1943b105",
+      "pairs": 2,
+      "path": "shard_2/source_7936/reference_expanded/improving_witnesses.npz",
+      "sha256": "9c2bbfb63e33bf2c05e2c487ecc261135286035664d34199aacddf84410fd65a",
+      "source": 7936,
+      "summary_sha256": "171ea3936bfed5f080d66bc1abfe462d90a3a85534d6d0ada1d759b66f5f6b0b"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "c271fed9f64da298e79d3af39121ee1b9baa3a6c33429af94f4ff38c1e2b46db",
+      "pairs": 2,
+      "path": "shard_2/source_7936/coupled/improving_witnesses.npz",
+      "sha256": "e4e90b0559b92be812f99d8760ed952ef20d6b12a49f1e9cf0299073624ddb11",
+      "source": 7936,
+      "summary_sha256": "f3e447c356b291fa6cb7e27310eae33b7cce7c1116a0e770486d157bdf789dee"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "14e4c7279570b99b3abe9e9dd44f4b4781e0d2965a1c0c61d6a9c886d3a7e56f",
+      "pairs": 1,
+      "path": "shard_3/source_8427/reference_expanded/improving_witnesses.npz",
+      "sha256": "4bce9d8a43f70a43952ea5a54f90b945b8f56303d90ff23c0a8b003fe31418cf",
+      "source": 8427,
+      "summary_sha256": "7488b44dbd4905f841496205b785451d0c13713bf2ae2edbf89c0af9d0b2a515"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "97ccf97f300fa1e9c616f4d3712a25a9abd79bfa38e420a1bcf1fb84469f1984",
+      "pairs": 1,
+      "path": "shard_3/source_8427/coupled/improving_witnesses.npz",
+      "sha256": "ed33aa6fd1e209077d1fd3227f86ebf866440eafbaf99330dc18b5bd342ee23d",
+      "source": 8427,
+      "summary_sha256": "b9ead851004fb5b6919c275b62634151e64314370e054996800358ed21a35d1a"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_0/source_8461/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 8461,
+      "summary_sha256": "beb72f2dcb90bc2ebe6f211cc936c20e4255320221ccd3096b5772cdbc23d533"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "4c3109ec8461ede4f553fd2098b458262bf20217f4c7fc83af08bbd84b13c6a3",
+      "pairs": 4,
+      "path": "shard_0/source_8461/coupled/improving_witnesses.npz",
+      "sha256": "b9f5c2d92e54fd8988718961478a869f777a25d90696fa50ac0d736aa071495e",
+      "source": 8461,
+      "summary_sha256": "c9971bc88f17ed1f16b8ae8b08dfbe4fc5f506b9656b1a867ac108e7ca563465"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_1/source_8598/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 8598,
+      "summary_sha256": "29f0816e8c2b07cf7026937ac6df5fed370fb38ac38daeedf66c88fcf3919290"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_1/source_8598/coupled/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 8598,
+      "summary_sha256": "4016ae330ffca3a4b3fa2f8e65cbf34cd09971ae8d4239f812ff943d4de45757"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "b65310b9b1b840ba9835543f63a38b90b32e2f675324445d9127013c4255bf3e",
+      "pairs": 5,
+      "path": "shard_2/source_8690/reference_expanded/improving_witnesses.npz",
+      "sha256": "5b1fd27f2db636798d858e492e6a452f4bd83926721d1fef863844dffeef310f",
+      "source": 8690,
+      "summary_sha256": "ecf1a17c02f4f2b7bde515874784f65e3b0d68858d9090d5118cc6232f0006d3"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "78ae24674292a5d9946c86c6551dceee95dc070770254804bc0292e8e73bd0dd",
+      "pairs": 5,
+      "path": "shard_2/source_8690/coupled/improving_witnesses.npz",
+      "sha256": "5b1fd27f2db636798d858e492e6a452f4bd83926721d1fef863844dffeef310f",
+      "source": 8690,
+      "summary_sha256": "6edabac0ef6379f89a753ac157686517cb6958a4a9112a41fafa6704de6b4757"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "3f95efec01faa642d5517f313c8cf2b61c1676a6dff9d9e93b5ac3dd7218ba88",
+      "pairs": 2,
+      "path": "shard_3/source_8724/reference_expanded/improving_witnesses.npz",
+      "sha256": "070f97f4be14c650a380dc453809d3f4b81ee40f1a88bbf55911c2baf31979d9",
+      "source": 8724,
+      "summary_sha256": "290ab1eb3d5365c0812a1c23dbb1f536c56a2cc97ed1444fe006ab6296481af9"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "01aedac384b08850a5dc3f44477d4615ef43a8d72f33e3d75e2224d0d37f8349",
+      "pairs": 2,
+      "path": "shard_3/source_8724/coupled/improving_witnesses.npz",
+      "sha256": "070f97f4be14c650a380dc453809d3f4b81ee40f1a88bbf55911c2baf31979d9",
+      "source": 8724,
+      "summary_sha256": "c8e0a227b4b0d9a8446b2c416d8d24354de18df877cc9c66b94d9d4cfb0d6007"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "d5eec926c6850baba5f22e8455d3c0c60accda4d801e506073e874ad96fd3ca7",
+      "pairs": 4,
+      "path": "shard_0/source_8782/reference_expanded/improving_witnesses.npz",
+      "sha256": "2ba4ee2d54fac3ef12c043fbe4be03f0da7461597f299aa9a9fdda32e1d7340f",
+      "source": 8782,
+      "summary_sha256": "c1a3843d8cc409ad2612d5e5c1e8aa01a43a9735313a42ef0c96b73d01380047"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "541863a727964fd338ea2f4df54a5add437f870ae67b0fa666e59d5c391dde1f",
+      "pairs": 4,
+      "path": "shard_0/source_8782/coupled/improving_witnesses.npz",
+      "sha256": "c6add9bb3ac4e37abd31e53c734795e68afc69733d2f1b548c0fe2a45fc9e712",
+      "source": 8782,
+      "summary_sha256": "48f4e62d68cd5c4f195a594f698a9b4f4aea6468d84766a6428d1af404a2b01d"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_1/source_8805/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 8805,
+      "summary_sha256": "b08740f19ec7b57f605e1d1492d469c57ac23221acfde6848500695729dc91f3"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "7e1bb63c2efd03f9adaf29d18cfb329709a8d8e9f91f9e5373b4c6938daea11d",
+      "pairs": 3,
+      "path": "shard_1/source_8805/coupled/improving_witnesses.npz",
+      "sha256": "8674ed9c24a604066d4f23afa6a9f3f0c2964ce084f20c0f66574e454689dde3",
+      "source": 8805,
+      "summary_sha256": "16125dba0bfc5258b7ed03deb3bae95998427a68d2defe00bc73ce54f7a7e152"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "005d647f805e1bccf10b4df57924b272ccd6466bc0332c306502e6578421a195",
+      "pairs": 5,
+      "path": "shard_2/source_9093/reference_expanded/improving_witnesses.npz",
+      "sha256": "aeda8c078bc55e846e979428e365f56088043505bcf49aeeb854c6d438ca794b",
+      "source": 9093,
+      "summary_sha256": "950c9fc4460d0c9eac009b53a2160e653cb75657379c604993bd1f7107ffa376"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "e623ee76834ee6e9efbb1ffd20462898e0d791aa93f3c7083d3070df1554ca10",
+      "pairs": 5,
+      "path": "shard_2/source_9093/coupled/improving_witnesses.npz",
+      "sha256": "a787ae0366b3d03909b72943dced20f2703026c76d38d285c6f8253f2f286e25",
+      "source": 9093,
+      "summary_sha256": "a9511b65ece48bce2bf5847f250b44992aeeee63ebcf70ef31f33e712aaeb9c9"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "90ed3b5a30e308b97e57fbf731ed69571b7fa165878a1d0b477eb075a4f46cf2",
+      "pairs": 2,
+      "path": "shard_3/source_9454/reference_expanded/improving_witnesses.npz",
+      "sha256": "34b7fcf43dbc59908847f983527e03bd3e4386e7d018a920e2b0f396a96b9892",
+      "source": 9454,
+      "summary_sha256": "55111b25c1fa095b070a924364f0d496d81b10b3ad93e27c606a465c8b3d04f9"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "dd05bc7e35d6e6c37abd558e5c0ff0dd02e93efe7d9d248e0f533ca7785e9070",
+      "pairs": 2,
+      "path": "shard_3/source_9454/coupled/improving_witnesses.npz",
+      "sha256": "34b7fcf43dbc59908847f983527e03bd3e4386e7d018a920e2b0f396a96b9892",
+      "source": 9454,
+      "summary_sha256": "1eab6c32ddb1cde4512c134f56e7c88a8226a3bf7a63e642007f8c842505015f"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairs": 0,
+      "path": "shard_0/source_9494/reference_expanded/improving_witnesses.npz",
+      "sha256": "ddfc0984718fbce01f2ee647dd37ec3be3feec9618a5ae0087d06e6960f863b0",
+      "source": 9494,
+      "summary_sha256": "c6b20f445cbbe4a2310a123140dfb8b5660ba4d1d68e34728493f6ff6185f4f0"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "49628877044e3a9ed5d634e9db09a186c9c3dbdc279b657657383914b5be1474",
+      "pairs": 1,
+      "path": "shard_0/source_9494/coupled/improving_witnesses.npz",
+      "sha256": "947dad6da0a632a6a6f4674d737d3ed9e92aad818f533061ba7b1726c182118c",
+      "source": 9494,
+      "summary_sha256": "f31e4f63d78dbecc46d8b15b8a2dd956fc3e5a3ac1fdef096cd8665a34db56c8"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "9220fc833dbd6779dcd028f98648ee4faa396cfad7197a8642433ba809e44b18",
+      "pairs": 3,
+      "path": "shard_1/source_9607/reference_expanded/improving_witnesses.npz",
+      "sha256": "0c0d4177af4f0f3b7e5c6f79426dc4d8a37ecfe1a7016367788075ad0b0c9564",
+      "source": 9607,
+      "summary_sha256": "8561469af3b98cbf3b26415dc1f1e973f55aefeccbae8c96737992029306a12c"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "c9d06c2e7ff44ac4faa089c108b0a77c2de5983db53fb998c1d2ef440997d16b",
+      "pairs": 3,
+      "path": "shard_1/source_9607/coupled/improving_witnesses.npz",
+      "sha256": "300c65b13350802aeb2096b718859db0cd9a2337b687679b677af35eb1950ee8",
+      "source": 9607,
+      "summary_sha256": "bfc9f750534da305a6c320a0534331ada5712b4822b6a9c2c484fed2fc5838ef"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "a8e435c13f2900db102a74facabd19dea215f38bb8512153e6662937919aebb8",
+      "pairs": 1,
+      "path": "shard_2/source_9659/reference_expanded/improving_witnesses.npz",
+      "sha256": "836d19997f3b9ce60f3d026fb1b4cd5a4a2e12fc732198354e0eda005927d757",
+      "source": 9659,
+      "summary_sha256": "60252235bf81f43463e1718538b65068f3296d8bfd12abf4672ca68d53af274d"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "073c8737673d556138277f4786785b2a1d2483c0f2697046271243779dcaf8a7",
+      "pairs": 1,
+      "path": "shard_2/source_9659/coupled/improving_witnesses.npz",
+      "sha256": "dee84d3f8eead29c608b40a4871b7ee802acbbbe44b1d098ff17da499e77bab8",
+      "source": 9659,
+      "summary_sha256": "af0c5d8709ee1ec2e459c4437f586b5272be92d34d8036c268de4ef75eda0de9"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "0fcf3a97dad40e1b80dd258f95c0d5fc945f9fb38041c69d0677e72f394d6977",
+      "pairs": 1,
+      "path": "shard_3/source_9681/reference_expanded/improving_witnesses.npz",
+      "sha256": "03ab039aaf64d801df4a882b094527dd913dc96a0bd8825b3733758daa2b09b2",
+      "source": 9681,
+      "summary_sha256": "7294c4b5ec4cba91808fc82705849157290bc5e0a39a21490a63623d780ec283"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "067a668754e87f1a61602ef247f7d4d5f02a2a6e48af4d72a4b0857a434f32c0",
+      "pairs": 1,
+      "path": "shard_3/source_9681/coupled/improving_witnesses.npz",
+      "sha256": "03ab039aaf64d801df4a882b094527dd913dc96a0bd8825b3733758daa2b09b2",
+      "source": 9681,
+      "summary_sha256": "f0fac496ca44b534e1b411449f287873b5eeac24e2c94ba3d666c85ab6089cde"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "2165dafacca1fab20a4285314acc04417ea4c7972d85ecb9ac25a332cec846c1",
+      "pairs": 8,
+      "path": "shard_0/source_9735/reference_expanded/improving_witnesses.npz",
+      "sha256": "f081c22d0cf74c2497c708bcfcb7bdc5b4f176133153a6c22bae178a4d636e65",
+      "source": 9735,
+      "summary_sha256": "047edcf23d015e2e0beafa5ed8f6ee0b4f09d623ad3385499d7816df98e3444a"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "d076135d06e77c02836bad67a89a946046309a36d0a88eb6f5126bcc81ea46b6",
+      "pairs": 4,
+      "path": "shard_0/source_9735/coupled/improving_witnesses.npz",
+      "sha256": "7b163ba79f767d7ec059e881bfaf176266c538c4baf37181965e3c440614c318",
+      "source": 9735,
+      "summary_sha256": "c0f0dd6c74b039712eee6280bc0b3833acccbe0eb7c6142783f4d2857260088d"
+    },
+    {
+      "arm": "reference_expanded",
+      "events_sha256": "8735fbd0a990be2f043248c4941a85a97b4241a9a00cc44b889dad045f3c99aa",
+      "pairs": 2,
+      "path": "shard_1/source_9821/reference_expanded/improving_witnesses.npz",
+      "sha256": "244c372e0a818a666ec2b78d29209f26387e0a3905c0c62a260f6c58feb39466",
+      "source": 9821,
+      "summary_sha256": "78bcaedff702b34d83e3f9a5f0a594bf4ecca2f7d0f371dffa3bbf4fb40194e5"
+    },
+    {
+      "arm": "coupled",
+      "events_sha256": "036084e227e39722933f79917174271edeb40a4c408ab0f0bb4a4b3456e45a8e",
+      "pairs": 2,
+      "path": "shard_1/source_9821/coupled/improving_witnesses.npz",
+      "sha256": "b59ef02e36e7f26545ffc1392ceb2474de794b413873e1df6434d9ddd60d0a5e",
+      "source": 9821,
+      "summary_sha256": "714bbfcd389a55be5a9ba02407b8094498d6555de7c6d327c32e683f2d7fc354"
+    }
+  ],
+  "no_search_modules_or_hooks": true,
+  "no_unplanned_sources_evaluated": true,
+  "pair_identity_definition": "SHA256 of dataset, source ID, target cell, and sorted SHA256 digests of the two uint8 images",
+  "per_arm": {
+    "coupled": {
+      "accepted_pair_occurrences": 115,
+      "distinct_unordered_source_pairs": 115,
+      "robust_source_ids": [
+        309,
+        351,
+        675,
+        1213,
+        1381,
+        1825,
+        2196,
+        2473,
+        3006,
+        3033,
+        3191,
+        3465,
+        3648,
+        3868,
+        3961,
+        4142,
+        4439,
+        4647,
+        4836,
+        4979,
+        4993,
+        5155,
+        6514,
+        6708,
+        6853,
+        6955,
+        7115,
+        7365,
+        7646,
+        7763,
+        7800,
+        7936,
+        8427,
+        8461,
+        8690,
+        8724,
+        8782,
+        8805,
+        9093,
+        9454,
+        9494,
+        9607,
+        9659,
+        9681,
+        9735,
+        9821
+      ],
+      "robust_sources": 46,
+      "source_arm_files": 50,
+      "source_denominator": 50
+    },
+    "reference_expanded": {
+      "accepted_pair_occurrences": 103,
+      "distinct_unordered_source_pairs": 103,
+      "robust_source_ids": [
+        309,
+        675,
+        1213,
+        1381,
+        1825,
+        2196,
+        2473,
+        3006,
+        3033,
+        3191,
+        3465,
+        3648,
+        3868,
+        4439,
+        4647,
+        4836,
+        4979,
+        4993,
+        5155,
+        6514,
+        6708,
+        6853,
+        6955,
+        7115,
+        7365,
+        7646,
+        7763,
+        7800,
+        7936,
+        8427,
+        8690,
+        8724,
+        8782,
+        9093,
+        9454,
+        9607,
+        9659,
+        9681,
+        9735,
+        9821
+      ],
+      "robust_sources": 40,
+      "source_arm_files": 50,
+      "source_denominator": 50
+    }
+  },
+  "replay_cpu_seconds": 0.5457348880000001,
+  "replay_script_sha256": "0bcd14f16bf48359f65e684618c4a9b827c4b3430636bb6c745d3abab20483db",
+  "replay_wall_seconds": 0.5463122130022384,
+  "run_setup_files": [
+    "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/comparison/PR_Experiences_CPU_2026-12-09/equal_cpu_work/runs_primary/shard_0/setup.json",
+    "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/comparison/PR_Experiences_CPU_2026-12-09/equal_cpu_work/runs_primary/shard_1/setup.json",
+    "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/comparison/PR_Experiences_CPU_2026-12-09/equal_cpu_work/runs_primary/shard_2/setup.json",
+    "/workspace/scratch/1b1ed4627dc9/github_review/replay_inputs/comparison/PR_Experiences_CPU_2026-12-09/equal_cpu_work/runs_primary/shard_3/setup.json"
+  ],
+  "skipped_files": [],
+  "source_arm_files": 100,
+  "source_denominator": 50,
+  "status": "PASS",
+  "timing_qualification": "This rechecks saved pixels and numerical certificates. Event CPU times are checked for consistency, not remeasured; search regeneration is required to reproduce timing.",
+  "total_pairs_revalidated": 218,
+  "verifier_sha256": "45f643746f3864065650587de6f98cea086cf8d0381bab16a82dcfb1f0a80eca"
+}

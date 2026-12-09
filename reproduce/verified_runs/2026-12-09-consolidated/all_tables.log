@@ -1,0 +1,167 @@
+
+Table 1: Sources with switch | exact | robust
+Disjoint / Affine / Four sites: 48 | 48 | 25
+Disjoint / Affine / Prouhet: 35 | 35 | 2
+Disjoint / Affine / Narrow path: 19 | 0 | 0
+Disjoint / Forest / Four sites: 37 | 37 | 2
+Disjoint / Forest / Prouhet: 42 | 42 | 0
+Disjoint / Forest / Narrow path: 41 | 0 | 0
+Overlapping / Affine / Four sites: 30 | 30 | 8
+Overlapping / Affine / Prouhet: 18 | 18 | 0
+Overlapping / Affine / Narrow path: 10 | 0 | 0
+Overlapping / Forest / Four sites: 54 | 54 | 1
+Overlapping / Forest / Prouhet: 34 | 34 | 0
+Overlapping / Forest / Narrow path: 33 | 0 | 0
+
+Table 2: Initial | Energy | Gradient
+Learned patch filters: 185 | 202 | 267
+RGB-Haar filters: 19 | 37 | 31
+
+Table 3a: Sources | Reference | Added | Final
+Original, primary: 50 | 37 | 8 | 45
+Analytic, secondary: 20 | 1 | 3 | 4
+Original, same secondary: 20 | 14 | 4 | 18
+
+Table 3b: With <=6 | Only >6 | Base+<=6 | Base+all
+Original: 6 | 2 | 43 | 45
+Analytic: 2 | 1 | 3 | 4
+
+Table 4: Contrast patches | SourceSSE A | SourceSSE B | PairSSE | Winner A | Winner B
+Constructed cell: 32 | 32 | 32 | 128 | 1 | 1
+573, cell0: 4 | 15742 | 16070 | 13000 | 8 | 3
+651, cell2: 12 | 45040 | 44760 | 19200 | 9 | 0
+
+Table 5a: Count | Share of400 (%)
+Constant teacher: 350 | 87.5
+Nonconstant capable: 17 | 4.25
+Incompatible: 28 | 7
+Ineligible: 5 | 1.25
+
+Table 5b: Relative saving (%) | 95% lower | 95% upper
+Teacher-image evaluations: 4.431 | 2.865 | 6.137
+
+Table S1: Plain CPU seconds | Bounded CPU seconds
+Original/initial: 6.124 | 8.628
+Original/energy: 17.673 | 17.74
+Original/gradient: 72.8 | 69.525
+Analytic/initial: 7.357 | 8.586
+Analytic/energy: 45.112 | 10.893
+Analytic/gradient: 195.702 | 21.564
+
+Table S2: Initial | Energy | Gradient
+30dB: 228 | 236 | 311
+35dB: 185 | 202 | 267
+40dB: 103 | 113 | 138
+
+Table S3: Sources | Pairs | CPU (s)
+Disjoint / Four sites: 200 | 16972 | 0.12
+Disjoint / Prouhet: 200 | 18231 | 0.14
+Disjoint / Narrow path: 199 | 25172 | 6.23
+Overlapping / Four sites: 199 | 58517 | 0.47
+Overlapping / Prouhet: 181 | 34280 | 0.33
+Overlapping / Narrow path: 199 | 75982 | 11.96
+
+Table S4: With ratios (%) | Without ratios (%)
+Disjoint/affine: 50.02 | 49.65
+Disjoint/forest: 51.33 | 51
+Overlapping/affine: 52.62 | 52.43
+Overlapping/forest: 54.29 | 54.04
+
+Table S5: Matched | Ordered winners | Robust
+Learned / disjoint / affine: 30 | 6 | 3
+Learned / disjoint / forest: 30 | 1 | 0
+Learned / overlapping / forest: 30 | 0 | 0
+Haar / overlapping / affine: 30 | 0 | 0
+Haar / overlapping / forest: 30 | 0 | 0
+
+Table S6: Sources | Screened | ResNet-20 | ResNet-56 | Both
+CIFAR-10 discovery: 400 | 92 | 8 | 4 | 3
+CIFAR-10 confirmation: 200 | 65 | 4 | 1 | 0
+CIFAR-10.1 v6: 200 | 62 | 9 | 3 | 1
+
+Table S7: CIFAR-10.1 (40 sources) | CIFAR-10 (20 sources)
+Any class change: 249 | 99
+36-image nonmodal fraction: 365 | 143
+Smallest source margin: 328 | 131
+Full-grid nonmodal fraction: 373 | 140
+Cubic CV: 402 | 151
+Cubic exclusion then CV: 408 | 153
+
+Table S8: Candidates | Switch | Swap | Certified | Strong | Historical
+Drexel / Direct: 1406 | 18 | 12 | 0 | 0 | 0
+Drexel / Second order: 1403 | 18 | 12 | 0 | 0 | 0
+Drexel / Full projection: 1159 | 18 | 18 | 18 | 7 | 17
+KTH / Direct: 714 | 9 | 5 | 0 | 0 | 0
+KTH / Second order: 718 | 9 | 6 | 0 | 0 | 0
+KTH / Full projection: 568 | 9 | 9 | 9 | 3 | 9
+
+Table S9: Eligible pairs | Crossed targets | Certified pairs | Certified specimens | Specimens tested
+Wavelet / Drexel: 1587 | 0 | 0 | 0 | 19
+Wavelet / KTH: 762 | 4 | 1 | 1 | 44
+Prototype / Drexel: 1353 | 13 | 11 | 2 | 19
+Prototype / KTH: 804 | 11 | 6 | 4 | 44
+
+Table S10: Eligible pairs | Swap | Two donors | Six donors | Objects
+Affine 24 PCs / Left: 1834 | 146 | 97 | 2 | 2
+Affine 24 PCs / Right: 2088 | 208 | 149 | 7 | 2
+Quadratic 24 PCs / Left: 1193 | 147 | 103 | 7 | 2
+Quadratic 24 PCs / Right: 1677 | 153 | 84 | 9 | 2
+Affine full / Left: 936 | 4 | 0 | 0 | 0
+Affine full / Right: 1300 | 12 | 0 | 0 | 0
+
+Table S11: Switch | Drexel | KTH
+Original grid: 26 | 17 | 9
+Channel-wise 8 bit: 8 | 0 | 0
+Channel-wise 16 bit: 26 | 0 | 0
+Symmetric 8 bit: 1 | 0 | 0
+Symmetric 16 bit: 25 | 9 | 7
+
+Table S12: Pairs or paths | Switches | Exact | Certified
+Drexel recorded: 6039 | 2694 | 0 | 0
+KTH recorded: 2376 | 1057 | 0 | 0
+Drexel two-light paths: 864 | 864 | 0 | 1
+Drexel gain 8 bit: 144 | 104 | 0 | 0
+Drexel gain 16 bit: 144 | 105 | 0 | 1
+
+Table S13: IDs | Queries | Correct | Control | Zero | Inversion | Minimum cost
+Igneous: 27 | 162 | 114 | 70 | 70 | 92 | 15.9
+Drexel: 20 | 120 | 75 | 27 | 27 | 93 | 11.77
+Metamorphic: 18 | 108 | 84 | 47 | 48 | 60 | 12.52
+COIL-100: 100 | 1100 | 668 | 625 | 633 | 467 | 12.83
+
+Table S14: Linux 2.8 | Windows 2.8 | Windows 2.13 | Reference
+Drexel fine grid: 17 | 17 | 17 | 17
+KTH fine grid: 9 | 9 | 8 | 9
+Drexel symmetric 16 bit: 4 | 3 | 4 | 9
+KTH symmetric 16 bit: 6 | 6 | 5 | 7
+Any two winners: 62 | 51 | 49 | 41
+Original ordered winners: 62 | 50 | 49 | 41
+
+Table S15: Witnesses | Existence resolved | Search CPU seconds | Total CPU seconds
+Context/root: 7 | 40 | 6.684 | 18.706
+Context/prefix: 7 | 40 | 4.189 | 16.212
+Context/no decision bound: 7 | 40 | 71.007 | 83.029
+Cost-only Pareto: 3 | 3 | 0.026 | 12.049
+Enumeration: 7 | 40 | 122.753 | 134.775
+
+Table S16: Difference (pp) | 95% lower | 95% upper
+DINOv3/AUC: 2.522 | 1.377 | 3.668
+DINOv3/oracle: 3.142 | 1.937 | 4.346
+ResNet18/AUC: 3.152 | 2.044 | 4.26
+ResNet18/oracle: 3.721 | 2.574 | 4.867
+
+Table S17: CPU cap (s) | Reference | Coupled | Difference (pp) | Paired 95% lower | Paired 95% upper
+CIFAR-10 (50 sources), 1s: 1 | 37 | 37 | 0 | 0 | 0
+CIFAR-10 (50 sources), 5s: 5 | 40 | 39 | -2 | -6 | 0
+CIFAR-10 (50 sources), 15s: 15 | 40 | 39 | -2 | -6 | 0
+CIFAR-10 (50 sources), 30s: 30 | 40 | 39 | -2 | -6 | 0
+CIFAR-10 (50 sources), 60s: 60 | 40 | 41 | 2 | 0 | 6
+CIFAR-10 (50 sources), 180s: 180 | 40 | 46 | 12 | 4 | 20
+CIFAR-10.1 (20 sources), 1s: 1 | 13 | 13 | 0 | 0 | 0
+CIFAR-10.1 (20 sources), 5s: 5 | 14 | 13 | -5 | -10 | 0
+CIFAR-10.1 (20 sources), 15s: 15 | 14 | 13 | -5 | -10 | 0
+CIFAR-10.1 (20 sources), 30s: 30 | 14 | 13 | -5 | -10 | 0
+CIFAR-10.1 (20 sources), 60s: 60 | 14 | 15 | 5 | -5 | 15
+CIFAR-10.1 (20 sources), 180s: 180 | 14 | 18 | 20 | 10 | 30
+
+Verified 22 current PR tables from deposited records. No neural inference or search was run.

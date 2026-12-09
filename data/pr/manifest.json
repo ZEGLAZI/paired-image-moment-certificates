@@ -88,8 +88,8 @@
       "id": "completion400",
       "name": "Prototype_PR_Confirmation_400.zip",
       "role": "Fixed-active context-completion study on 400 CIFAR-10 sources",
-      "bytes": 63031135,
-      "sha256": "0fd419c9c9775b0816e21df3fa077df0cd04d7af2440e87fc31a8169cb987550",
+      "bytes": 63031742,
+      "sha256": "80d7a79a01d0006dd488d0b46aa3e92bddc8819af39a63a1a5106871c5efc7e4",
       "parts": [
         {
           "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part001",
@@ -128,11 +128,11 @@
         },
         {
           "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part008",
-          "bytes": 4310879,
-          "sha256": "99c87e6c8ce155ef4981ad41073350277a07a8c4362b26b50ffc25377240386b"
+          "bytes": 4311486,
+          "sha256": "2133c6f4c21d7a347906c2aaffafe9b829a60d96faf033d76ff0ecee85d5804e"
         }
       ],
-      "publication_profile": "Public scientific copy; see PUBLIC_CURATION.json for original archive and retained scientific-member hashes, with non-scientific editorial notes omitted."
+      "publication_profile": "Public scientific copy. PUBLIC_CURATION.json records omitted editorial material and explicit runtime-path redactions in two portability reports. All numerical code, models, pixels, protocols, source-level outcomes and certificates are unchanged."
     },
     {
       "id": "vit_audit",
@@ -463,6 +463,20 @@
         }
       ],
       "publication_profile": "Restricted to the studies and claims in Supplement S10/S12 and Tables S15/S16. Unreported campaigns and administrative material omitted; benchmark provenance and inspected numerical schemas documented in PUBLIC_CONTINUATION_SCOPE_REVIEW.md and PUBLIC_CURATION.json."
+    },
+    {
+      "id": "comparison",
+      "name": "PR_Experiences_CPU_2026-12-09.zip",
+      "role": "Fixed expanded-reference comparison, CIFAR-10.1 transfer, native witness pixels and complete source records for Section 6.5 and Supplement S14/Table S17",
+      "bytes": 5149407,
+      "sha256": "6333564145df4eaa6e345bd675cacfb80107d878e99539ee5cf19424b9c873dc",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/comparison/PR_Experiences_CPU_2026-12-09.zip",
+          "bytes": 5149407,
+          "sha256": "6333564145df4eaa6e345bd675cacfb80107d878e99539ee5cf19424b9c873dc"
+        }
+      ]
     }
   ],
   "notes": [

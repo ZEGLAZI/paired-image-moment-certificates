@@ -1,47 +1,42 @@
-# Presentation assets from archived evidence
+# Manuscript figures and archived inputs
 
-These are new presentation files. The drawing scripts preserve the inherited figures and all research results.
-The integrated manuscript separately revises its prose and structure. No model,
-descriptor, search, training or inference was run to generate these assets.
+The four vector PDFs in this directory are the manuscript's main figures.
+The drawing scripts use archived pixels, measurements and certificates and
+preserve the recorded results. Generating the figures requires no model
+training, descriptor extraction, candidate search or new inference.
 
-## Integration
+## Figure files and dimensions
 
 All four PDFs have a width of **114 mm** and embedded Times New Roman text.
-Include them with `width=\linewidth`, including Figure 1: the inherited
-`0.94\linewidth` would reduce its smallest text below 8 pt. Heights exclude
-manuscript captions.
+The manuscript includes them with `width=\linewidth`, preserving a minimum
+label size of 8 pt. Heights exclude manuscript captions.
 
-| Proposed figure | PDF | Height | Smallest text |
+| Figure | PDF | Height | Smallest text |
 |---|---|---:|---:|
-| 1, native pair | `native_intervention_overview.pdf` | 46.0 mm | 8.1 pt |
-| 2, method | `construction_framework.pdf` | 57.9 mm | 8.0 pt |
-| 3, confirmation | `frozen_validation_sse.pdf` | 100.0 mm | 8.0 pt |
-| 4, witnesses | `construction_witnesses.pdf` | 68.4 mm | 8.0 pt |
+| 1, native pair | [native_intervention_overview.pdf](native_intervention_overview.pdf) | 46.0 mm | 8.1 pt |
+| 2, method | [construction_framework.pdf](construction_framework.pdf) | 57.9 mm | 8.0 pt |
+| 3, confirmation | [frozen_validation_sse.pdf](frozen_validation_sse.pdf) | 100.0 mm | 8.0 pt |
+| 4, witnesses | [construction_witnesses.pdf](construction_witnesses.pdf) | 68.4 mm | 8.0 pt |
 
-The integrated, numbered captions are exported in
-`submission_files/Figure_captions.md` and `submission_files/Figure_captions.tex`.
-The new method and witness figures add 126.3 mm of graphic height. The revised
-native example adds 9 mm relative to its 37 mm predecessor, while the revised
-confirmation plot saves about 18 mm. Thus the net graphic addition is about
-117 mm, before captions, spacing and float placement. This does not predict the
-final document page count.
+The numbered captions are available in
+[Figure_captions.md](../submission_files/Figure_captions.md) and
+[Figure_captions.tex](../submission_files/Figure_captions.tex).
 
 ## Provenance and exact scope
 
 ### Native pair 6109
 
-The original raw source RGB archive was not available among the local figure
-inputs. The five existing PDF raster objects (three 143×143 displays, a 120×120
-difference display and the 135×9 colour scale) are therefore preserved exactly,
-with their two original target-cell frames. No new raw decoding or inferred
-zoom is claimed. Decoded-raster SHA values are checked before and after the
-layout change.
+Figure 1 preserves five raster objects from the original PDF: three 143×143
+displays, a 120×120 difference display and the 135×9 colour scale, with their
+two original target-cell frames. The original raw source RGB archive was not
+available among the figure inputs, so no new raw decoding or inferred zoom is
+claimed. Decoded-raster SHA values are checked against the inherited objects.
 
 The rounded values 8.20 and 4.74 and equality of the other 179 inputs already
-appear in the inherited introductory text. The new annotation explicitly
+appear in the inherited introductory text. The annotation explicitly
 limits these displayed target values to the overlapping-window head; they are
 not class scores. `pedagogy_inputs/figure1_annotations.json` records that
-documentary source and its SHA at preparation.
+documentary source and its SHA.
 
 ### Three native witnesses
 
@@ -73,22 +68,23 @@ and explicitly separate scales, 0–2 and 0–36.
 All three coverage stacks and all eleven selected chain/source cost records
 are required to equal `native_figures_original_receipt.json`. The CSV and JSON
 input hashes also equal that historical receipt. No new inferential statistic
-is computed. The plot now labels the right panel as pixel distortion and
+is computed. The plot labels the right panel as pixel distortion and
 explicitly distinguishes SSE from running time. Absence of a six-site point
 remains absence in the recorded finite portfolio.
 
 ### Method schematic
 
-This is a vector explanatory diagram, not a result or new algorithm. The
-highlighted exact projection is conditional on the fixed family and integer
-sum/parity constraints. It is followed by finite integer pursuit, common
-completion and validation. The separate exact quartet-placement branch is
-not misleadingly appended to this coupled constructor. A source-level
-impossibility is never inferred from exhaustion or a family exclusion.
+The diagram describes the coupled constructor. Its exact projection is
+conditional on the fixed family and integer sum/parity constraints. It is
+followed by finite integer pursuit, common completion and validation. The
+exact quartet-placement construction is described separately in the
+manuscript. Exhausting the search or excluding a family does not establish
+source-level impossibility.
 
 ## Reproduction
 
-The two new scripts are in `sources/reproduce/`:
+The drawing scripts are in `sources/reproduce/`. Run these commands from
+the repository's `sources/` directory:
 
 ```bash
 python reproduce/prepare_pedagogical_figure_inputs.py \
@@ -96,15 +92,14 @@ python reproduce/prepare_pedagogical_figure_inputs.py \
 python reproduce/make_pedagogical_figures.py
 ```
 
-The first command is unnecessary when the supplied `pedagogy_inputs/` is
+The first command is unnecessary when the supplied `figures/pedagogy_inputs/` is
 present. It copies only the required small evidence files, verifies their
 historical hashes and refuses to replace different bytes. The drawing command
 locates the installed Times New Roman regular and bold files with fontconfig;
 `--font-dir` is an explicit alternative. No font files are redistributed.
 Dependencies: NumPy, Matplotlib, Pillow, PyMuPDF and ReportLab.
 
-`pedagogical_figure_receipt.json` records hashes, dimensions, fonts, raster
-parity and retained numerical records. `pedagogical_visual_review.json` records
-the separate visual inspection of all four final renderings. PNG previews in
-`pedagogy_render/` are presentation checks, not new evidence. Final placement and the 35-page principal have been checked in the complete
-revision dossier; its `validation/` receipts record the page inspections.
+[pedagogical_figure_receipt.json](pedagogical_figure_receipt.json) records
+hashes, dimensions, fonts, raster parity and retained numerical records.
+[pedagogical_visual_review.json](pedagogical_visual_review.json) records the
+separate visual inspection of all four figures.

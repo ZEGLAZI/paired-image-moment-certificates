@@ -2,7 +2,7 @@
   "status": "PASS_PRESENTATION_PROVENANCE_AND_PDF_BOUNDS",
   "no_model_inference_search_or_new_statistics": true,
   "input_manifest_sha256": "9e63b57306df79c1151e196a2d0cad006ca90f559e8d7ebd3d969785a633b06c",
-  "script_sha256": "eb1c9df5595e8fc0070a1c96869faa2b4a19ea83bf001c1751a75094cbcfbefc",
+  "script_sha256": "5f618ac857fb08936723883372654a6c0ed332b624c5b6297aa08755f13411ac",
   "fonts": {
     "regular": {
       "path": "/home/agent/.local/share/fonts/pr_times_new_roman/Times.TTF",
@@ -448,7 +448,7 @@
       "text_bboxes_outside_page": []
     },
     "frozen_validation_sse": {
-      "sha256": "b67cccc0047704343a28e14b38c28c88ac20c10d72455124a45db307c79d3def",
+      "sha256": "15cb8209c2d53df9991be99890b0de5a16678c5dd6b691d8482af50ff09a77f1",
       "width_mm": 113.99999677870008,
       "height_mm": 100.00000076293944,
       "text_spans": 56,
@@ -464,5 +464,42 @@
   "schema_footer_revision": {
     "scope": "Three requested text changes only; page size and other figures unchanged",
     "other_three_pdf_hashes_unchanged": true
+  },
+  "annotation_revision": {
+    "only_text_change": {
+      "from": "Pixel SSE measures image distortion, not elapsed time.",
+      "to": "Pixel SSE measures image distortion."
+    },
+    "data_inputs_unchanged": true,
+    "figure_geometry_and_style_unchanged": true
+  },
+  "chain_annotation_revision": {
+    "only_text_change": {
+      "from": "O/A: original/analytic bank. Dashed line: source SSE budget 63,168.",
+      "to": "O/A: original/analytic measurement chain. Dashed line: source SSE budget 63,168."
+    },
+    "data_inputs_unchanged": true,
+    "figure_geometry_and_style_unchanged": true,
+    "all_plot_vector_objects_unchanged": true,
+    "other_text_spans_unchanged": true,
+    "other_three_figure_hashes_unchanged": true,
+    "changed_pixels_outside_annotation_at_216dpi": 0,
+    "annotation_font": "TimesNewRomanPSMT",
+    "annotation_font_pt": 8.199999809265137,
+    "annotation_bbox_pt": [
+      37.16220474243164,
+      255.45726013183594,
+      310.9192810058594,
+      264.5510559082031
+    ],
+    "annotation_right_margin_pt": 12.230316162109375,
+    "no_latex_or_caption_changes": true,
+    "no_model_inference_search_or_new_statistics": true
+  },
+  "chain_annotation_visual_inspection": {
+    "status": "PASS",
+    "reviewed_render_dpi": 216,
+    "annotation_readable_single_line": true,
+    "no_clipping_or_overlap": true
   }
 }

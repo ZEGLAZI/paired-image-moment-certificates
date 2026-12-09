@@ -1,4 +1,4 @@
-# Reproducing the Pattern Recognition submission
+# Reproducing the experiments
 
 Run the commands below from the repository root using Python 3.12. Keep
 archive contents unchanged and choose new output directories for each replay.
@@ -12,22 +12,23 @@ python -m pip install -r reproduce/requirements-pr.txt
 python reproduce/download_pr_artifacts.py
 ```
 
-The complete deposit comprises **18 archives**: ten current packages identified
+The complete deposit comprises **19 archives**: eleven current packages identified
 in `data/pr/manifest.json`, plus the eight historical study archives. The table
-runner uses twelve of those archives; the others support deeper interface,
+runner uses thirteen of those archives; the others support deeper interface,
 execution and neural replay checks. The download helper reconstructs the ZIP
 files and checks their digests. The historical `cviu-v1.19` archive names S1–S8
 remain unchanged; they are not the current supplement's section or table numbers.
 
-## 2. Reconstruct the five main and sixteen supplementary tables
+## 2. Reconstruct the five main and seventeen supplementary tables
 
 ```sh
 python reproduce/pr_tables.py --archives archives
 python reproduce/pr_tables.py --archives archives --table 1
 python reproduce/pr_tables.py --archives archives --table S15 --table S16
+python reproduce/pr_tables.py --archives archives --table S17
 ```
 
-The first command checks all 21 tables. Any identifier `1`–`5` or `S1`–`S16`
+The first command checks all 22 tables. Any identifier `1`–`5` or `S1`–`S17`
 selects the corresponding current table; `--table` can be repeated. To retain
 the measured rows and input hashes in a new receipt:
 
@@ -41,12 +42,20 @@ compared with a separate transcription of the printed values. In particular,
 the program reconstructs the frozen source unions, counts contrast support
 directly from saved pixels, recomputes Table 4's source/pair squared errors and
 frozen affine winners, regenerates Table 5's 10,000 paired bootstrap samples,
-and reconstructs S16's AUC and stratified ratio intervals from source records.
+reconstructs S16's AUC and stratified ratio intervals from source records, and
+reruns the frozen event analysis for S17. The last calculation uses the saved
+source/arm events, panels and bootstrap plan, without using the delivered
+coverage tables as inputs.
 
 These are checks of deposited observations. Counts do not become independent
 observations when the same sources are reused across operators or panels.
 The two twenty-image confirmation rows retain their subset relationship to
 the primary fifty-image panel.
+
+The [comparison and transfer guide](COMPARISON_AND_TRANSFER.md) gives the
+separate pixel-replay and search-regeneration commands for Section 6.5,
+Supplementary Section S14 and Table S17. It distinguishes the strengthened
+reference from the earlier 37/50 historical reference.
 
 ## 3. Replay the native pixel and exact arithmetic certificates
 

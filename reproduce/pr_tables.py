@@ -1,8 +1,10 @@
 """Reconstruct the current PR tables from deposited study records.
 
 This command aggregates saved observations. Table 4 additionally re-extracts
-native pixel costs and the frozen affine winners. It does not rerun searches,
-train models, invoke the ViT teacher, or measure new experiment timings.
+native pixel costs and the frozen affine winners. Table S17 reruns the frozen
+analysis from source/arm events, saved pixels and the class-stratified bootstrap
+plan in a temporary directory. It does not rerun searches, train models, invoke
+the ViT teacher, or measure new experiment timings.
 See PR_TABLE_MAP.md for the input and verification level of every table.
 """
 from __future__ import annotations
@@ -20,6 +22,7 @@ import numpy as np
 import pandas as pd
 
 import article_tables as historical
+from comparison_tables import COMPARISON, comparison
 
 ROOT = Path(__file__).resolve().parents[1]
 NATIVE = "PR_Realisation_Native_Code_et_Certificats.zip"
@@ -36,7 +39,7 @@ HISTORICAL = {
     "S9": ("6", "6"), "S10": ("7", "7"), "S11": ("B.1", "B.1"),
     "S12": ("B.2", "B.2"), "S13": ("B.3", "B.3"), "S14": ("C.1", "C.1"),
 }
-TABLES = [str(x) for x in range(1, 6)] + [f"S{x}" for x in range(1, 17)]
+TABLES = [str(x) for x in range(1, 6)] + [f"S{x}" for x in range(1, 18)]
 
 
 def require(condition, message):
@@ -101,7 +104,7 @@ def completion(studies):
 def frozen_confirmation(studies):
     archive = studies[NATIVE]
     freeze = read_json(archive, FRESH + "freeze.json")
-    results, coverage, support, timing = {}, [], [], []
+    results, coverage, support = {}, [], []
     for bank in ("original", "analytic"):
         path = FRESH + f"run_{bank}/"
         summary = read_json(archive, path + "summary.json")
@@ -144,16 +147,14 @@ def frozen_confirmation(studies):
                 "Frozen aggregate counts disagree")
         coverage.append([len(ids), len(base_ids), len(added), len(base_ids | added)])
         support.append([len(small), len(large - small), len(base_ids | small), len(base_ids | added)])
-        t = summary["timing"]
-        timing.append([round(t["baseline_generation_cpu_seconds"] + t["baseline_controls_cpu_seconds"], 2),
-                       round(t["new_generation_axes_common_and_replay_cpu_seconds"], 2),
-                       round(t["invocation_cpu_seconds"], 2)])
         results[bank] = (set(ids), base_ids, added)
     ids, _, _ = results["analytic"]
     primary, base_ids, added = results["original"]
     require(ids <= primary and len(ids) == 20, "The secondary panel is not the frozen subset")
     coverage.append([len(ids), len(base_ids & ids), len(added & ids), len((base_ids | added) & ids)])
-    return {"3a": coverage, "3b": support, "3c": timing}
+    # Historical timing records remain in each archived summary. The final
+    # manuscript's Table 3 contains only coverage and support ablation.
+    return {"3a": coverage, "3b": support}
 
 
 def native_codes(images, pre):
@@ -233,7 +234,9 @@ def natural_context(studies):
         sampled.append(weights @ x / 400)
     sampled = np.concatenate(sampled)
     costs = []
-    for col in (4, 0):
+    # Host elapsed phase times remain in the archives and Supplementary
+    # Section S11; the final Table 5 reports image evaluations alone.
+    for col in (4,):
         a, b = x[:, col], x[:, col + 1]
         sa, sb = sampled[:, col], sampled[:, col + 1]
         estimate = 100 * np.sum(b - a) / np.sum(b)
@@ -368,6 +371,7 @@ ADDITIONAL = {
     "S1": (completion, [COMPLETION]), "S2": (completion, [COMPLETION]),
     "S4": (accuracy, ["S4"]), "S15": (context_search, [CONTINUATION]),
     "S16": (spatial_followup, [CONTINUATION]),
+    "S17": (comparison, [COMPARISON]),
 }
 
 

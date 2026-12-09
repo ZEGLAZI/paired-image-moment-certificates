@@ -14,3 +14,10 @@ __pycache__/
 /sources/main.pdf
 /sources/supplement.pdf
 /sources/PR_Revised_*.pdf
+
+/sources/PR_Consolidated_*.pdf
+/sources/*_build_stdout.txt
+/sources/*.spl
+/sources/*.fls
+/sources/*.xdv
+/reproduced_*.json

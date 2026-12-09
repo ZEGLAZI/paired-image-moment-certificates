@@ -1,34 +1,16 @@
 {
   "status": "PASS",
   "date": "2026-12-09",
-  "scope": "Document build, format, cross-document references and preservation only; public repository availability is checked separately.",
   "pdfs": {
-    "main": {
-      "path": "/workspace/scratch/92dac95256fa/pr_public_release/sources/PR_Revised_Manuscript.pdf",
-      "sha256": "ddd10dee1747f5c348621a2423e5e4706a20eb8698a531114a396d5723920b82",
+    "PR_Consolidated_Manuscript.pdf": {
+      "sha256": "43c036feaea81f38529d072e9641affd27ab3e7e235c922ceba1221fbaaca34e",
       "pages": 35
     },
-    "supplement": {
-      "path": "/workspace/scratch/92dac95256fa/pr_public_release/sources/PR_Revised_Supplement.pdf",
-      "sha256": "bc5e50f859793ba198315e60b473a7409e9e8872501749434b69acc423c58d95",
-      "pages": 59
+    "PR_Consolidated_Supplement.pdf": {
+      "sha256": "74b8003b7adac8521896eae4316402de8334504a02216c5f913d4115662d5bb2",
+      "pages": 65
     }
   },
-  "preambles_unchanged": {
-    "main": true,
-    "supplement": true
-  },
-  "fonts_embedded": [
-    "IHAIZV+TimesNewRomanPSMT",
-    "BZIVMZ+TimesNewRomanPS-ItalicMT",
-    "IXFAWU+TimesNewRomanPS-BoldMT",
-    "AAAAAA+TimesNewRomanPS-BoldMT",
-    "AAAAAA+TimesNewRomanPSMT",
-    "DFKAVT+TimesNewRomanPSMT",
-    "DFKAVT+TimesNewRomanPS-BoldMT",
-    "AAAAAA+TimesNewRomanPS-BoldMT",
-    "AAAAAA+TimesNewRomanPSMT"
-  ],
   "main_format": {
     "Times_New_Roman_pt": 10,
     "title_pt": 14,
@@ -41,124 +23,163 @@
       48
     ]
   },
-  "abstract_words": 196,
-  "references": 37,
-  "first_citation_order": true,
+  "page_rule": {
+    "official_url": "https://shop.elsevier.com/journals/pattern-recognition/0031-3203",
+    "retrieved": "2026-12-09",
+    "regular_article_pages": [
+      20,
+      35
+    ],
+    "main_pdf_with_references": 35,
+    "supplement_separate": true,
+    "supplement_page_limit_not_verified": true
+  },
+  "abstract_words": 225,
+  "bibliographies": {
+    "main": {
+      "entries": 38,
+      "cited_entries": 38,
+      "first_citation_order": true,
+      "uncited_existing_entries": []
+    },
+    "supplement": {
+      "entries": 34,
+      "cited_entries": 33,
+      "first_citation_order": true,
+      "uncited_existing_entries": [
+        "yadav2024"
+      ]
+    }
+  },
+  "tables_and_figures": {
+    "PR_Consolidated_Manuscript.pdf": {
+      "tables": 5,
+      "figures": 4
+    },
+    "PR_Consolidated_Supplement.pdf": {
+      "tables": 17,
+      "figures": 8
+    }
+  },
   "cross_document_links": [
     {
-      "from": "main",
+      "from": "PR_Consolidated_Manuscript.pdf",
       "page": 28,
-      "file": "PR_Revised_Supplement.pdf",
+      "file": "PR_Consolidated_Supplement.pdf",
       "target": "subsection.11.1",
       "resolved": true
     },
     {
-      "from": "main",
+      "from": "PR_Consolidated_Manuscript.pdf",
       "page": 29,
-      "file": "PR_Revised_Supplement.pdf",
+      "file": "PR_Consolidated_Supplement.pdf",
       "target": "subsection.11.2",
       "resolved": true
     },
     {
-      "from": "supplement",
-      "page": 19,
-      "file": "PR_Revised_Manuscript.pdf",
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 20,
+      "file": "PR_Consolidated_Manuscript.pdf",
       "target": "table.caption.12",
       "resolved": true
     },
     {
-      "from": "supplement",
-      "page": 22,
-      "file": "PR_Revised_Manuscript.pdf",
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 24,
+      "file": "PR_Consolidated_Manuscript.pdf",
       "target": "section*.17",
       "resolved": true
     },
     {
-      "from": "supplement",
-      "page": 31,
-      "file": "PR_Revised_Manuscript.pdf",
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 32,
+      "file": "PR_Consolidated_Manuscript.pdf",
       "target": "equation.4.6",
       "resolved": true
     },
     {
-      "from": "supplement",
-      "page": 31,
-      "file": "PR_Revised_Manuscript.pdf",
-      "target": "table.caption.7",
-      "resolved": true
-    },
-    {
-      "from": "supplement",
-      "page": 31,
-      "file": "PR_Revised_Manuscript.pdf",
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 33,
+      "file": "PR_Consolidated_Manuscript.pdf",
       "target": "figure.caption.1",
       "resolved": true
     },
     {
-      "from": "supplement",
-      "page": 40,
-      "file": "PR_Revised_Manuscript.pdf",
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 42,
+      "file": "PR_Consolidated_Manuscript.pdf",
       "target": "subsection.6.2",
       "resolved": true
     },
     {
-      "from": "supplement",
-      "page": 41,
-      "file": "PR_Revised_Manuscript.pdf",
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 43,
+      "file": "PR_Consolidated_Manuscript.pdf",
       "target": "table.caption.7",
       "resolved": true
     },
     {
-      "from": "supplement",
-      "page": 42,
-      "file": "PR_Revised_Manuscript.pdf",
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 44,
+      "file": "PR_Consolidated_Manuscript.pdf",
       "target": "subsection.4.4",
+      "resolved": true
+    },
+    {
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 60,
+      "file": "PR_Consolidated_Manuscript.pdf",
+      "target": "subsection.6.5",
+      "resolved": true
+    },
+    {
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 61,
+      "file": "PR_Consolidated_Manuscript.pdf",
+      "target": "equation.3.3",
+      "resolved": true
+    },
+    {
+      "from": "PR_Consolidated_Supplement.pdf",
+      "page": 62,
+      "file": "PR_Consolidated_Manuscript.pdf",
+      "target": "table.caption.9",
       "resolved": true
     }
   ],
   "logs": {
     "main": {
-      "sha256": "2e939498e5e54c6c45f99d5565bcac7ddf06bb2519e6b02ee6b1a1843d70e3a1",
+      "sha256": "62e2d3a543fae0c97a0fad764a14bd3a9c2e65c527518e38a87de23e05131f17",
       "unresolved_duplicate_or_overfull": []
     },
     "supplement": {
-      "sha256": "43dcf56cd0bd7a7676d2e07e3da1cee95da9849b960d7671373ded2c1446d1df",
+      "sha256": "164f1e41e0cea70285cc11a7949ed0d0829d819bc4e885e56a8790adf3bc87e1",
       "unresolved_duplicate_or_overfull": []
     }
   },
-  "changed_original_members": [
-    "MANIFEST_SHA256.txt",
-    "README.md",
-    "sections/construction.tex",
-    "sections/declarations.tex",
-    "submission_files/Cover_letter.docx",
-    "submission_files/Cover_letter.txt",
-    "supplement_parts/natural_context_protocol.tex",
-    "supplement_parts/reproduction.tex",
-    "validation/PR_FORMAT_COMPLIANCE.json",
-    "SOURCE_PACKAGE_MANIFEST_SHA256.json"
-  ],
-  "unchanged_scientific_and_figure_members": 52,
-  "algorithm_reference_scope_corrected": true,
-  "main_availability_page": 31,
-  "supplement_table_map_page": 55,
-  "visual_review": {
-    "main_contact_sheet": "all35pages",
-    "main_details": [
-      11,
-      31
+  "CPU_discussion_sentence": {
+    "text": "The historical extension added 38.6 CPU seconds per source on average over all 50 sources.",
+    "pages": [
+      29
     ],
-    "supplement_details": [
-      50,
-      54,
-      55,
-      56,
-      57,
-      59
-    ],
-    "outcome": "No overlaps, clipped text or lost figure content; clear public URL and current table map."
+    "historical_average_denominator": 50
   },
-  "public_native_zip_sha256": "e52a43f2da0d0ff19862805f1f08413a0a7700412b90eb3d68879bbfbde0f488",
-  "public_archive_profile_scope_clarified": true,
-  "new_experimental_execution_by_document_build": false
+  "scope": "Compilation and document-format verification for the manuscript and supplement distributed under paper/; scientific source files match the consolidated edition.",
+  "public_source_build": {
+    "status": "PASS",
+    "pages_and_render": {
+      "PR_Consolidated_Manuscript.pdf": {
+        "pages": 35,
+        "distributed_sha256": "43c036feaea81f38529d072e9641affd27ab3e7e235c922ceba1221fbaaca34e",
+        "built_sha256": "48cde32e8b8c94b3ca1e3c67d4510312b4d9eb028567c71e548c6bd4cdf9a136",
+        "all_pages_text_and_render_equal": true
+      },
+      "PR_Consolidated_Supplement.pdf": {
+        "pages": 65,
+        "distributed_sha256": "74b8003b7adac8521896eae4316402de8334504a02216c5f913d4115662d5bb2",
+        "built_sha256": "ac0b515bdafb90b5f02465f9857b3b99e059d55e81164103d11e1897be306e7a",
+        "all_pages_text_and_render_equal": true
+      }
+    }
+  }
 }

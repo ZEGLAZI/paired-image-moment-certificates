@@ -1,8 +1,8 @@
 \section{Construction details and confirmation protocols}\label{supp:native-protocol}
 \subsection{Historical admissible-pair quota and ordering}\label{supp:historical-quota}
-This specification concerns the original 200-source comparison in main
-Section~\ref*{sec:nativeresults}. It restores the rule documented in the
-original CVIU supplement's S7 protocol; it does not define a new comparison.
+The following specification describes the original 200-source comparison in main
+Section~\ref*{sec:nativeresults}. It reproduces the rule documented in the
+original CVIU Archive~S7 protocol; it does not define a new comparison.
 For source $s$, window scheme $w$, and method
 $m\in\{\mathrm{quartet},\mathrm{Prouhet},\mathrm{rounded\ path}\}$,
 let $L_{s,w,m}$ be the ordered list of admissible candidate entries described
@@ -30,7 +30,7 @@ pixel pairs or runtime.
 The retained list order is by within-cell slot first and cell index second,
 interleaving the cells; continuous slots alternate the two anchors.
 This is the fixed candidate order, without reranking by class outcomes.
-The original S7 files \texttt{PROTOCOL.md} and
+The original Archive~S7 files \texttt{PROTOCOL.md} and
 \texttt{PROTOCOL\_DISCRETE.md} specify the generating procedures.
 In \texttt{results/counts.csv}, the three-method comparison is selected by
 \texttt{budget=matched\_all}, with methods
@@ -174,7 +174,7 @@ patch in all four cells while fixing the active contrast. In the archived
 \texttt{explicit\_frozen\_cascade.py}, these are declared as
 \texttt{initial\_native}, \texttt{phase5\_pgd\_plain}, and
 \texttt{global\_common\_pgd}. The same list appears in the frozen protocol
-and both recorded bank-run protocols. The saved source counts for the
+and the recorded protocols for both banks. The saved source counts for the
 original 50-image panel are 15, 33 and 35 for the individual components,
 with union 37; the corresponding counts for the analytic 20-image subset
 are zero, one and one, with union one. The component sets overlap and
@@ -192,8 +192,10 @@ free common patches does not prove that this finite gradient search visits
 the energy operator's proposals or covers its successful sources.
 Accordingly, the gains 37 to 45 and one to four are relative to the
 declared three-component union. Coverage after adding the omitted energy
-operator on these panels was not measured, and no gain beyond a union
-of all earlier operators is asserted. This omission was part of the frozen
+operator on these panels was not measured in that historical confirmation,
+and no gain beyond a union of all earlier operators is asserted for those
+historical results. Section~\ref{supp:equal_cpu_transfer} reports the subsequent
+expanded-reference comparison on the original-chain 50-source panel. This omission was part of the frozen
 reference and has not been repaired retrospectively by changing the results.
 
 \subsection{Frozen coupled-construction confirmation}\label{supp:frozen-protocol}

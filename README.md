@@ -1,87 +1,79 @@
 # Moment-Preserving Image Interventions: Exact Realization and Decision Certificates
 
-Oussama Zeglazi and Mohammed Rziza
+**Oussama Zeglazi and Mohammed Rziza**
 
-Code, experimental records and reproducibility instructions for the manuscript prepared for **Pattern Recognition**. The work studies native integer image interventions that preserve specified moments, their source distortion, and certified decision consequences under explicitly defined measurement chains and intervention domains.
+Research code and experimental records accompanying the manuscript. We construct pairs of native integer images that preserve complete response tensors through degree three, realize a controlled fourth-order contrast, and support different certified class decisions. The construction connects exact statistical constraints to pixel distortion and all-rival class margins.
 
-- [Manuscript PDF](paper/PR_Revised_Manuscript.pdf)
-- [Supplementary PDF](paper/PR_Revised_Supplement.pdf)
-- [Complete reproduction guide](docs/REPRODUCING.md)
-- [Fresh ViT inference: frozen code, inputs and runtime](docs/VIT_INFERENCE_REPLAY.md)
-- [Current table and supplementary-section map](reproduce/PR_TABLE_MAP.md)
-- [Editable LaTeX sources and figures](sources/)
+[Manuscript](paper/PR_Consolidated_Manuscript.pdf) · [Supplement](paper/PR_Consolidated_Supplement.pdf) · [Reproduction guide](docs/REPRODUCING.md) · [Table-to-code map](reproduce/PR_TABLE_MAP.md) · [Citation](CITATION.cff)
 
-The manuscript and supplement identify this repository as the deposit for the code and experimental records. The experimental ZIP files are obtained here; they do not have to be duplicated in the PDF reading copy.
+![Source image and two native variants with matching protected statistics and different certified decisions.](docs/assets/native_interventions.png)
 
-## Reconstruct the current 21 tables
+*Figure 1 of the manuscript. The two variants differ at four pixel positions. Both frozen affine heads certify bird for A and deer for B over their prescribed common input domains.*
 
-Use Python 3.12. Clone the repository, then run the remaining commands from its root:
+## Scientific contributions
+
+- **Exact realization.** Integer constructions preserve the specified lower-order response tensors after image encoding and produce a known fourth-order contrast.
+- **Construction and cost guarantees.** Coupled projection and context-preserving placement solve cost subproblems exactly within specified families. Geometric and integer-kernel bounds identify budget or gamut exclusions.
+- **Decision consequences.** All-rival margins certify different winners on a common input domain. A sharp, attainable agreement bound characterizes cubic pixel scores on the quartet permutation families.
+
+The native experiments test realization, certified coverage and pixel cost. An expanded-reference comparison and a fixed CIFAR-10.1 panel examine additional realizations under the same native model. CNN grids examine score capacity. The complementary ViT study uses classical finite-fibre optimality to examine the information retained by a fixed interface.
+
+## Start with a compact verification
+
+Use **Python 3.12**. From a terminal:
 
 ```sh
-git clone https://github.com/ZEGLAZI/paired-image-moment-certificates.git
+git clone --depth 1 https://github.com/ZEGLAZI/paired-image-moment-certificates.git
 cd paired-image-moment-certificates
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r reproduce/requirements-pr.txt
-python reproduce/download_pr_artifacts.py --output archives
-python reproduce/pr_tables.py --archives archives
+python reproduce/download_pr_artifacts.py --output archives --only comparison
+python reproduce/pr_tables.py --archives archives --table S17 --json reproduced_s17.json
 ```
 
-The final command reconstructs the **five main tables and sixteen supplementary tables**, using their current identifiers `1`–`5` and `S1`–`S16`. It compares the calculated entries with the separately recorded [printed values](reproduce/pr_table_values.json) and fails on a disagreement. To select a table or retain a new receipt:
+On Windows PowerShell, activate the environment with `.\.venv\Scripts\Activate.ps1` in place of `source .venv/bin/activate`.
+
+This reconstructs the twelve rows of **Table S17** from the fixed source records and timestamped events, including its paired bootstrap intervals. The comparison archive is about 5 MB. No GPU, checkpoint or new search is needed. A successful run reports one verified table and writes a `PASS` receipt; choose a fresh JSON filename for another run.
+
+The complete checkout also contains archived pixel evidence. The downloader can select individual studies; `python reproduce/download_pr_artifacts.py --list` lists their identifiers.
+
+## Reproduce the article's results
+
+To obtain the required records and reconstruct all **22 tables**—five main tables and S1–S17:
 
 ```sh
-python reproduce/pr_tables.py --archives archives --table 3
-python reproduce/pr_tables.py --archives archives --table S15 --table S16
+python reproduce/download_pr_artifacts.py --output archives
 python reproduce/pr_tables.py --archives archives --all --json reproduced_tables.json
 ```
 
-The [table map](reproduce/PR_TABLE_MAP.md) identifies every input, calculation and historical table number. In particular, the program reconstructs the frozen source unions, native witness costs, the source-paired ViT bootstrap intervals and the spatial study's stratified ratio intervals. These calculations use the deposited observations; no model is trained and no new candidate search is run.
+The [table-to-code map](reproduce/PR_TABLE_MAP.md) identifies each calculation, input archive and verification scope. The expected printed values are stored separately from the input records. Each command checks archive integrity and stops on a discrepancy.
 
-A complete first download is substantial. Allow space for both the assembled archives and any extracted working copies. For a selected study, inspect the available archive identifiers and download only the required packages:
+| Verification | What is recomputed | Instructions |
+| --- | --- | --- |
+| Tables | Counts, costs and intervals from deposited source records | [All table inputs and calculations](reproduce/PR_TABLE_MAP.md) |
+| Native certificates | Protected moments, deployed coordinates, pixel costs and exact margins from saved images | [Native pixel and arithmetic replay](docs/REPRODUCING.md#3-replay-the-native-pixel-and-exact-arithmetic-certificates) |
+| Additional comparison and transfer | Full trajectories, paired costs and 309 saved witness occurrences across the two fixed panels | [Comparison and transfer guide](docs/COMPARISON_AND_TRANSFER.md) |
+| ViT interface | Canonical float32 fibre keys and consistency of saved labels and call records | [Saved-interface verification](docs/REPRODUCING.md#4-fixed-interface-vit-evidence-and-execution-scope) |
+| New ViT inference | Fresh teacher evaluations with the specified checkpoint and numerical environment | [Inference replay guide](docs/VIT_INFERENCE_REPLAY.md) |
 
-```sh
-python reproduce/download_pr_artifacts.py --list
-python reproduce/download_pr_artifacts.py --output archives --only native
-```
+A table reconstruction, a pixel certificate replay and a new neural inference establish different facts. Their commands and recorded outcomes are distinguished in the [verification record](docs/VERIFICATION.md). The historical full ViT score matrices are not distributed; the saved-label checks and requirements for new inference are documented in the [ViT guide](docs/VIT_INFERENCE_REPLAY.md).
 
-The downloader accepts repeated `--only` options. Each selected archive must be available before running the corresponding replay; consult the table map for studies using more than one archive.
+## Repository contents
 
-## Public archives and historical provenance
-
-The [PR artifact manifest](data/pr/manifest.json) records the additional packages, filenames, byte counts and checksums. Large archives are deposited as numbered byte parts. The download helper reads those parts from a checkout or fetches them at the checkout's Git revision, verifies each part, reconstructs the deposited ZIP bytes and verifies the complete archive. No manual concatenation is required. Existing archives are accepted only when their checksums match.
-
-The eight historical archives **S1–S8** remain available under the unchanged public [release `cviu-v1.19`](https://github.com/ZEGLAZI/paired-image-moment-certificates/releases/tag/cviu-v1.19). The same helper downloads and checks them using the [historical checksum list](reproduce/article_archives.sha256). Archive identifiers S1–S8 are provenance labels; they are independent of the current supplement's section and table numbering. Legacy filenames containing another journal abbreviation identify the original research package, not the current manuscript destination.
-
-The [historical source code](src/) and [historical release instructions](docs/HISTORICAL_RELEASE_README.md) are preserved. The current [LaTeX sources](sources/) produce the two linked PDFs and include the vector figures. Document compilation is separate from experimental replay; Times New Roman must be installed locally and its font binaries are not distributed here.
-
-The [continuation data scope](docs/CONTINUATION_DATA_SCOPE.md) maps every retained group to the reported supplementary studies. It documents the public-benchmark provenance and inspected numerical schemas, and identifies the unreported development records excluded from this deposit.
-
-## Verification beyond table reconstruction
-
-The [complete guide](docs/REPRODUCING.md) provides commands for extraction, the full native replay, all saved extension positives, the earlier 400-source completion study, historical checks and ViT trace verification. It distinguishes four operations:
-
-| Operation | What it checks |
+| Path | Contents |
 | --- | --- |
-| Table reconstruction | Counts, costs and intervals derived from deposited outcome records. |
-| Native pixel replay | Measurements, protected statistics, source/pair distortion and frozen affine decision margins recomputed from saved images. |
-| Exact arithmetic replay | Stated moment identities, geometric exclusions, ranks, integer-kernel properties and finite certificate objects. |
-| Fresh neural inference | The pretrained teacher is executed again under the specified checkpoint, preprocessing and numerical environment. The [ViT replay guide](docs/VIT_INFERENCE_REPLAY.md) restores the original GPU collector and gives commands for a new run. |
+| [`paper/`](paper/) | Manuscript and supplement, with matching cross-document links |
+| [`sources/`](sources/) | LaTeX sources, vector figures and build instructions |
+| [`reproduce/`](reproduce/) | Archive acquisition, table reconstruction and verification entry points |
+| [`data/pr/`](data/pr/) | Current study archives and their integrity manifest |
+| [`src/`](src/) and [`data/`](data/) | Historical study implementations and derived records |
+| [`docs/`](docs/) | Reproduction guides, verification scope and data provenance |
 
-The [verification receipts](reproduce/verified_runs/2026-12-09/) record checks completed during this repository finalization. Their commands and scope are given in the [reproduction guide](docs/REPRODUCING.md):
+The main implementation of the native constructor is supplied in the `native` archive. The reproduction guide gives its extracted paths and execution commands. Historical archive identifiers S1–S8 are study labels, independent of the current supplement's section and table numbers. Their original [release](https://github.com/ZEGLAZI/paired-image-moment-certificates/releases/tag/cviu-v1.19) remains available.
 
-- **[Current tables](reproduce/verified_runs/2026-12-09/pr_all_tables_verification.json):** all **21 tables** passed from the final ZIP archives, including 24 numeric blocks and verified input digests. The saved-record checks do not constitute fresh neural inference.
-- **[All stored extension positives](reproduce/verified_runs/2026-12-09/extension_positive_replay_original.json):** 192 records (181 distinct pairs) and 35 selected structural certificates passed, with the [analytic-bank receipt](reproduce/verified_runs/2026-12-09/extension_positive_replay_analytic.json) reported separately. Original inputs remained unchanged.
-- **[Full native replay](reproduce/verified_runs/2026-12-09/native_full_replay_receipt.json):** passed the saved photographic witness checks for sources 573 and 651, all **635,376 quadruplet exclusions**, the constructed separation and the lattice replay, including the **228-row saturated integer-kernel basis through Smith invariants**. Archived inputs remained unchanged. This replay used the saved images and frozen native parameters; it did not search for new pairs or train a model.
-- **[Branch-preserving structural check](reproduce/verified_runs/2026-12-09/branch_scope_check.json):** passed all **seven stored structured certificates** and **106,489 binary masks**. The [clarification and checker](code_clarifications/irreducibility_scope_v1/) preserve each occurrence's original A/B branch. They do not certify transfers across branches. The bounded check makes no classifier calls and does not replace the pixel/margin replay.
-- **[Saved ViT interface and label check](reproduce/verified_runs/2026-12-09/vit_saved_trace_recheck.json):** reconstructed the canonical float32 means and found exactly **20 distinct byte keys** in every eligible family. All **271,799 main** and **12,708 replay** queried labels and top-two class indices agreed with the exhaustive journals. These include **226,102 main** and **10,507 replay** batch-one A calls compared with B batches of at most 32. The maximum top-two score difference was approximately **3.291 × 10⁻⁵**. This check made **zero new neural calls**.
-- **[ViT inference preparation](reproduce/verified_runs/2026-12-09/vit_inference_preparation.json):** restored **319 scientific dependencies and 400 source files** from the public archives, then passed the unchanged collector's help/import and validation checks. A documented public profile omits six administrative records from the original 325-file freeze. It preserves all scientific code, configuration and source-image hashes. No checkpoint was loaded and no fresh inference was performed; the [replay guide](docs/VIT_INFERENCE_REPLAY.md) provides the separate GPU execution command.
+## Citation and questions
 
-The **414 complete exhaustive ViT score matrices are not included**. Their original digests, compact label evidence and call records are retained. The recorded logit hashes show that the full float32 vectors were generally not bitwise identical across the two execution paths. Checking the deposited labels and certificates therefore does not rehash those absent matrices or constitute a new full-weight neural inference. The manuscript and supplement retain this scope explicitly.
+Use [CITATION.cff](CITATION.cff) and identify the Git revision and experimental packages used. Original datasets, pretrained checkpoints and bundled third-party components retain their provider terms and citations. No project-wide software license is declared in this repository.
 
-All reported experimental CPU times and host elapsed phase times are the original recorded measurements. A replay's runtime is not substituted into the paper. The ViT study's lower image-evaluation count accompanies higher host elapsed phase time and is not reported as a GPU speedup.
-
-## Data, checkpoints and citation
-
-Original datasets and pretrained checkpoints retain their respective provider terms and citations. The reproduction guide and study-specific archived instructions identify additional provider inputs needed for photographic re-extraction or fresh neural inference. Downloading these inputs is separate from aggregating the saved results.
-
-Use [CITATION.cff](CITATION.cff) when citing the repository, and identify the Git revision and the experimental packages used.
+For scientific or reproduction questions, [open an issue](https://github.com/ZEGLAZI/paired-image-moment-certificates/issues) with the table or certificate identifier, the command, and the relevant environment details.

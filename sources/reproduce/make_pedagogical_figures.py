@@ -450,8 +450,8 @@ def frozen_validation(inputs: Path, output: Path) -> dict:
                frameon=False,ncols=2,fontsize=8.2,handlelength=1,columnspacing=1.2,
                labelspacing=.5)
     for y, line in [(.114,"The 20-image panels use the same subset of the 50."),
-                     (.073,"O/A: original/analytic bank. Dashed line: source SSE budget 63,168."),
-                     (.032,"Pixel SSE measures image distortion, not elapsed time.")]:
+                     (.073,"O/A: original/analytic measurement chain. Dashed line: source SSE budget 63,168."),
+                     (.032,"Pixel SSE measures image distortion.")]:
         fig.text(.115,y,line,fontsize=8.2)
     fig.savefig(output / "frozen_validation_sse.pdf", metadata={
         "Title":"Frozen coverage and observed pixel distortion",

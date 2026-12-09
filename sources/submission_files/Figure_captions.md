@@ -4,7 +4,7 @@ Current wording and numbering from the compiled manuscript and supplement.
 
 ## Figure 1
 
-Native variants of CIFAR-10 test image 6109. The box marks the target $16\times16$ cell. Each branch changes 36 pixel positions from the source; four differ between branches. The difference panel gives the largest absolute RGB-channel difference in native codes. Pair PSNR is 45.76 dB; source PSNR is at least 40.03 dB. The displayed statistic values concern the overlapping-window head. Both affine heads certify bird for A and deer for B over their prescribed common input domains. The pair realizes a decision-changing fourth-order contrast in encoded images while keeping all other inputs of the displayed classifier identical.
+Native variants of CIFAR-10 test image 6109. The box marks the target $16\times16$ cell. Each branch changes 36 pixel positions from the source; four differ between branches. The difference panel gives the largest absolute RGB-channel difference in native codes. Pair PSNR is 45.76 dB; source PSNR is at least 40.03 dB. The displayed statistic values concern the overlapping-window head. The disjoint and overlapping affine heads certify bird for A and deer for B over their prescribed common input domains. The pair realizes a decision-changing fourth-order contrast in encoded images while keeping all other inputs of the displayed classifier identical.
 
 ## Figure 2
 
@@ -12,7 +12,7 @@ Coupled native construction. Projection minimizes worst branch distortion for th
 
 ## Figure 3
 
-Frozen confirmation and observed support costs. The two 20-image bars use the same predefined subset of the primary 50, with the original and analytic chains. The cost panel shows the worse branch-to-source pixel SSE, not running time. A missing six-site point means no such positive was found in the declared portfolio. Larger supports improve some costs, not every source; all added sources have a six- or eight-site witness.
+Frozen confirmation and observed support costs. The two 20-image bars use the same predefined subset of the primary 50, with the original and analytic chains. The cost panel shows the worse branch-to-source pixel SSE. A missing six-site point means no such positive was found in the declared portfolio. Larger supports improve some costs, not every source; all added sources have a six- or eight-site witness.
 
 ## Figure 4
 

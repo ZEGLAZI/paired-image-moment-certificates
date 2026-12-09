@@ -1,6 +1,6 @@
 # Fresh ViT inference from the frozen GPU study
 
-This procedure restores the executable GPU collector, its public scientific inputs and the 400 selected ImageNetV2 image files. It can start a **new** execution of the pretrained teacher. Scientific code, configurations, sampling plans and image bytes remain unchanged. Six administrative files from the historical freeze are omitted from the public package; a derived public execution profile identifies those omissions explicitly. The full GPU collection was not rerun during repository finalization.
+This procedure restores the executable GPU collector, its public scientific inputs and the 400 selected ImageNetV2 image files. It can start a **new** execution of the pretrained teacher. Scientific code, configurations, sampling plans and image bytes remain unchanged. Six administrative files from the historical freeze are omitted from the public package; a derived public execution profile identifies those omissions explicitly. The recorded verification covers saved traces and collector preparation. A fresh teacher run is a separate operation.
 
 For the paper's existing tables and saved label/interface checks, use [REPRODUCING.md](REPRODUCING.md). Those checks do not require this expensive inference step. Run all commands below from the repository root, using separate new directories for preparation and results.
 
@@ -66,7 +66,7 @@ python -m pip install --index-url https://download.pytorch.org/whl/cu130 \
   'torch==2.11.0+cu130' 'torchvision==0.26.0+cu130'
 ```
 
-This GPU installation and execution were not performed during finalization. Use a Linux machine with a compatible NVIDIA driver, **two visible CUDA devices numbered 0 and 1**, and CPU affinity access to cores **0–3**. The unchanged collector assigns its two persistent workers to CPUs 0 and 1 and to the corresponding CUDA devices. Its frozen execution is eager float32, with one intra-op and one inter-op thread, no TF32 and no automatic precision or batch-size changes. It requests deterministic algorithms. A runtime that cannot satisfy those constraints should fail; changing the frozen code or configuration constitutes a different execution protocol.
+The recorded preparation check stops before GPU installation and teacher execution. For inference replay, use a Linux machine with a compatible NVIDIA driver, **two visible CUDA devices numbered 0 and 1**, and CPU affinity access to cores **0–3**. The unchanged collector assigns its two persistent workers to CPUs 0 and 1 and to the corresponding CUDA devices. Its frozen execution is eager float32, with one intra-op and one inter-op thread, no TF32 and no automatic precision or batch-size changes. It requests deterministic algorithms. A runtime that cannot satisfy those constraints should fail; changing the frozen code or configuration constitutes a different execution protocol.
 
 The inherited `runtime_inventory.json` describes the earlier CPU preparation. The GPU version requirements are established by `model_backend.py` and the saved GPU worker setup records in `vit_journals`. The complete GPU software/hardware environment is not reconstructed by that CPU inventory. New elapsed times and floating-point hashes must be reported with the new machine's environment.
 

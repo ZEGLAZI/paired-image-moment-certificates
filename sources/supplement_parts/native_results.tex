@@ -1,5 +1,5 @@
 \section{Supplementary native RGB results}\label{supp:native-results}
-The historical RGB comparison uses the 200-source panel and the 30~dB source budget defined in the main article. The following tables retain its candidate counts and accuracy controls; they do not reuse the 35~dB confirmation denominators.
+The historical RGB comparison uses the 200-source panel and the 30~dB source budget defined in the main article. The following tables report its candidate counts and accuracy controls; they do not reuse the 35~dB confirmation denominators.
 
 \begin{table}[htbp]\centering\small
 \caption{Historical candidate counts before classifier screening and median CPU seconds per source. Timing includes synthesis, scoring and margin checks for both heads. A source contributes whenever at least one pair meets the distortion constraints.}\label{supp:tab-candidates}
@@ -43,7 +43,7 @@ Each \(16\times16\) cell has two anchors. The first is the source cell. For the 
 \paragraph{From admissible pairs to equal quotas}
 Every pair must have different endpoints and pass the 30/40 dB source/pair PSNR limits. Within each continuous trajectory, retain the first occurrence of each unordered rounded pair. Sort by nominal level separation and then by endpoint indices. Select evenly spaced list indices, rounded down, up to 16 per anchor and cell for disjoint windows or 54 for overlapping windows. Integer methods count each admissible recipe, including repeated pairs. There is no further deduplication between cells or anchors.
 
-For each source and sampling scheme, take the minimum of the three resulting list lengths. Keep that many entries from the start of each list, ordered by within-cell slot and then by cell. Continuous slots alternate the two anchors. A zero quota gives zero successes for all methods, with the source retained. The positive quotas cover 199 sources for disjoint windows and 180 for overlapping windows, giving 16,521 and 33,536 pairs per method, respectively. The uniform control gives the expected number of successful sources when the same quota is sampled without replacement. See \path{PROTOCOL.md}, \path{PROTOCOL_DISCRETE.md} and \path{results/counts.csv} in S7.
+For each source and sampling scheme, take the minimum of the three resulting list lengths. Keep that many entries from the start of each list, ordered by within-cell slot and then by cell. Continuous slots alternate the two anchors. A zero quota gives zero successes for all methods, with the source retained. The positive quotas cover 199 sources for disjoint windows and 180 for overlapping windows, giving 16,521 and 33,536 pairs per method, respectively. The uniform control gives the expected number of successful sources when the same quota is sampled without replacement. See \path{PROTOCOL.md}, \path{PROTOCOL_DISCRETE.md} and \path{results/counts.csv} in Archive~S7.
 
 
 \subsection{Transfer across filters and classifiers}\label{sec:transfernative}
@@ -74,3 +74,30 @@ These figures show the constructed separation and the two native photographic wi
 \includegraphics[width=\linewidth]{figures/photographic_witnesses.pdf}
 \caption{Verified native photographs and variants. Labels above A/B are model predictions, not human annotations of the variants. The rectangle indicates the target cell. Source 651 has 12 contrast patches but 252 patches edited from the source in each branch, including 240 common patches. Its full costs, including the common context, appear in Table~\ref{tab:witnesses}.}\label{fig:photographic}
 \end{figure}
+
+\subsection{Historical construction details and unresolved sources}\label{supp:photographic_limits}
+For the historical coupled-construction confirmation, the frozen catalogue uses 32 recipes, at most 2,048 nodes per source/cell, beam width eight and two options per group; seeds generated at 30\,dB are rechecked at 35\,dB.
+
+\paragraph{Historical execution accounting.}
+For the original-chain 50-source confirmation, the reference and extension
+consumed 56.14 and 1,930.64 CPU seconds, respectively; the inclusive
+invocation consumed 1,987.12 CPU seconds. For the analytic-chain
+20-source secondary panel, the corresponding values were 26.28,
+3,086.25 and 3,112.78 CPU seconds. The reference and extension totals
+include generation and verification. The inclusive invocation also
+covers setup, loading, orchestration and final union replay. Runs use
+one numerical thread each; wall time depends on machine sharing.
+For the original chain, the historical inclusive-invocation/reference ratio
+is about 35.4, $1,987.12/56.14$. This ratio
+concerns that cascade and its three-component reference. The matched-budget
+comparison in Section~\ref{supp:equal_cpu_transfer} instead evaluates
+two separate procedures with a stronger shared prefix and expanded
+reference catalogue; it is not the same timing comparison.
+The delivered historical logs do not identify their processor; the hardware
+record in Section~\ref{supp:equal_cpu_transfer} describes the later comparison.
+
+Before context search, projection excludes 259/587 original-chain and 359/893 analytic-chain families at active cap 40,000; at 50,000 the counts are 160/587 and 215/893. Each exclusion fixes support, pairing, signs, direction, amplitude and $K$. It excludes no entire source; the active cap is below the total source budget. These exclusions do not establish runtime savings against unfiltered search.
+
+On 20 development images, the geometric bound excludes zero of 1,280 local quartets at source PSNR 35 or 40\,dB, and eight at 45\,dB; none of 160 predefined pools is uniformly excluded. Constructed separation therefore does not imply frequent photographic exclusions. The five-occurrence threshold matters: a five-position source subset has continuous rank-three projection cost about 30.0757, so the tested Kruskal criterion does not extend the exclusion to six-occurrence components at budgets 32 or 50.
+
+Source 1314 remains unresolved after additional development searches. Global common completion solves source 1197 with older active families, so it belongs to the strengthened reference. Constructing the full integer obstruction on 573 required about 888 CPU seconds; its original independent verification took about 34 seconds. These are proof-generation costs, not per-image speed claims.

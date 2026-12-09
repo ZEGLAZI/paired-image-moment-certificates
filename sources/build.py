@@ -41,8 +41,8 @@ if issues:
     print("\n".join(issues))
     raise SystemExit("Resolve the reported typesetting issues before release.")
 for name, destination in (
-    ("main", "PR_Revised_Manuscript.pdf"),
-    ("supplement", "PR_Revised_Supplement.pdf"),
+    ("main", "PR_Consolidated_Manuscript.pdf"),
+    ("supplement", "PR_Consolidated_Supplement.pdf"),
 ):
     shutil.copyfile(ROOT / f"{name}.pdf", ROOT / destination)
 print("Article and supplement compiled with resolved references and no overfull boxes.")

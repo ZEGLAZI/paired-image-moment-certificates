@@ -10,7 +10,7 @@
 The population is the 10,000-image ImageNetV2 MatchedFrequency release,
 \texttt{imagenetv2-b-33}~\cite{recht}, not the original
 ILSVRC2012 validation set. We drew 400 sources uniformly without
-replacement before teacher responses, covering 337 classes. There was no
+replacement before collecting teacher responses, covering 337 classes. There was no
 filter on initial correctness, margin, gradient, sensitivity or object
 content. The 20 prespecified technical replays repeat source plans after
 the main collection and reverse phase order; they are excluded from the
@@ -63,8 +63,8 @@ arrangements enumerate all lexicographic permutations $\pi$ of these
 identities, with site $j$ receiving content $\pi_j$.
 All pixels outside these six sites are unchanged.
 Distinct patch contents generate 720 distinct arrangements. Repeated
-contents make a source ineligible: both preparations remain paid, with
-no teacher query, new rectangle or replacement source. These artificial
+contents make a source ineligible: the costs of both preparations are still
+included, with no teacher query, new rectangle or replacement source. These artificial
 interventions do not assume semantic invariance.
 
 \paragraph{Projection, canonical means and exact equality.}
@@ -158,14 +158,14 @@ $D_H$. No B response is supplied to A.
 Phase order is fixed as A--B for 200 sources and B--A for 200. Each phase
 reads the source file again, checks file/RGB hashes, preprocesses
 it, and reconstructs the six projections and representation. B-first
-arrays are saved and released before A; retrospective comparison opens
-them only after A's terminal decision is persisted. Main plans and all
+arrays are saved and released before A; retrospective comparison reads
+them only after A's terminal decision has been saved. Main plans and all
 20 replay identities were fixed before inference. The PCG64DXSM seeds
 are 202612081701--202612081708, respectively for sources, pairs, regions,
 continuation, replays, bootstrap, phase order and synthetic warmup;
 per-source streams use \texttt{SeedSequence([seed,ordinal])}.
 
-The reported GPU derivative uses two persistent workers, one on each
+The GPU implementation reported here uses two persistent workers, one on each
 GPU, Torch 2.11.0+cu130 and Torchvision 0.26.0+cu130, float32 eager
 execution, one host thread per worker, and two synthetic warmups each.
 Both paths batch the fixed prefix in groups of at most 32; B continues
@@ -190,6 +190,10 @@ for B; mean elapsed phase times are 11.447 and 9.558 seconds.
 The mean B-minus-A phase-time difference is $-1.890$ seconds, with
 95\% interval $[-2.086,-1.672]$. Relative savings use
 $\sum_i(B_i-A_i)/\sum_iB_i$, not a mean of individual ratios.
+The relative elapsed-phase-time saving is $-19.770\%$, with
+95\% interval $[-21.821,-17.504]\%$. Fewer image evaluations yield
+no elapsed-time advantage: exhaustive evaluation and the sequential
+prefix use batches of 32, while adaptive continuation uses single images.
 The intervals use 10,000 paired-source bootstrap samples, PCG64DXSM
 seed 202612081706, and linearly interpolated 2.5/97.5 percentiles,
 without finite-population correction. They describe source-resampling

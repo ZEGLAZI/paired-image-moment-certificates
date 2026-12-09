@@ -26,3 +26,7 @@ by the two PDFs under `paper/`, not by those earlier journal abbreviations.
 Original datasets and third-party checkpoints retain their provider terms. The
 deposit includes selected image inputs and derived evidence needed for the
 stated saved-record checks; it does not redistribute pretrained model weights.
+
+When updating an existing checkout, use a new archive-output directory if a
+package digest has changed. The helper preserves existing files and rejects a
+ZIP from another recorded edition.

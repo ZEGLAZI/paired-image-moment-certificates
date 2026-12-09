@@ -10,8 +10,8 @@
       "files": [
         "figures/native_intervention_overview.pdf"
       ],
-      "caption": "Native variants of CIFAR-10 test image 6109. The box marks the target $16\\times16$ cell. Each branch changes 36 pixel positions from the source; four differ between branches. The difference panel gives the largest absolute RGB-channel difference in native codes. Pair PSNR is 45.76 dB; source PSNR is at least 40.03 dB. The displayed statistic values concern the overlapping-window head. Both affine heads certify bird for A and deer for B over their prescribed common input domains.",
-      "resolved_caption": "Native variants of CIFAR-10 test image 6109. The box marks the target $16\\times16$ cell. Each branch changes 36 pixel positions from the source; four differ between branches. The difference panel gives the largest absolute RGB-channel difference in native codes. Pair PSNR is 45.76 dB; source PSNR is at least 40.03 dB. The displayed statistic values concern the overlapping-window head. Both affine heads certify bird for A and deer for B over their prescribed common input domains."
+      "caption": "Native variants of CIFAR-10 test image 6109. The box marks the target $16\\times16$ cell. Each branch changes 36 pixel positions from the source; four differ between branches. The difference panel gives the largest absolute RGB-channel difference in native codes. Pair PSNR is 45.76 dB; source PSNR is at least 40.03 dB. The displayed statistic values concern the overlapping-window head. The disjoint and overlapping affine heads certify bird for A and deer for B over their prescribed common input domains. The pair realizes a decision-changing fourth-order contrast in encoded images while keeping all other inputs of the displayed classifier identical.",
+      "resolved_caption": "Native variants of CIFAR-10 test image 6109. The box marks the target $16\\times16$ cell. Each branch changes 36 pixel positions from the source; four differ between branches. The difference panel gives the largest absolute RGB-channel difference in native codes. Pair PSNR is 45.76 dB; source PSNR is at least 40.03 dB. The displayed statistic values concern the overlapping-window head. The disjoint and overlapping affine heads certify bird for A and deer for B over their prescribed common input domains. The pair realizes a decision-changing fourth-order contrast in encoded images while keeping all other inputs of the displayed classifier identical."
     },
     {
       "document": "main",
@@ -27,13 +27,13 @@
     {
       "document": "main",
       "number": "3",
-      "page": "25",
+      "page": "24",
       "label": "fig:validation",
       "files": [
         "figures/frozen_validation_sse.pdf"
       ],
-      "caption": "Frozen confirmation and observed support costs. The two 20-image bars use the same predefined subset of the primary 50, with the original and analytic chains. The cost panel shows the worse branch-to-source pixel SSE, not running time. A missing six-site point means no such positive was found in the declared portfolio. Larger supports improve some costs, not every source; all added sources have a six- or eight-site witness.",
-      "resolved_caption": "Frozen confirmation and observed support costs. The two 20-image bars use the same predefined subset of the primary 50, with the original and analytic chains. The cost panel shows the worse branch-to-source pixel SSE, not running time. A missing six-site point means no such positive was found in the declared portfolio. Larger supports improve some costs, not every source; all added sources have a six- or eight-site witness."
+      "caption": "Frozen confirmation and observed support costs. The two 20-image bars use the same predefined subset of the primary 50, with the original and analytic chains. The cost panel shows the worse branch-to-source pixel SSE. A missing six-site point means no such positive was found in the declared portfolio. Larger supports improve some costs, not every source; all added sources have a six- or eight-site witness.",
+      "resolved_caption": "Frozen confirmation and observed support costs. The two 20-image bars use the same predefined subset of the primary 50, with the original and analytic chains. The cost panel shows the worse branch-to-source pixel SSE. A missing six-site point means no such positive was found in the declared portfolio. Larger supports improve some costs, not every source; all added sources have a six- or eight-site witness."
     },
     {
       "document": "main",
@@ -49,7 +49,7 @@
     {
       "document": "supplement",
       "number": "S1",
-      "page": "15",
+      "page": "16",
       "label": "fig:suppnativetwins",
       "files": [
         "figures/Figure_1.pdf"
@@ -60,7 +60,7 @@
     {
       "document": "supplement",
       "number": "S2",
-      "page": "18",
+      "page": "19",
       "label": "fig:separation",
       "files": [
         "figures/geometric_separation.pdf"
@@ -71,7 +71,7 @@
     {
       "document": "supplement",
       "number": "S3",
-      "page": "19",
+      "page": "20",
       "label": "fig:photographic",
       "files": [
         "figures/photographic_witnesses.pdf"
@@ -82,7 +82,7 @@
     {
       "document": "supplement",
       "number": "S4",
-      "page": "20",
+      "page": "22",
       "label": "fig:degree",
       "files": [
         "figures/Figure_degree.pdf"
@@ -93,7 +93,7 @@
     {
       "document": "supplement",
       "number": "S5",
-      "page": "21",
+      "page": "23",
       "label": "fig:five",
       "files": [
         "figures/Figure_five.pdf"
@@ -104,7 +104,7 @@
     {
       "document": "supplement",
       "number": "S6",
-      "page": "25",
+      "page": "27",
       "label": "fig:example",
       "files": [
         "figures/Figure_2.pdf"
@@ -115,7 +115,7 @@
     {
       "document": "supplement",
       "number": "S7",
-      "page": "29",
+      "page": "31",
       "label": "fig:cotton",
       "files": [
         "figures/Figure_3.pdf"
@@ -126,7 +126,7 @@
     {
       "document": "supplement",
       "number": "S8",
-      "page": "38",
+      "page": "40",
       "label": "fig:time",
       "files": [
         "figures/Figure_4.pdf"
@@ -135,6 +135,9 @@
       "resolved_caption": "CPU time saved on the same 95 recorded Drexel images. Positive values favour the second method named in each comparison. For each image we took the median of five interleaved paired rounds. Points give mean material-level differences. The intervals were obtained by resampling the 19 materials. The same-order comparison changes only the bound. All values come from the archived timings."
     }
   ],
-  "source_main_sha256": "c56cd626d8c2ac2bf75e36ddd29155e60310a08e80953e4780215afc148dc657",
-  "source_supplement_sha256": "05f41c6652c7ab5b6a369f64ab3d953a5b65f84f6725e0de24323dccb767638c"
+  "source_main_sha256": "dca1879d3ac872b645870bdcbbdba995b3bc34a5a37f238dba34bfd5d7ce9eaf",
+  "source_supplement_sha256": "163e0a60b5ac0b572708033cb92f52b12298b8bd196eca05e4d7472be6f8369c",
+  "final_build_label_page_verification": "PASS",
+  "final_build_label_page_changes": [],
+  "review_correction_revision": "Figure 1 identifies both affine heads; all other caption wording and figure graphics are unchanged. Final label pages verified."
 }

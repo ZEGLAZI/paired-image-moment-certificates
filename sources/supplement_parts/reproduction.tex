@@ -1,6 +1,6 @@
 \section{Reproducibility material and replay instructions}\label{supp:reproduction}
 \subsection{Verification levels and scope}\label{supp:verification-levels}
-Reproducibility checks concern distinct objects. Recounting source-level
+The reproducibility checks address different parts of the reported results. Recounting source-level
 CSV/JSON records reconstructs tables and intervals from saved outcomes;
 it does not extract image measurements or query a model. An arithmetic
 certificate replay checks exact relations, ranks, minors or finite subset
@@ -8,7 +8,7 @@ exclusions from its stated numerical inputs. A pixel replay additionally
 re-extracts moments, source costs, encoded features and class margins from
 saved image pairs and frozen parameters. Re-inference evaluates the neural
 teacher again; it is a separate operation with its own execution conditions.
-A passed check at one level does not assert that the others were rerun.
+Passing a check at one level does not mean that checks at the other levels were rerun.
 
 The reported independent native checks use verification code separate
 from candidate generation within the authors' workflow; they are not
@@ -19,7 +19,7 @@ image or weight files or calling a classifier. It does not repeat the
 common-response augmentation, distortion or class-margin replays.
 The original receipts and outcomes are preserved.
 
-The accompanying \path{code_clarifications/irreducibility_scope_v1/}
+The accompanying directory \path{code_clarifications/irreducibility_scope_v1/}
 contains byte-exact original modules, documented copies, complete diffs
 and a bounded standalone check. Its README defines the legacy fields
 \texttt{arbitrary\_occurrence\_reassignment\_covered} and
@@ -43,9 +43,9 @@ Two additional packages accompany the native extension: \path{Prototype_PR_Confi
 \begin{center}\small\ttfamily
 e52a43f2da0d0ff19862805f1f08413a0a7700412b90eb3d68879bbfbde0f488.
 \end{center}
-This package supplies the stored test pixels needed for its certificates, the two fitted measurement chains, the frozen panels, saved positive pairs, negative and positive arithmetic certificates, and the complete confirmation logs. It does not contain a newly claimed public DOI or modify the historical release. The manuscript source package supplies all figures as vector PDF files with the actual native witness pixels embedded where needed.
+This package supplies the stored test pixels needed for its certificates, the two fitted measurement chains, the frozen panels, saved positive pairs, negative and positive arithmetic certificates, and the complete confirmation logs. No new public DOI is claimed for this package, and the historical release is unchanged. The manuscript source package supplies all figures as vector PDF files with the actual native witness pixels embedded where needed.
 
-\subsection{Commands for the current table numbering}\label{supp:current-tables}
+\subsection{Commands for the archived tables}\label{supp:current-tables}
 From a checkout of the public repository, run
 {\small
 \begin{verbatim}
@@ -54,7 +54,7 @@ python reproduce/download_pr_artifacts.py --output archives
 python reproduce/pr_tables.py --archives archives
 \end{verbatim}
 }
-The downloader verifies the deposited packages against the manifest. The table command uses the recorded source-level outcomes and emits the five main and sixteen supplementary tables in their current numbering. To reconstruct one table, append, for example, \verb|--table 3| or \verb|--table S15|. The \verb|--table| option can be repeated. The guide \path{docs/REPRODUCING.md} records the required input files, aggregation and validation scope for each table, together with the separate arithmetic, pixel and inference commands. The following correspondence names historical archive identifiers independently of supplementary section numbers.
+The downloader verifies the deposited packages against the manifest. The table command uses the recorded source-level outcomes and emits the five historical main tables and sixteen historical supplementary tables, whose numbering is retained here. To reconstruct one table, append, for example, \verb|--table 3| or \verb|--table S15|. The \verb|--table| option can be repeated. The guide \path{docs/REPRODUCING.md} records the required input files, aggregation and validation scope for each table, together with the separate arithmetic, pixel and inference commands. The additional construction results in Table~\ref{tab:equal_cpu_transfer} and the computational costs reported in Section~\ref{supp:equal_cpu_transfer} use the separate companion analysis described below. The following correspondence names historical archive identifiers independently of supplementary section numbers.
 
 \begin{center}\small
 \begin{tabularx}{\linewidth}{@{}p{0.29\linewidth}X@{}}
@@ -128,7 +128,7 @@ python reproduce/article_tables.py --archives archives
 python reproduce/unpack_supplements.py archives evidence --all
 \end{verbatim}
 }
-Archives S1--S3 share one extraction root; S4--S8 have their own subdirectories. Section~\ref{app:evidence} specifies the decision, degree and timing checks. Reproducing wavelet extraction from provider photographs additionally requires the corresponding Drexel and KTH archives under their original terms. No provider download is needed merely to aggregate the stored outcomes.
+Archives S1--S3 share one extraction root; Archives~S4--S8 have their own subdirectories. Section~\ref{app:evidence} specifies the decision, degree and timing checks. Reproducing wavelet extraction from provider photographs additionally requires the corresponding Drexel and KTH archives under their original terms. No provider download is needed merely to aggregate the stored outcomes.
 
 From \path{evidence/S8/}, the following commands reconstruct the recorded recipes and compare the extracted descriptors, winners and all-rival bounds. Here \texttt{D.tar} and \texttt{K.tar} denote the provider archives:
 {\small
@@ -147,6 +147,48 @@ python wave_directions.py --evidence .. --wave rec \
   --cache exp --out dirs
 \end{verbatim}
 }
-Use \texttt{dirs} as the new directions input and a fresh reference-output directory. For each method, this replay retains that method's historical candidate list and stopping decisions. It does not equalize the three lists retrospectively. The original 26 saved pairs and the 5,968 regenerated candidate evaluations are separate objects. The extra Cloth2 certificate can be checked directly with \verb|python verify_cloth2.py --evidence ..|. From the shared S1/S2 root, \texttt{python verification/kth\_from\_source.py /path/to/kth.tar} reconstructs the nine historical KTH pairs from their saved signed edits.
+Use \texttt{dirs} as the new directions input and a fresh reference-output directory. For each method, this replay retains that method's historical candidate list and stopping decisions. It does not equalize the three lists retrospectively. The original 26 saved pairs and the 5,968 regenerated candidate evaluations are separate objects. The extra Cloth2 certificate can be checked directly with \verb|python verify_cloth2.py --evidence ..|. From the shared Archives~S1/S2 root, \texttt{python verification/kth\_from\_source.py /path/to/kth.tar} reconstructs the nine historical KTH pairs from their saved signed edits.
 
 The archive distinguishes exact integer/rational proofs, interval enclosures starting from extracted binary features, and numerical candidate-generation procedures. Reproducing one of these stages does not replace the others. In particular, a table recount is not an independent image extraction, and a valid decision witness does not establish completeness of its search family.
+
+\subsection{Additional native construction and transfer}
+\label{supp:additional-reproduction}
+The separately supplied package
+\nolinkurl{PR_Experiences_CPU_2026-12-09.zip} contains the two frozen panels,
+complete source/arm records, saved native witnesses and replay receipts
+for Section~\ref{supp:equal_cpu_transfer}. Its README identifies the
+public base-code revision
+\nolinkurl{5dad9a11d11fe47702cafadf3e3e744a67bf860b} and the original
+native archive needed by the pixel verifier and constructors. This public
+reference identifies the historical dependencies; the new experimental
+records are distributed in the separate companion package.
+
+From the extracted companion root, the following commands reconstruct the
+two sets of coverage curves, paired comparisons and runtime summaries
+without generating candidates or running a model:
+{\small
+\begin{verbatim}
+python equal_cpu_work/analyze_equal_cpu.py \
+  --run-root equal_cpu_work/runs_primary \
+  --protocol equal_cpu_work/FROZEN_PRIMARY50.json \
+  --panel inputs/primary50.npz \
+  --analysis-plan equal_cpu_work/ANALYSIS_PLAN.json \
+  --out equal_cpu_work/analysis_primary_recomputed
+python equal_cpu_work/analyze_equal_cpu.py \
+  --run-root equal_cpu_work/runs_transfer \
+  --protocol equal_cpu_work/FROZEN_CIFAR10_1.json \
+  --panel scope_validation/cifar10_1/cifar10_1_panel20_unscored.npz \
+  --analysis-plan equal_cpu_work/ANALYSIS_PLAN.json \
+  --out equal_cpu_work/analysis_transfer_recomputed
+\end{verbatim}
+}
+Use new output directories. The analysis checks the saved proof-to-pixel
+bindings and recomputes pixel costs; full moment and rational-margin
+verification is a separate operation. The companion README gives the
+complete calls to \path{equal_cpu_work/replay_new_witnesses.py} for both
+datasets, including the native archive and the dataset-specific panel,
+manifest and adapter. The guide
+\path{equal_cpu_work/REPRODUCE_EQUAL_CPU.md} supplies constructor
+regeneration commands. Replaying saved witnesses checks their numerical
+certificates and the consistency of their recorded event times; a new
+constructor run is needed to measure search time again.

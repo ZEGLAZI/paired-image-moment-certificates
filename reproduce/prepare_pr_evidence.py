@@ -8,6 +8,7 @@ import zipfile
 from download_pr_artifacts import ROOT, digest
 
 STUDIES = {
+    "comparison": ["PR_Experiences_CPU_2026-12-09.zip"],
     "native": ["PR_Realisation_Native_Code_et_Certificats.zip"],
     "completion400": ["Prototype_PR_Confirmation_400.zip"],
     "continuation": ["PR_Continuation_Code_and_Results.zip"],

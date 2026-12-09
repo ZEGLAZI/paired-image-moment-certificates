@@ -1,10 +1,10 @@
 \begin{figure}[t]\centering
 \includegraphics[width=\linewidth]{figures/native_intervention_overview.pdf}
-\caption{Native variants of CIFAR-10 test image 6109. The box marks the target $16\times16$ cell. Each branch changes 36 pixel positions from the source; four differ between branches. The difference panel gives the largest absolute RGB-channel difference in native codes. Pair PSNR is 45.76 dB; source PSNR is at least 40.03 dB. The displayed statistic values concern the overlapping-window head. Both affine heads certify bird for A and deer for B over their prescribed common input domains. The pair realizes a decision-changing fourth-order contrast in encoded images while keeping all other inputs of the displayed classifier identical.}\label{fig:nativetwins}
+\caption{Native variants of CIFAR-10 test image 6109. The box marks the target $16\times16$ cell. Each branch changes 36 pixel positions from the source; four differ between branches. The difference panel gives the largest absolute RGB-channel difference in native codes. Pair PSNR is 45.76 dB; source PSNR is at least 40.03 dB. The displayed statistic values concern the overlapping-window head. The disjoint and overlapping affine heads certify bird for A and deer for B over their prescribed common input domains. The pair realizes a decision-changing fourth-order contrast in encoded images while keeping all other inputs of the displayed classifier identical.}\label{fig:nativetwins}
 \end{figure}
 
 \section{Introduction}\label{sec:introduction}
-Testing the decision effect of an image statistic requires realizable images that vary it while keeping other measured inputs fixed. The pair must respect a source-distortion budget and support two different certified winners. We construct such interventions directly in native integer images, connecting statistical identities to pixel costs and class margins.
+Testing how an image statistic affects a decision requires realizable images that vary it while keeping other measured inputs fixed. The pair must respect a source-distortion budget and support two different certified winners. We construct such interventions directly in native integer images, connecting statistical identities to pixel costs and class margins.
 
 A classifier's dependence on a statistic does not establish that the statistic can be varied independently in a valid image under a prescribed distortion budget. The realizable contrast must also be large enough to change the winning class.
 
@@ -12,7 +12,7 @@ Covariance pooling uses response statistics for visual recognition \citep{li2017
 
 Our four-site construction meets these statistical constraints exactly. Figure~\ref{fig:nativetwins} shows a realized pair: the target statistic takes values 8.20 and 4.74, while the other 179 inputs of the overlapping-window affine classifier agree. The corresponding winners are \emph{bird} and \emph{deer}; each remains ahead of every rival over the same prescribed domain of the other inputs.
 
-The central constructive question is how to obtain such pairs at an admissible cost. We enlarge the contrast support through coupled configurations, solve their distortion subproblem exactly for fixed family parameters, and use common context to obtain the required class margins. The resulting image families also support precise questions about decision fidelity.
+The central question is how to construct such pairs at an admissible cost. We enlarge the contrast support through coupled configurations, solve their distortion subproblem exactly for fixed family parameters, and use common context to obtain the required class margins. These image families also allow us to study decision fidelity.
 
 Our contributions are:
 \begin{enumerate}
@@ -21,4 +21,4 @@ Our contributions are:
 \item \textbf{A sharp decision-capacity bound.} On the quartet's permutation families, cubic pixel scores have an attainable agreement limit under explicit label and tie assumptions.
 \end{enumerate}
 
-The native experiments examine realization, certified coverage and cost. CNN contrast grids examine score capacity. A complementary ViT experiment asks whether any deterministic decoder of a fixed observation can reproduce the teacher's decisions; it uses classical finite-fibre optimality to distinguish information loss from a poorly fitted decoder. These roles guide the evaluation in Section~\ref{sec:experiments}.
+The native experiments examine realization, certified coverage and cost. Additional tests use an expanded search reference and transfer the same native model to CIFAR-10.1. CNN contrast grids examine score capacity. A complementary ViT experiment asks whether any deterministic decoder of a fixed observation can reproduce the teacher's decisions; it uses classical finite-fibre optimality to distinguish information loss from a poorly fitted decoder. These roles guide the evaluation in Section~\ref{sec:experiments}.
