@@ -1,0 +1,1020 @@
+{
+  "status": "PASS",
+  "scope": "Reconstruct the current PR tables from deposited study records.\n\nThis command aggregates saved observations. Table 4 additionally re-extracts\nnative pixel costs and the frozen affine winners. It does not rerun searches,\ntrain models, invoke the ViT teacher, or measure new experiment timings.\nSee PR_TABLE_MAP.md for the input and verification level of every table.",
+  "tables": {
+    "1": {
+      "columns": [
+        "Sources with switch",
+        "exact",
+        "robust"
+      ],
+      "labels": [
+        "Disjoint / Affine / Four sites",
+        "Disjoint / Affine / Prouhet",
+        "Disjoint / Affine / Narrow path",
+        "Disjoint / Forest / Four sites",
+        "Disjoint / Forest / Prouhet",
+        "Disjoint / Forest / Narrow path",
+        "Overlapping / Affine / Four sites",
+        "Overlapping / Affine / Prouhet",
+        "Overlapping / Affine / Narrow path",
+        "Overlapping / Forest / Four sites",
+        "Overlapping / Forest / Prouhet",
+        "Overlapping / Forest / Narrow path"
+      ],
+      "values": [
+        [
+          48,
+          48,
+          25
+        ],
+        [
+          35,
+          35,
+          2
+        ],
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          37,
+          37,
+          2
+        ],
+        [
+          42,
+          42,
+          0
+        ],
+        [
+          41,
+          0,
+          0
+        ],
+        [
+          30,
+          30,
+          8
+        ],
+        [
+          18,
+          18,
+          0
+        ],
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          54,
+          54,
+          1
+        ],
+        [
+          34,
+          34,
+          0
+        ],
+        [
+          33,
+          0,
+          0
+        ]
+      ]
+    },
+    "2": {
+      "labels": [
+        "Learned patch filters",
+        "RGB-Haar filters"
+      ],
+      "columns": [
+        "Initial",
+        "Energy",
+        "Gradient"
+      ],
+      "values": [
+        [
+          185,
+          202,
+          267
+        ],
+        [
+          19,
+          37,
+          31
+        ]
+      ]
+    },
+    "3a": {
+      "labels": [
+        "Original, primary",
+        "Analytic, secondary",
+        "Original, same secondary"
+      ],
+      "columns": [
+        "Sources",
+        "Reference",
+        "Added",
+        "Final"
+      ],
+      "values": [
+        [
+          50,
+          37,
+          8,
+          45
+        ],
+        [
+          20,
+          1,
+          3,
+          4
+        ],
+        [
+          20,
+          14,
+          4,
+          18
+        ]
+      ]
+    },
+    "3b": {
+      "labels": [
+        "Original",
+        "Analytic"
+      ],
+      "columns": [
+        "With <=6",
+        "Only >6",
+        "Base+<=6",
+        "Base+all"
+      ],
+      "values": [
+        [
+          6,
+          2,
+          43,
+          45
+        ],
+        [
+          2,
+          1,
+          3,
+          4
+        ]
+      ]
+    },
+    "3c": {
+      "labels": [
+        "Original",
+        "Analytic"
+      ],
+      "columns": [
+        "Reference CPU seconds",
+        "Extension CPU seconds",
+        "Inclusive CPU seconds"
+      ],
+      "values": [
+        [
+          56.14,
+          1930.64,
+          1987.12
+        ],
+        [
+          26.28,
+          3086.25,
+          3112.78
+        ]
+      ]
+    },
+    "4": {
+      "labels": [
+        "Constructed cell",
+        "573, cell0",
+        "651, cell2"
+      ],
+      "columns": [
+        "Contrast patches",
+        "SourceSSE A",
+        "SourceSSE B",
+        "PairSSE",
+        "Winner A",
+        "Winner B"
+      ],
+      "values": [
+        [
+          32,
+          32,
+          32,
+          128,
+          1,
+          1
+        ],
+        [
+          4,
+          15742,
+          16070,
+          13000,
+          8,
+          3
+        ],
+        [
+          12,
+          45040,
+          44760,
+          19200,
+          9,
+          0
+        ]
+      ]
+    },
+    "5a": {
+      "labels": [
+        "Constant teacher",
+        "Nonconstant capable",
+        "Incompatible",
+        "Ineligible"
+      ],
+      "columns": [
+        "Count",
+        "Share of400 (%)"
+      ],
+      "values": [
+        [
+          350.0,
+          87.5
+        ],
+        [
+          17.0,
+          4.25
+        ],
+        [
+          28.0,
+          7.0
+        ],
+        [
+          5.0,
+          1.25
+        ]
+      ]
+    },
+    "5b": {
+      "labels": [
+        "Teacher-image evaluations",
+        "Host elapsed phase time"
+      ],
+      "columns": [
+        "Relative saving (%)",
+        "95% lower",
+        "95% upper"
+      ],
+      "values": [
+        [
+          4.431,
+          2.865,
+          6.137
+        ],
+        [
+          -19.77,
+          -21.821,
+          -17.504
+        ]
+      ]
+    },
+    "S1": {
+      "labels": [
+        "Original/initial",
+        "Original/energy",
+        "Original/gradient",
+        "Analytic/initial",
+        "Analytic/energy",
+        "Analytic/gradient"
+      ],
+      "columns": [
+        "Plain CPU seconds",
+        "Bounded CPU seconds"
+      ],
+      "values": [
+        [
+          6.124,
+          8.628
+        ],
+        [
+          17.673,
+          17.74
+        ],
+        [
+          72.8,
+          69.525
+        ],
+        [
+          7.357,
+          8.586
+        ],
+        [
+          45.112,
+          10.893
+        ],
+        [
+          195.702,
+          21.564
+        ]
+      ]
+    },
+    "S2": {
+      "labels": [
+        "30dB",
+        "35dB",
+        "40dB"
+      ],
+      "columns": [
+        "Initial",
+        "Energy",
+        "Gradient"
+      ],
+      "values": [
+        [
+          228,
+          236,
+          311
+        ],
+        [
+          185,
+          202,
+          267
+        ],
+        [
+          103,
+          113,
+          138
+        ]
+      ]
+    },
+    "S3": {
+      "columns": [
+        "Sources",
+        "Pairs",
+        "CPU (s)"
+      ],
+      "labels": [
+        "Disjoint / Four sites",
+        "Disjoint / Prouhet",
+        "Disjoint / Narrow path",
+        "Overlapping / Four sites",
+        "Overlapping / Prouhet",
+        "Overlapping / Narrow path"
+      ],
+      "values": [
+        [
+          200.0,
+          16972.0,
+          0.12
+        ],
+        [
+          200.0,
+          18231.0,
+          0.14
+        ],
+        [
+          199.0,
+          25172.0,
+          6.23
+        ],
+        [
+          199.0,
+          58517.0,
+          0.47
+        ],
+        [
+          181.0,
+          34280.0,
+          0.33
+        ],
+        [
+          199.0,
+          75982.0,
+          11.96
+        ]
+      ]
+    },
+    "S4": {
+      "labels": [
+        "Disjoint/affine",
+        "Disjoint/forest",
+        "Overlapping/affine",
+        "Overlapping/forest"
+      ],
+      "columns": [
+        "With ratios (%)",
+        "Without ratios (%)"
+      ],
+      "values": [
+        [
+          50.02,
+          49.65
+        ],
+        [
+          51.33,
+          51.0
+        ],
+        [
+          52.62,
+          52.43
+        ],
+        [
+          54.29,
+          54.04
+        ]
+      ]
+    },
+    "S5": {
+      "columns": [
+        "Matched",
+        "Ordered winners",
+        "Robust"
+      ],
+      "labels": [
+        "Learned / disjoint / affine",
+        "Learned / disjoint / forest",
+        "Learned / overlapping / forest",
+        "Haar / overlapping / affine",
+        "Haar / overlapping / forest"
+      ],
+      "values": [
+        [
+          30,
+          6,
+          3
+        ],
+        [
+          30,
+          1,
+          0
+        ],
+        [
+          30,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0
+        ]
+      ]
+    },
+    "S6": {
+      "columns": [
+        "Sources",
+        "Screened",
+        "ResNet-20",
+        "ResNet-56",
+        "Both"
+      ],
+      "labels": [
+        "CIFAR-10 discovery",
+        "CIFAR-10 confirmation",
+        "CIFAR-10.1 v6"
+      ],
+      "values": [
+        [
+          400,
+          92,
+          8,
+          4,
+          3
+        ],
+        [
+          200,
+          65,
+          4,
+          1,
+          0
+        ],
+        [
+          200,
+          62,
+          9,
+          3,
+          1
+        ]
+      ]
+    },
+    "S7": {
+      "columns": [
+        "CIFAR-10.1 (40 sources)",
+        "CIFAR-10 (20 sources)"
+      ],
+      "labels": [
+        "Any class change",
+        "36-image nonmodal fraction",
+        "Smallest source margin",
+        "Full-grid nonmodal fraction",
+        "Cubic CV",
+        "Cubic exclusion then CV"
+      ],
+      "values": [
+        [
+          249,
+          99
+        ],
+        [
+          365,
+          143
+        ],
+        [
+          328,
+          131
+        ],
+        [
+          373,
+          140
+        ],
+        [
+          402,
+          151
+        ],
+        [
+          408,
+          153
+        ]
+      ]
+    },
+    "S8": {
+      "columns": [
+        "Candidates",
+        "Switch",
+        "Swap",
+        "Certified",
+        "Strong",
+        "Historical"
+      ],
+      "labels": [
+        "Drexel / Direct",
+        "Drexel / Second order",
+        "Drexel / Full projection",
+        "KTH / Direct",
+        "KTH / Second order",
+        "KTH / Full projection"
+      ],
+      "values": [
+        [
+          1406,
+          18,
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          1403,
+          18,
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          1159,
+          18,
+          18,
+          18,
+          7,
+          17
+        ],
+        [
+          714,
+          9,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          718,
+          9,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          568,
+          9,
+          9,
+          9,
+          3,
+          9
+        ]
+      ]
+    },
+    "S9": {
+      "columns": [
+        "Eligible pairs",
+        "Crossed targets",
+        "Certified pairs",
+        "Certified specimens",
+        "Specimens tested"
+      ],
+      "labels": [
+        "Wavelet / Drexel",
+        "Wavelet / KTH",
+        "Prototype / Drexel",
+        "Prototype / KTH"
+      ],
+      "values": [
+        [
+          1587,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          762,
+          4,
+          1,
+          1,
+          44
+        ],
+        [
+          1353,
+          13,
+          11,
+          2,
+          19
+        ],
+        [
+          804,
+          11,
+          6,
+          4,
+          44
+        ]
+      ]
+    },
+    "S10": {
+      "columns": [
+        "Eligible pairs",
+        "Swap",
+        "Two donors",
+        "Six donors",
+        "Objects"
+      ],
+      "labels": [
+        "Affine 24 PCs / Left",
+        "Affine 24 PCs / Right",
+        "Quadratic 24 PCs / Left",
+        "Quadratic 24 PCs / Right",
+        "Affine full / Left",
+        "Affine full / Right"
+      ],
+      "values": [
+        [
+          1834,
+          146,
+          97,
+          2,
+          2
+        ],
+        [
+          2088,
+          208,
+          149,
+          7,
+          2
+        ],
+        [
+          1193,
+          147,
+          103,
+          7,
+          2
+        ],
+        [
+          1677,
+          153,
+          84,
+          9,
+          2
+        ],
+        [
+          936,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1300,
+          12,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "S11": {
+      "columns": [
+        "Switch",
+        "Drexel",
+        "KTH"
+      ],
+      "labels": [
+        "Original grid",
+        "Channel-wise 8 bit",
+        "Channel-wise 16 bit",
+        "Symmetric 8 bit",
+        "Symmetric 16 bit"
+      ],
+      "values": [
+        [
+          26,
+          17,
+          9
+        ],
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          26,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          25,
+          9,
+          7
+        ]
+      ]
+    },
+    "S12": {
+      "columns": [
+        "Pairs or paths",
+        "Switches",
+        "Exact",
+        "Certified"
+      ],
+      "labels": [
+        "Drexel recorded",
+        "KTH recorded",
+        "Drexel two-light paths",
+        "Drexel gain 8 bit",
+        "Drexel gain 16 bit"
+      ],
+      "values": [
+        [
+          6039.0,
+          2694.0,
+          0.0,
+          0.0
+        ],
+        [
+          2376.0,
+          1057.0,
+          0.0,
+          0.0
+        ],
+        [
+          864.0,
+          864.0,
+          0.0,
+          1.0
+        ],
+        [
+          144.0,
+          104.0,
+          0.0,
+          0.0
+        ],
+        [
+          144.0,
+          105.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "S13": {
+      "columns": [
+        "IDs",
+        "Queries",
+        "Correct",
+        "Control",
+        "Zero",
+        "Inversion",
+        "Minimum cost"
+      ],
+      "labels": [
+        "Igneous",
+        "Drexel",
+        "Metamorphic",
+        "COIL-100"
+      ],
+      "values": [
+        [
+          27.0,
+          162.0,
+          114.0,
+          70.0,
+          70.0,
+          92.0,
+          15.9
+        ],
+        [
+          20.0,
+          120.0,
+          75.0,
+          27.0,
+          27.0,
+          93.0,
+          11.77
+        ],
+        [
+          18.0,
+          108.0,
+          84.0,
+          47.0,
+          48.0,
+          60.0,
+          12.52
+        ],
+        [
+          100.0,
+          1100.0,
+          668.0,
+          625.0,
+          633.0,
+          467.0,
+          12.83
+        ]
+      ]
+    },
+    "S14": {
+      "columns": [
+        "Linux 2.8",
+        "Windows 2.8",
+        "Windows 2.13",
+        "Reference"
+      ],
+      "labels": [
+        "Drexel fine grid",
+        "KTH fine grid",
+        "Drexel symmetric 16 bit",
+        "KTH symmetric 16 bit",
+        "Any two winners",
+        "Original ordered winners"
+      ],
+      "values": [
+        [
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          9,
+          9,
+          8,
+          9
+        ],
+        [
+          4,
+          3,
+          4,
+          9
+        ],
+        [
+          6,
+          6,
+          5,
+          7
+        ],
+        [
+          62,
+          51,
+          49,
+          41
+        ],
+        [
+          62,
+          50,
+          49,
+          41
+        ]
+      ]
+    },
+    "S15": {
+      "labels": [
+        "Context/root",
+        "Context/prefix",
+        "Context/no decision bound",
+        "Cost-only Pareto",
+        "Enumeration"
+      ],
+      "columns": [
+        "Witnesses",
+        "Existence resolved",
+        "Search CPU seconds",
+        "Total CPU seconds"
+      ],
+      "values": [
+        [
+          7.0,
+          40.0,
+          6.684,
+          18.706
+        ],
+        [
+          7.0,
+          40.0,
+          4.189,
+          16.212
+        ],
+        [
+          7.0,
+          40.0,
+          71.007,
+          83.029
+        ],
+        [
+          3.0,
+          3.0,
+          0.026,
+          12.049
+        ],
+        [
+          7.0,
+          40.0,
+          122.753,
+          134.775
+        ]
+      ]
+    },
+    "S16": {
+      "labels": [
+        "DINOv3/AUC",
+        "DINOv3/oracle",
+        "ResNet18/AUC",
+        "ResNet18/oracle"
+      ],
+      "columns": [
+        "Difference (pp)",
+        "95% lower",
+        "95% upper"
+      ],
+      "values": [
+        [
+          2.522,
+          1.377,
+          3.668
+        ],
+        [
+          3.142,
+          1.937,
+          4.346
+        ],
+        [
+          3.152,
+          2.044,
+          4.26
+        ],
+        [
+          3.721,
+          2.574,
+          4.867
+        ]
+      ]
+    }
+  },
+  "input_sha256": {
+    "IJCV_GPU_V2_Audit_Consolide_Preuves_et_Code_2026_12_08.zip": "6ad0ab526d74e99a14b2b86fe974c00f504c09beb43b8e848f27804b35c430cf",
+    "PR_Continuation_Code_and_Results.zip": "ab8d761cd632ed98f0a05f69dead368add10f14888874de9cea18e1482a1e3d0",
+    "PR_Realisation_Native_Code_et_Certificats.zip": "e52a43f2da0d0ff19862805f1f08413a0a7700412b90eb3d68879bbfbde0f488",
+    "Prototype_PR_Confirmation_400.zip": "0fd419c9c9775b0816e21df3fa077df0cd04d7af2440e87fc31a8169cb987550",
+    "S1_verification_and_KTH.zip": "1b1ccbce526d2e8315c508430fa8341e57f4cee53b7225cf396b0cf4becff3f3",
+    "S2_Drexel_image_evidence.zip": "145f397e3f0731bdbd34a0edb771de8528b234da7d843d5d3444215e75c859e0",
+    "S3_photographed_pairs.zip": "2a08bfacc246245c8dd531cdd582a13b5740eef5c0f2f81f5a39748e8d39f3eb",
+    "S4_native_RGB_and_learned_features.zip": "31cae9f47877fa1a59f64aba6631044425ed3b591b9a8f675bb9ce2a78cffca5",
+    "S5_decision_degree_and_fidelity.zip": "27a052c93873d948f1e8406d32c32baf3a9cd6f0652d0e23d697485bc7070c18",
+    "S6_independent_audit_and_compact_proofs.zip": "a4c57e7858f06732d9a8f6216688bc8f54fc96d85375b220ed27240ac3dc0502",
+    "S7_Native_RGB_Comparisons.zip": "4c050938f1a29e7b6e5aae302f9de2eb0a790eef8431c46ee4c41a9beb669c58",
+    "S8_Reference_Comparison_and_Checkpoint_Accuracy.zip": "3d96b5277ea16fa71e4a68c15a50045e977e9f119be8eec226392e187cf594d2"
+  },
+  "checked_table_count": 21
+}

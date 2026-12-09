@@ -1,0 +1,3768 @@
+{
+  "status": "PASS_SAVED_VIT_FLOAT32_FIBRES_AND_LABEL_PARITY",
+  "new_neural_calls": 0,
+  "archive_sha256": {
+    "IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip": "4e57255c34c90eebaeabc2d1e3838b0e9bcfb3de4cd682ede68c6292ad723f35",
+    "IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip": "84a222f0f97266a530df0a1ee0b9d2de9ccd62476aa03d47fa3b0d2af2950570",
+    "IJCV_GPU_V2_AUDIT_SUPPLEMENT_INDEX.zip": "7e62cd5be271c22b16d4a3a62172331ddf6a2e16fb6b404a91c7913a7edae5f9",
+    "IJCV_GPU_V2_LIGHT(2).zip": "dec9acf516b51ff02b40916fbeb55bd4b039aaf8a693b9cdb43be8726ae69723"
+  },
+  "counts": {
+    "main": {
+      "sources": 400,
+      "eligible": 395,
+      "pooling_preparations_checked": 790,
+      "paired_labels_checked": 271799,
+      "prefix_batch_vs_batch_labels_checked": 45697,
+      "singleton_vs_batch_labels_checked": 226102,
+      "different_full_logit_hashes": 231768,
+      "exhaustive_labels": 284400,
+      "ineligible": 5
+    },
+    "replay": {
+      "sources": 20,
+      "eligible": 19,
+      "pooling_preparations_checked": 38,
+      "paired_labels_checked": 12708,
+      "prefix_batch_vs_batch_labels_checked": 2201,
+      "singleton_vs_batch_labels_checked": 10507,
+      "different_full_logit_hashes": 10781,
+      "exhaustive_labels": 13680,
+      "ineligible": 1
+    }
+  },
+  "max_top2_difference": 3.2901763916015625e-05,
+  "all_eligible_families_exactly_20_float32_byte_keys": true,
+  "exact_class_label_equality_all_paid_queries": true,
+  "full_logits_bitwise_equal": false,
+  "scope": "Recomputed pooling from saved six-patch embeddings and compared saved queried labels against exhaustive journals; no checkpoint re-inference or absent full-logit NPY rehash. Batch32 is the maximum batch size, with a shorter final batch.",
+  "sources": [
+    {
+      "kind": "main",
+      "ordinal": 0,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 1,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 2,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 3,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 4.291534423828125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 4,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 5,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 6,
+      "prefix": 119,
+      "paid": 240,
+      "singletons": 121,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 121
+    },
+    {
+      "kind": "main",
+      "ordinal": 7,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 8,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 1.5735626220703125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 9,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 10,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 11,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 7.152557373046875e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 12,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 3.337860107421875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 13,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 14,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 15,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 16,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 17,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 18,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 19,
+      "prefix": 117,
+      "paid": 158,
+      "singletons": 41,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 62
+    },
+    {
+      "kind": "main",
+      "ordinal": 20,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 21,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 22,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 23,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 9.775161743164062e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 24,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 25,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 26,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 27,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 28,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 29,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 30,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 31,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 32,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 34,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.4836273193359375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 35,
+      "prefix": 117,
+      "paid": 167,
+      "singletons": 50,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 71
+    },
+    {
+      "kind": "main",
+      "ordinal": 36,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 37,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 38,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 39,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.2636184692382812e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 40,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 4.5299530029296875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 41,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 42,
+      "prefix": 122,
+      "paid": 158,
+      "singletons": 36,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 62
+    },
+    {
+      "kind": "main",
+      "ordinal": 43,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 44,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 45,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 46,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 1.3828277587890625e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 47,
+      "prefix": 108,
+      "paid": 720,
+      "singletons": 612,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 48,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 49,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 50,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.2874603271484375e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 51,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 6.4373016357421875e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 52,
+      "prefix": 119,
+      "paid": 365,
+      "singletons": 246,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 246
+    },
+    {
+      "kind": "main",
+      "ordinal": 53,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 7.152557373046875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 54,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 55,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 56,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 57,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 58,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 59,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 60,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 61,
+      "prefix": 122,
+      "paid": 720,
+      "singletons": 598,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 62,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 63,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 64,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 1.9073486328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 65,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 66,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 67,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 68,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.3828277587890625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 69,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 70,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 71,
+      "prefix": 123,
+      "paid": 720,
+      "singletons": 597,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 597
+    },
+    {
+      "kind": "main",
+      "ordinal": 72,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 73,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 74,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 75,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 76,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 77,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 6.198883056640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 78,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 1.4781951904296875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 79,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 1.5735626220703125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 80,
+      "prefix": 123,
+      "paid": 720,
+      "singletons": 597,
+      "max_top2_difference": 2.86102294921875e-06,
+      "different_full_logit_hashes": 597
+    },
+    {
+      "kind": "main",
+      "ordinal": 81,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.2874603271484375e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 82,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 1.52587890625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 83,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 4.649162292480469e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 84,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 85,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 6.4373016357421875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 86,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 2.3365020751953125e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 87,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 1.3589859008789062e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 88,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 89,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 90,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 91,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 7.152557373046875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 92,
+      "prefix": 119,
+      "paid": 119,
+      "singletons": 0,
+      "max_top2_difference": 0.0,
+      "different_full_logit_hashes": 0
+    },
+    {
+      "kind": "main",
+      "ordinal": 93,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 94,
+      "prefix": 119,
+      "paid": 626,
+      "singletons": 507,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 507
+    },
+    {
+      "kind": "main",
+      "ordinal": 95,
+      "prefix": 113,
+      "paid": 152,
+      "singletons": 39,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 56
+    },
+    {
+      "kind": "main",
+      "ordinal": 96,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 98,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.52587890625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 99,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 100,
+      "prefix": 122,
+      "paid": 219,
+      "singletons": 97,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 123
+    },
+    {
+      "kind": "main",
+      "ordinal": 101,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.7642974853515625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 102,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 103,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 105,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 1.71661376953125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 106,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 107,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 108,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 109,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 9.298324584960938e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 110,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 111,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 112,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 113,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 114,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.6689300537109375e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 115,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 6.9141387939453125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 116,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 117,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 118,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 119,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 120,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 8.463859558105469e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 121,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 122,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 123,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 124,
+      "prefix": 111,
+      "paid": 111,
+      "singletons": 0,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 15
+    },
+    {
+      "kind": "main",
+      "ordinal": 125,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 126,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 127,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 128,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 129,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 130,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 131,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 4.291534423828125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 132,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 8.344650268554688e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 133,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 134,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 135,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 136,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 137,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 138,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 1.1920928955078125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 139,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 140,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 141,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 142,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 143,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.1920928955078125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 144,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 145,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.430511474609375e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 146,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 147,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 148,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 7.152557373046875e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 149,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 150,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 151,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 152,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 153,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 154,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 6.198883056640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 155,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 156,
+      "prefix": 120,
+      "paid": 270,
+      "singletons": 150,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 174
+    },
+    {
+      "kind": "main",
+      "ordinal": 157,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 158,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 159,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 160,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 2.86102294921875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 161,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 162,
+      "prefix": 117,
+      "paid": 339,
+      "singletons": 222,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 243
+    },
+    {
+      "kind": "main",
+      "ordinal": 163,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 164,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 165,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.9073486328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 166,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 167,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 168,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 169,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 7.152557373046875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 170,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 171,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 172,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 173,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 174,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 175,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 176,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 177,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 178,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 179,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 180,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 181,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 1.33514404296875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 182,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 183,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.5735626220703125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 184,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 6.198883056640625e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 185,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 3.2901763916015625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 186,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 187,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 188,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 1.0251998901367188e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 189,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 190,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.52587890625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 191,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 192,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 193,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 194,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 195,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 5.9604644775390625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 196,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 197,
+      "prefix": 118,
+      "paid": 336,
+      "singletons": 218,
+      "max_top2_difference": 6.198883056640625e-06,
+      "different_full_logit_hashes": 240
+    },
+    {
+      "kind": "main",
+      "ordinal": 198,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 5.9604644775390625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 199,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 200,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 201,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 1.1920928955078125e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 202,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 204,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 205,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 206,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 5.125999450683594e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 207,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 208,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 7.152557373046875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 209,
+      "prefix": 120,
+      "paid": 249,
+      "singletons": 129,
+      "max_top2_difference": 1.4781951904296875e-05,
+      "different_full_logit_hashes": 153
+    },
+    {
+      "kind": "main",
+      "ordinal": 210,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 211,
+      "prefix": 119,
+      "paid": 216,
+      "singletons": 97,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 97
+    },
+    {
+      "kind": "main",
+      "ordinal": 212,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 213,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 214,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.52587890625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 215,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 216,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 4.5299530029296875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 217,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 3.337860107421875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 218,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 219,
+      "prefix": 110,
+      "paid": 310,
+      "singletons": 200,
+      "max_top2_difference": 1.33514404296875e-05,
+      "different_full_logit_hashes": 214
+    },
+    {
+      "kind": "main",
+      "ordinal": 220,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 7.152557373046875e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 221,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.2186508178710938e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 222,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 223,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 224,
+      "prefix": 116,
+      "paid": 268,
+      "singletons": 152,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 152
+    },
+    {
+      "kind": "main",
+      "ordinal": 225,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 226,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 227,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 228,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 229,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 230,
+      "prefix": 123,
+      "paid": 720,
+      "singletons": 597,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 597
+    },
+    {
+      "kind": "main",
+      "ordinal": 231,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 232,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 8.344650268554688e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 233,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 234,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 235,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 236,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 237,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 238,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 239,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 240,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 241,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 1.2874603271484375e-05,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 242,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 243,
+      "prefix": 123,
+      "paid": 720,
+      "singletons": 597,
+      "max_top2_difference": 1.1682510375976562e-05,
+      "different_full_logit_hashes": 597
+    },
+    {
+      "kind": "main",
+      "ordinal": 245,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 246,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 247,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 5.0067901611328125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 248,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 249,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 7.3909759521484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 250,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 1.2874603271484375e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 251,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 252,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 1.1920928955078125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 253,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 254,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 255,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 256,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 257,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 258,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 259,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 6.4373016357421875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 260,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 8.821487426757812e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 261,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 262,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 263,
+      "prefix": 108,
+      "paid": 217,
+      "singletons": 109,
+      "max_top2_difference": 1.1920928955078125e-05,
+      "different_full_logit_hashes": 121
+    },
+    {
+      "kind": "main",
+      "ordinal": 264,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 265,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 266,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 267,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 268,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 269,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 270,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 271,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 272,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 273,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 274,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 275,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 2.1457672119140625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 276,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 277,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 278,
+      "prefix": 108,
+      "paid": 720,
+      "singletons": 612,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 279,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.344650268554688e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 280,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.1205673217773438e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 281,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 282,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 283,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.4781951904296875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 284,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 285,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 286,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 287,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 6.198883056640625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 288,
+      "prefix": 114,
+      "paid": 415,
+      "singletons": 301,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 319
+    },
+    {
+      "kind": "main",
+      "ordinal": 289,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 6.198883056640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 290,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 291,
+      "prefix": 116,
+      "paid": 423,
+      "singletons": 307,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 307
+    },
+    {
+      "kind": "main",
+      "ordinal": 292,
+      "prefix": 119,
+      "paid": 268,
+      "singletons": 149,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 149
+    },
+    {
+      "kind": "main",
+      "ordinal": 293,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.4781951904296875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 294,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 1.33514404296875e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 295,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 296,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 2.86102294921875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 297,
+      "prefix": 118,
+      "paid": 622,
+      "singletons": 504,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 526
+    },
+    {
+      "kind": "main",
+      "ordinal": 298,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 299,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 300,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 1.1920928955078125e-05,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 301,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 302,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 303,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 304,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.2874603271484375e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 305,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 306,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 307,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 308,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 309,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 310,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 311,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 312,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 313,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 314,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 315,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 316,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 317,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.0967254638671875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 318,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 319,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 320,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 321,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 322,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 323,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 324,
+      "prefix": 119,
+      "paid": 293,
+      "singletons": 174,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 174
+    },
+    {
+      "kind": "main",
+      "ordinal": 325,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 326,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 1.2040138244628906e-05,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 327,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 328,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 329,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.841255187988281e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 330,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 331,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 332,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 5.9604644775390625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 333,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 334,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 335,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 336,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 337,
+      "prefix": 109,
+      "paid": 720,
+      "singletons": 611,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 338,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.821487426757812e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 339,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 340,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 341,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 3.337860107421875e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 342,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 2.002716064453125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 343,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 1.430511474609375e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 344,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 4.0531158447265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 345,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 346,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 347,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 348,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 349,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 350,
+      "prefix": 115,
+      "paid": 115,
+      "singletons": 0,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 19
+    },
+    {
+      "kind": "main",
+      "ordinal": 351,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 352,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 6.198883056640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 353,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 354,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 355,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 356,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 357,
+      "prefix": 115,
+      "paid": 175,
+      "singletons": 60,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 79
+    },
+    {
+      "kind": "main",
+      "ordinal": 358,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 359,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 360,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 361,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 362,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 363,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 364,
+      "prefix": 114,
+      "paid": 282,
+      "singletons": 168,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 186
+    },
+    {
+      "kind": "main",
+      "ordinal": 365,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 366,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 5.9604644775390625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 367,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 368,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 369,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 370,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 4.172325134277344e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 371,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 1.8596649169921875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 372,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 1.4781951904296875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 373,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 374,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 1.1444091796875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 375,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 376,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 9.655952453613281e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 377,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 378,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 379,
+      "prefix": 121,
+      "paid": 720,
+      "singletons": 599,
+      "max_top2_difference": 1.1920928955078125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 380,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 381,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 382,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 383,
+      "prefix": 110,
+      "paid": 720,
+      "singletons": 610,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 384,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 385,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 386,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 387,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 388,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 389,
+      "prefix": 115,
+      "paid": 316,
+      "singletons": 201,
+      "max_top2_difference": 9.059906005859375e-06,
+      "different_full_logit_hashes": 220
+    },
+    {
+      "kind": "main",
+      "ordinal": 390,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 1.621246337890625e-05,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "main",
+      "ordinal": 391,
+      "prefix": 112,
+      "paid": 720,
+      "singletons": 608,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 392,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 5.245208740234375e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 393,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 394,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 2.9802322387695312e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "main",
+      "ordinal": 395,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 396,
+      "prefix": 115,
+      "paid": 130,
+      "singletons": 15,
+      "max_top2_difference": 6.67572021484375e-06,
+      "different_full_logit_hashes": 34
+    },
+    {
+      "kind": "main",
+      "ordinal": 397,
+      "prefix": 109,
+      "paid": 720,
+      "singletons": 611,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 398,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 1.430511474609375e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "main",
+      "ordinal": 399,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 8.106231689453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 18,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 38,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 39,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 1.2636184692382812e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 42,
+      "prefix": 122,
+      "paid": 158,
+      "singletons": 36,
+      "max_top2_difference": 8.58306884765625e-06,
+      "different_full_logit_hashes": 62
+    },
+    {
+      "kind": "replay",
+      "ordinal": 119,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 5.7220458984375e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "replay",
+      "ordinal": 128,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 1.0013580322265625e-05,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "replay",
+      "ordinal": 130,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 183,
+      "prefix": 113,
+      "paid": 720,
+      "singletons": 607,
+      "max_top2_difference": 1.5735626220703125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 202,
+      "prefix": 117,
+      "paid": 720,
+      "singletons": 603,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 219,
+      "prefix": 110,
+      "paid": 310,
+      "singletons": 200,
+      "max_top2_difference": 1.33514404296875e-05,
+      "different_full_logit_hashes": 214
+    },
+    {
+      "kind": "replay",
+      "ordinal": 221,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.2186508178710938e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "replay",
+      "ordinal": 240,
+      "prefix": 120,
+      "paid": 720,
+      "singletons": 600,
+      "max_top2_difference": 1.239776611328125e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 258,
+      "prefix": 114,
+      "paid": 720,
+      "singletons": 606,
+      "max_top2_difference": 9.5367431640625e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 265,
+      "prefix": 116,
+      "paid": 720,
+      "singletons": 604,
+      "max_top2_difference": 3.814697265625e-06,
+      "different_full_logit_hashes": 604
+    },
+    {
+      "kind": "replay",
+      "ordinal": 273,
+      "prefix": 118,
+      "paid": 720,
+      "singletons": 602,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 299,
+      "prefix": 119,
+      "paid": 720,
+      "singletons": 601,
+      "max_top2_difference": 4.76837158203125e-06,
+      "different_full_logit_hashes": 601
+    },
+    {
+      "kind": "replay",
+      "ordinal": 323,
+      "prefix": 115,
+      "paid": 720,
+      "singletons": 605,
+      "max_top2_difference": 7.62939453125e-06,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 337,
+      "prefix": 109,
+      "paid": 720,
+      "singletons": 611,
+      "max_top2_difference": 1.049041748046875e-05,
+      "different_full_logit_hashes": 624
+    },
+    {
+      "kind": "replay",
+      "ordinal": 398,
+      "prefix": 111,
+      "paid": 720,
+      "singletons": 609,
+      "max_top2_difference": 1.430511474609375e-05,
+      "different_full_logit_hashes": 624
+    }
+  ],
+  "elapsed_seconds": 9.19573114800005
+}

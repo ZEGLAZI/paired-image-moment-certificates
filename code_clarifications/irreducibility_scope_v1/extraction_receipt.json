@@ -1,0 +1,44 @@
+{
+  "archive_path": "/workspace/scratch/2af66c998bd1/ijcv_reprise/cviu_base_recovery_20261208/input/PR_Realisation_Native_Code_et_Certificats.zip",
+  "archive_bytes": 114410711,
+  "archive_sha256": "724f3b9bef84e63f1a2a8f774eb78b6bdf7c40ba73f7c999a1e1afe941446075",
+  "extracted_members": [
+    {
+      "member": "research/pr_extension/phase7/fresh_audit/structured_trade_certificate.py",
+      "local_path": "code_clarifications/irreducibility_scope_v1/original/structured_trade_certificate.py",
+      "bytes": 9551,
+      "sha256": "8db105ef0e983501f5a7d20dfa4e04d267d74fcaf4eaa37282e13765df5add04"
+    },
+    {
+      "member": "research/pr_extension/phase7/fresh_audit/audit_new_extension_positives.py",
+      "local_path": "code_clarifications/irreducibility_scope_v1/original/audit_new_extension_positives.py",
+      "bytes": 30155,
+      "sha256": "93567e1ae7476a99c59e32062edb15863fee68c63476bdbad49a178ac08912aa"
+    },
+    {
+      "member": "research/pr_extension/phase7/fresh_audit/structured_trade_theory.md",
+      "local_path": "code_clarifications/irreducibility_scope_v1/original/structured_trade_theory.md",
+      "bytes": 7225,
+      "sha256": "5033782849705e81d5a34a26310b9e238aff90c0da842d4cfd529c1d4931e1ef"
+    },
+    {
+      "member": "research/pr_extension/phase7/fresh_audit/structured_trade_self_test.json",
+      "local_path": "code_clarifications/irreducibility_scope_v1/original/structured_trade_self_test.json",
+      "bytes": 8251,
+      "sha256": "7d54253df6c4a6a1f37932256a71caf4e4d8c6ae012e1b82ae5c8c9bdcc82841"
+    },
+    {
+      "member": "research/pr_extension/phase7/fresh_audit/original_extension_audit.json",
+      "local_path": "code_clarifications/irreducibility_scope_v1/original/original_extension_audit.json",
+      "bytes": 1306528,
+      "sha256": "92f12469b92479e669790838b2a562b6a60cf3e99e31be0caee6f87cd2448a85"
+    },
+    {
+      "member": "research/pr_extension/phase7/fresh_audit/analytic_extension_audit.json",
+      "local_path": "code_clarifications/irreducibility_scope_v1/original/analytic_extension_audit.json",
+      "bytes": 452098,
+      "sha256": "e5c07819b0844a64d41196440a90959e89feacbc422555a12513fb2acfa9da34"
+    }
+  ],
+  "whole_archive_extracted": false
+}

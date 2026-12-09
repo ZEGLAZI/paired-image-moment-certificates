@@ -1,0 +1,13 @@
+{
+  "path": "/workspace/scratch/92dac95256fa/pr_public_release/public_archives/PR_Continuation_Code_and_Results.zip",
+  "sha256": "ab8d761cd632ed98f0a05f69dead368add10f14888874de9cea18e1482a1e3d0",
+  "bytes": 167736771,
+  "files": 5676,
+  "uncompressed_bytes": 327001071,
+  "original_files": 6412,
+  "omitted_original_files": 739,
+  "retained_original_files": 5670,
+  "verify_receipt": "/workspace/scratch/92dac95256fa/pr_public_release/validation/continuation_scoped_verify_final/receipt.json",
+  "omitted_original_bytes": 186318624,
+  "verify_status": "PASS"
+}

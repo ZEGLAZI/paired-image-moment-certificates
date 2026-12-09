@@ -1,0 +1,69 @@
+\section{Further guarantees for internal and spatial summaries}
+\label{supp:further_summaries}
+This section retains two extensions developed after the native-image construction. Their mathematical domains and evaluation panels differ from the main article's fourth-moment attribution. They provide complementary results without changing the original validation criteria. The accompanying continuation archive preserves their complete derivations, numerical protocols, source registries and analyses.
+
+\subsection{Conditional preservation under internal Transformer interventions}
+For a fixed source, keep the final attention block's scores, prefix-token values and incoming CLS residual fixed. Patch-value coordinates vary within their original extrema while preserving the first $k+1$ score-weighted moments within a recorded tolerance. With normalized scores, let $B_k$ be the first $k+1$ literal rows of one stored Chebyshev matrix and let $\delta$ be one coordinate's perturbation. The same tolerance bands and coordinate bounds are used at every order. Its feasible set is
+\[
+ |B_k\delta|\le t,\qquad L_i\le\delta_i\le U_i.
+\]
+For the fixed attention weights $p$, every multiplier $\lambda$ gives
+\[
+ p^{\mathsf T}\delta
+ \le t\|\lambda\|_1+
+ \sum_i\max\{(p-B_k^{\mathsf T}\lambda)_i L_i,\,
+             (p-B_k^{\mathsf T}\lambda)_i U_i\}.
+\]
+Indeed, decompose the objective as
+$\lambda^{\mathsf T}B_k\delta+(p-B_k^{\mathsf T}\lambda)^{\mathsf T}\delta$
+and bound the two terms by their constraint sets. Applying the same argument to $-p$ bounds the lower endpoint. The implementation encloses these expressions and the complete frozen network suffix, including the quantized ridge head. This supplies a sufficient decision-preservation certificate for the real-arithmetic graph defined by the stored constants, over the specified internal set. Pointwise floating replay is checked separately; it is not a uniform floating-point theorem. It does not assert that every feasible internal intervention can be produced by an RGB image.
+
+The hierarchy is nested. A feasible class-changing example at order $k_{\rm lo}$ and a preservation certificate at $k_{\rm hi}$ bracket its first sufficient order by $k_{\rm lo}+1\le k^*\le k_{\rm hi}$. A DINOv3 development example gives $7\le k^*\le8$, with order seven unresolved.
+
+The fixed confirmation used 100 CIFAR-10.1 and 100 Fashion-MNIST sources shared by DINOv3~\citep{simeoni2025} and DeiT-tiny~\citep{touvron2021}, hence 400 model--source cases from 200 identities. Frozen ten-class ridge heads were fitted on 1,000 class-balanced training examples using training-only standardization. The primary mean-value procedure certified 398/400 cases within one CPU second per case from cached traces. The budget excludes encoder loading, trace extraction and serialization. Two initially unresolved cases were subsequently certified at order 16; the primary result remains 398/400. The reported first successful tested orders are not proofs of minimum order. Source-label accuracy was 321/400 and is distinct from certificate validity.
+
+\subsection{The response component relevant to a spatial decoder}
+Let $\mathcal P_C$ be a nonempty finite catalogue of partitions of $N$ images, and let $\mathcal G_C$ be exactly the set of one-hot decision tables constant on each fibre of at least one admitted partition. For a real matrix $A\in\mathbb R^{N\times L}$, define
+\[
+ T_P(A)=\frac1N\sum_{f\in\mathcal F(P)}\max_c\sum_{i\in f}A_{ic}.
+\]
+Stack all catalogue fibre indicators into $M_C$, and let $\Pi_C$ project orthogonally onto its row space. Fibre-wise maximization gives
+\[
+ \max_{G\in\mathcal G_C}\frac{\langle A,G\rangle_F}{N}
+ =\max_{P\in\mathcal P_C}T_P(A),
+ \qquad
+ \langle A,G\rangle_F=\langle\Pi_C A,G\rangle_F.
+\]
+Thus only the projected response map affects the admitted decoder payoffs. For matrices $A,B$ whose row sums are one, equality of every such payoff is equivalent to $M_CA=M_CB$, and hence to $\Pi_CA=\Pi_CB$. To see the converse, change the label of one fibre from class $d$ to class $c$ while keeping every other fibre label fixed. Equal payoffs imply equality of the fibre-wise class-difference sums. The zero row sums of $A-B$ then force every individual fibre class sum to be zero. The normalization hypothesis is needed for this converse. The projection may have negative entries and is a payoff representation, not a probability table.
+
+Let $Y$ be the teacher's one-hot label matrix, $G_C^*$ an optimal admitted decoder, and $\widehat G_A\in\mathcal G_C$ an estimator-selected decoder whose normalized estimated payoff is within $\eta\ge0$ of the catalogue optimum. With $R_Y(G)=1-\langle Y,G\rangle_F/N$,
+\[
+ R_Y(\widehat G_A)-R_Y(G_C^*)
+ \le \eta+\sqrt{2/N}\,\|\Pi_C(Y-A)\|_F.
+\]
+Subtract the two payoffs, use the $\eta$-optimality condition, project the remaining inner product and apply Cauchy--Schwarz. Two one-hot rows differ in squared norm by at most two, giving $\|G_C^*-\widehat G_A\|_F\le\sqrt{2N}$. This deterministic stability bound does not make its unknown right-hand side observable from a small query set. It remains valid for a signed estimate and requires no Gaussian generative assumption.
+
+For complete orbits of $m$ distinct patches, define $a\sim b$ when swapping sites $a,b$ preserves every teacher label. This relation is transitive because $(ac)=(ab)(bc)(ab)$; it is reflexive and symmetric as well. Its equivalence classes form the unique coarsest exactly sufficient abstract block-multiset partition. Every within-block permutation is generated by label-invariant transpositions, and a sufficient block must have all its internal transpositions invariant. Consequently its minimum exact signature capacity is $m!/\prod_b|b|!$. This conclusion concerns block-multiset summaries. It need not describe the optimum of a restricted physical partition catalogue or of arbitrary learned representations.
+
+\subsection{Learning spatial summaries on separately constructed contexts}
+The spatial studies permuted six distinct $2\times2$ RGB patches on $32\times32$ canvases, giving 720 arrangements per family. DINOv3 and ResNet-18 used frozen ten-class ridge heads. Contexts were adjusted using the source model, with the construction and information access fixed by the study protocols. The physical catalogue used axis-aligned partitions and nominal budget $B=60$. The common effective ceiling was $C=|\mathcal F(P_{\rm fixed}(60))|\le60$, determined by the frozen fixed-partition rule.
+
+Every decoder received the same queried scores and the same working class-mass estimates. The query path started with four variance-selected images and continued by pixel maximin, with checkpoints $4,8,12,16,24,32,48,64$. A common Gaussian/RBF score model supplied the estimates; its distributional assumptions were not required for the exact fibre oracle. The response-adapted method selected the partition maximizing estimated fibre-majority payoff. The primary control fixed its partition using the prepaid source straight-through gradient; fixed, pixel, RBF and constant controls were also retained. Query-budget AUC is the normalized trapezoidal area over this query grid, not a receiver-operating-characteristic metric.
+
+The first panel selected 40 sources and produced 78 model--source families. All four AUC-gain intervals over the gradient control included zero. A separate panel selected 240 further sources, 120 per dataset. All 120 CIFAR-10.1 sources and 105 Fashion-MNIST sources were constructible, yielding 450 families. Models share source identities and are analysed separately. Failed sources remain in coverage denominators.
+
+\begin{table}[htbp]\centering\small
+\caption{Spatial follow-up primary effects on Fashion-MNIST, conditional on construction, at the common effective ceiling for nominal budget $B=60$. Differences are response-adapted minus source-gradient fidelity in percentage points. Approximate 95\% intervals use the original class-stratified ratio analysis with finite-population corrections, individually for each contrast.}\label{tab:further_spatial}
+\begin{tabular}{@{}llrr@{}}\toprule
+Teacher & Endpoint & Difference & Interval\\\midrule
+DINOv3 & Query-budget AUC & 2.522 & [1.377, 3.668]\\
+DINOv3 & Oracle fidelity & 3.142 & [1.937, 4.346]\\
+ResNet-18 & Query-budget AUC & 3.152 & [2.044, 4.260]\\
+ResNet-18 & Oracle fidelity & 3.721 & [2.574, 4.867]\\\bottomrule
+\end{tabular}\end{table}
+
+At 64 queries, mean learned fidelity was 90.431\% for DINOv3 and 87.134\% for ResNet-18, versus catalogue oracles of 90.885\% and 87.951\%. The respective estimation gaps were 0.454 and 0.817 percentage points. Among 391 nonconstant maps, 379 required all 720 signatures for exact agreement within the abstract block-multiset class.
+
+The Fashion construction rate was 87.5\% (105/120), below the frozen 90\% criterion (108/120). This criterion is not retrospectively relaxed. The conditional fidelity gains therefore do not establish success of every joint validation requirement. They also incur longer conditional descriptions: 39.400 versus 28.524 bits for DINOv3 and 51.105 versus 38.886 bits for ResNet-18. A common signature ceiling does not equalize the full description cost. The original source-level positive/zero/negative AUC counts, 46/44/15 and 54/32/19, preserve the heterogeneity of the gains.
+
+These studies address learned partition selection on model-adjusted contexts. The main ImageNetV2 test instead fixes one interface on contexts selected without response-based adjustment and follows a different query protocol. Its 28 exact refusals support the fixed-interface guarantee and do not replace the unmet construction criterion above. The full continuation archive retains all controls, sources, formulas, fits, confidence-interval conventions and computational records.

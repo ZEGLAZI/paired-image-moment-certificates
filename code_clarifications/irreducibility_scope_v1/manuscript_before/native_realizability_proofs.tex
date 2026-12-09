@@ -1,0 +1,404 @@
+\section{Proofs and exact certificates for native realization}
+\label{supp:native-realizability}
+
+This section supplies the longer arguments for the realization results.
+Throughout, \(p\) is the pixel dimension of a patch, \(q\) is the rank of the
+response bank, and \(N\) is the number of response occurrences in a pooling
+cell. A balanced component contains \(n\) occurrences from each branch;
+\(m\) denotes the number of antipodal pairs in a coupled construction.
+Thus that construction has \(2m\) occurrences per branch.
+All moment equalities use unit weights and complete tensors, including mixed
+moments. Repeated response atoms are allowed.
+
+\subsection{Arbitrary protected order and assigned pixel cost}
+\label{supp:protected-order}
+
+Let \(\ell\ge2\), \(W\in\mathbb R^{q\times p}\) have full row rank, and
+\(y=Wx+b\). The source matrix \(S\) has \(N\) rows of disjoint patches.
+A balanced component has equal response tensors of orders \(0,\ldots,\ell\).
+It is nontrivial if its two response multisets differ, and irreducible if
+it has no proper nonempty balanced subcomponent. Its physical indices may
+differ between branches.
+
+\begin{proposition}[Size and rank of an irreducible component]
+\label{supp:component-rank}
+A nontrivial irreducible component of size \(n\) and common affine response
+rank \(r\) satisfies
+\begin{equation}
+ n\ge\ell+1,\qquad 2n\ge\ell r+2.
+ \label{supp:eq-component-rank}
+\end{equation}
+\end{proposition}
+
+\noindent\emph{Proof.}
+Choose a linear projection that separates all distinct atoms in the finite
+union of the two branches. If \(n\le\ell\), equality of the projected power
+sums through degree \(n\), followed by Newton identities, determines the same
+monic polynomial of degree \(n\). Its roots, including multiplicities,
+determine the projected multiset. The separating projection then determines
+the original multiset, contradicting nontriviality.
+
+Put \(h(y)=(1,y^\top)^\top\). Equality through order \(\ell\) is equivalent
+to equality of the sums of \(h(y)^{\otimes\ell}\).
+The equal positive semidefinite sums of \(h(y)h(y)^\top\) have the same range,
+so both homogeneous factor spans have dimension \(r+1\).
+Consider the \(2n\) signed product tensors, placing each minus sign in one
+factor. Their zero-sum relation implies a span of dimension at most \(2n-1\).
+The splitting theorem of \citet[Theorem~4]{lovitzpetrov} splits this multiset
+into two nonempty subfamilies with independent spans whenever its span
+dimension is at most \(\ell r\).
+Their sums must then vanish separately. The all-constant homogeneous
+coordinate forces equal positive and negative cardinalities in each part,
+giving a proper balanced subcomponent.
+Consequently \(2n-1>\ell r\), which gives the second inequality.
+This is a specialization of the cited theorem, not a new tensor
+identifiability result. \hfill\(\square\)
+
+For \(J\subseteq\{1,\ldots,N\}\), \(|J|=n\), define
+\begin{equation}
+ H_n=I-\frac{\mathbf1\mathbf1^\top}{n},\qquad
+ P=W^\top(WW^\top)^{-1}W,\qquad
+ \rho_{J,r}=\sum_{j>r}\sigma_j(H_nS_JP)^2.
+ \label{supp:eq-assigned-rank-cost}
+\end{equation}
+The exact continuous projection identity is
+\begin{equation}
+ \min_{\operatorname{rank}(H_nXW^\top)\le r}\|X-S_J\|_F^2
+ =\rho_{J,r}.
+ \label{supp:eq-rank-projection}
+\end{equation}
+Indeed, the source mean and its component in \(\ker W\) can be retained.
+Multiplication by \(W\) is injective on its pixel row space.
+The remaining problem is centred low-rank approximation in that space,
+to which the Eckart--Young theorem applies \citep{eckartyoung}.
+Integer values and the gamut restrict this continuous domain and cannot
+decrease its minimum.
+
+\begin{proposition}[Source-cost exclusion at protected order \(\ell\)]
+\label{supp:general-cost}
+For \(\ell+1\le n_{\max}\le N\), set
+\begin{equation}
+ \mathcal B^{(\ell)}_{n_{\max}}(S,W)=
+ \min_{\substack{\ell+1\le n\le n_{\max}\\
+                  J\subseteq\{1,\ldots,N\},\ |J|=n}}
+ \rho_{J,\lfloor(2n-2)/\ell\rfloor}.
+ \label{supp:eq-general-barrier}
+\end{equation}
+If
+\(\max(\|A-S\|_F^2,\|B-S\|_F^2)
+ <\mathcal B^{(\ell)}_{n_{\max}}(S,W)\),
+every balanced component of size at most \(n_{\max}\) has identical response
+multisets. A pair decomposable entirely into such components therefore
+preserves every permutation-invariant pooling of these responses.
+\end{proposition}
+
+\noindent\emph{Proof.}
+A nontrivial balanced component contains a nontrivial irreducible one.
+Its size is at least \(\ell+1\), and its affine rank is at most
+\(\lfloor(2n-2)/\ell\rfloor\) by Proposition~\ref{supp:component-rank}.
+Let \(J\) be the source indices of its occurrences in \(A\).
+Equation~\eqref{supp:eq-rank-projection} bounds their assigned pixel cost
+below. This partial cost cannot exceed the full cost of \(A\).
+Taking the minimum over \(n,J\) contradicts the assumed strict inequality.
+No correspondence between the physical indices of the two components is
+needed. \hfill\(\square\)
+
+If \(n_{\max}\le\ell\), Newton identities already exclude every nontrivial
+component, independently of cost. In the nonempty regime the bound has
+important cases of vacuity. For \(\ell=2\), the rank cap is \(n-1\), so every
+tail in \eqref{supp:eq-general-barrier} is zero. For \(q\le2\), the term
+\(n=\ell+1\) also gives zero. More generally the bound vanishes once
+\[
+ n_{\max}\ge
+ \max\{\ell+1,\lceil(\ell q+2)/2\rceil\}.
+\]
+A zero bound or incomplete subset coverage is inconclusive, not a
+certificate of native feasibility. These results do not supply a
+higher-order constructor or a classifier experiment beyond the cubic
+protection used in the paper.
+
+\subsection{Globally affine extraction with overlapping windows}
+\label{supp:affine-overlap}
+
+Write the entire image as \(x\in\mathbb R^D\), with source \(s\), and let
+\(R_J(x)\in\mathbb R^{n\times q}\) be any selected rows of a globally affine
+response extractor. Receptive fields may overlap. Define
+\[
+ F_J=H_nR_J(s),\qquad
+ L_J\delta=H_n[R_J(s+\delta)-R_J(s)].
+\]
+The domain norm is the Euclidean pixel norm and the range norm is Frobenius.
+For a certified \(\Lambda_J\ge\|L_J\|_{\rm op}^2\), \(\Lambda_J>0\),
+\begin{equation}
+ \operatorname{rank}(H_nR_J(x))\le r
+ \quad\Longrightarrow\quad
+ \|x-s\|^2\ge
+ \frac{\sum_{j>r}\sigma_j(F_J)^2}{\Lambda_J}.
+ \label{supp:eq-overlap-bound}
+\end{equation}
+To prove this, the squared low-rank approximation error is no greater than
+\(\|L_J(x-s)\|_F^2\), which is at most
+\(\Lambda_J\|x-s\|^2\). The same component argument as above then applies,
+with a minimum over all required subsets.
+If \(L_J=0\), the selected affine rank cannot change: the bound is zero
+when the source already has rank at most \(r\), and the rank constraint is
+otherwise impossible.
+
+For rational extraction, write \(C_J\) for the matrix of \(L_J\).
+Both \(\operatorname{tr}(C_J^\top C_J)\) and the maximum absolute row sum
+of \(C_J^\top C_J\) are rational upper bounds on its largest eigenvalue.
+Either gives a replayable \(\Lambda_J\).
+The cost is counted once on the full image; summing overlapping patch
+costs would not justify \eqref{supp:eq-overlap-bound}.
+This conservative extension concerns the exclusion bound only.
+It supplies neither an overlapping native constructor nor a certificate
+for an arbitrary nonlinear network.
+
+\subsection{Heterogeneous centres and the common-centre subfamily}
+\label{supp:heterogeneous-centres}
+
+For \(m\) pairs, consider the pixel arrays
+\begin{equation}
+ A_i^\pm=p_i\pm(U_i+t\alpha_i v),\qquad
+ B_i^\pm=p_i\pm(U_i-t\alpha_i v).
+ \label{supp:eq-heterogeneous-family}
+\end{equation}
+Put \(c_i=Wp_i+b\), \(z_i=WU_i\), and \(w=Wv\).
+Here \(\operatorname{sym}\) averages over tensor permutations.
+First moments agree pair by pair. Direct expansion gives
+\begin{align}
+ \Delta\mathcal T_2
+ &=8t\,\operatorname{sym}\left(w\otimes\sum_i\alpha_i z_i\right),
+ \label{supp:eq-centre-second}\\
+ \Delta\mathcal T_3
+ &=24t\,\operatorname{sym}\left(
+ w\otimes\sum_i\alpha_i\operatorname{sym}(c_i\otimes z_i)\right).
+ \label{supp:eq-centre-third}
+\end{align}
+If \(tw\ne0\), complete moment equality through degree three is therefore
+equivalent to
+\begin{equation}
+ \sum_i\alpha_i z_i=0,\qquad
+ \sum_i\alpha_i\operatorname{sym}(c_i\otimes z_i)=0.
+ \label{supp:eq-centre-conditions}
+\end{equation}
+Necessity follows because multiplication by a nonzero linear form is
+injective in the real polynomial ring, hence in the corresponding symmetric
+tensor spaces. The affine offset \(b\) disappears from the second condition
+once the first holds.
+
+For a common centre \(p_i=p_0\), the second condition is automatic.
+This is the photographed-image constructor studied in the paper.
+The constructed separation instead uses varying centres and
+\(\alpha_i=1\). Its stronger pixel conditions
+\(\mathbf1^\top U=0\) and \(U^\top C=0\), where \(C\) lists centre offsets
+from a common reference, imply \eqref{supp:eq-centre-conditions} after
+applying \(W\).
+It is an existence witness in the encompassing family, not a claimed
+output of the common-centre search.
+Neither identity alone ensures gamut feasibility, a nonzero quartic
+contrast or a certified class change.
+
+\subsection{Irreducibility when the cubic kernel is not one-dimensional}
+\label{supp:structured-irreducibility}
+
+After cancelling pointwise common responses, suppose the actual retained
+occurrences can be written
+\[
+ a_i^\pm=c\pm(z_i+\alpha_i w),\qquad
+ b_i^\pm=c\pm(z_i-\alpha_i w),
+ \quad i=1,\ldots,m,
+\]
+with \(w\ne0\), \(\alpha_i\in\{-1,1\}\) and
+\(\sum_i\alpha_i z_i=0\).
+The proposed pairing must cover every active occurrence exactly once.
+The following statements concern rational responses; denominators may be
+cleared before integer and modular checks.
+
+Let \(F\) have, as its \(4m\) unsigned columns, the evaluations of all
+monomials through degree three at the \(A\) occurrences followed by the
+\(B\) occurrences. Set
+\(R=[\alpha_1z_1,\ldots,\alpha_mz_m]\) and
+\(r=\operatorname{rank}_{\mathbb Q}R\).
+Define \(\Phi(t)\) by assigning \((t_i,t_i)\) to the \(A\) pair and
+\((-t_i,-t_i)\) to the \(B\) pair.
+
+\begin{proposition}[Complete structured kernel]
+\label{supp:structured-kernel}
+One has
+\[
+ \Phi(\ker_{\mathbb Q}R)\subseteq\ker_{\mathbb Q}F,\qquad
+ \operatorname{rank}_{\mathbb Q}F\le3m+r.
+\]
+If a nonzero modular minor establishes
+\(\operatorname{rank}_{\mathbb Q}F\ge3m+r\), then
+\begin{equation}
+ \ker_{\mathbb Q}F=\Phi(\ker_{\mathbb Q}R).
+ \label{supp:eq-complete-kernel}
+\end{equation}
+Under this equality, a proper nonempty balanced subcollision exists if
+and only if a proper nonempty subset \(I\) satisfies
+\(\sum_{i\in I}\alpha_i z_i=0\).
+\end{proposition}
+
+\noindent\emph{Proof.}
+Translation by \(c\) is an invertible change of monomial coordinates.
+At centre zero, degrees zero, one and three cancel for \(\Phi(t)\);
+the second tensor is \(8\operatorname{sym}(w\otimes Rt)\).
+Since \(\Phi\) is injective, its nullspace image has dimension \(m-r\),
+giving the rank upper bound. A matching lower bound gives equality of the
+nested nullspaces.
+Any unit-weight subcollision, regardless of reassignment of occurrences,
+has coefficients in \(\{0,1\}\) on \(A\) and \(\{0,-1\}\) on \(B\).
+Equation~\eqref{supp:eq-complete-kernel} forces it to equal \(\Phi(t)\),
+and each \(A\) coordinate forces \(t_i\in\{0,1\}\).
+Thus paired selection is a consequence of the full kernel, not an
+assumption restricting the tested subcollisions.
+Conversely, any such proper binary subset supplies a balanced
+subcollision. \hfill\(\square\)
+
+The value \(r\) must be the exact rational rank, not merely a modular lower
+estimate. For \(m\le16\), full-sum cancellation permits complement symmetry:
+enumerating all nonempty subsets excluding the last pair tests at most
+\(2^{15}-1=32767\) masks.
+A larger rational nullspace alone does not imply unit-weight reducibility.
+Failure of the geometry or matching rank test remains inconclusive.
+
+\paragraph{Common responses.}
+Let \(G\) contain one monomial column per distinct response common to the
+two branches, with multiplicities recorded separately.
+If
+\begin{equation}
+ \operatorname{rank}[F,G]=\operatorname{rank}F+\#\operatorname{columns}(G),
+ \label{supp:eq-common-augmentation}
+\end{equation}
+the common columns are independent modulo the active column span.
+For any subcollision of the complete pair, write its moment relation as
+\(Fc+G\beta=0\), where \(\beta\) records net common multiplicities.
+Equation~\eqref{supp:eq-common-augmentation} forces \(\beta=0\) and \(Fc=0\).
+If the active collision is irreducible, \(c\) therefore selects all active
+occurrences or none. Common atoms cannot fragment its nontrivial contrast.
+The full pair still has trivial equal-response components.
+The audit combines the already certified exact active rank with a modular
+minor attaining the augmented upper bound; a failed increment is
+inconclusive. These certificates establish neither globally minimum
+support nor minimum source distortion.
+
+\subsection{Exact geometric verification on the constructed cell}
+\label{supp:constructed-exclusion}
+
+For a source subset \(J\) of size \(k\), define
+\[
+ D_k=[I_{k-1},-\mathbf1],\quad
+ G_J=D_kS_JPS_J^\top D_k^\top,\quad V_k=D_kD_k^\top.
+\]
+The least squared nonzero centred singular value is the smallest
+generalized eigenvalue of \((G_J,V_k)\), because
+\(V_k^{-1/2}D_k\) is an orthonormal basis for the centred row subspace.
+Consequently
+\begin{equation}
+ G_J-B_SV_k\succ0
+ \quad\Longleftrightarrow\quad
+ \rho_{J,k-2}>B_S.
+ \label{supp:eq-exact-geometric-test}
+\end{equation}
+For rational inputs, positive definiteness is checked by exact leading
+principal minors after clearing a positive denominator.
+
+The constructed cell uses the original rank-eight \(8\times12\) bank
+and \(N=64\). All \(\binom{64}{4}=635376\) subsets pass
+\eqref{supp:eq-exact-geometric-test} at \(B_S=50\).
+The common projector denominator is \(1920596388\).
+Across all subsets, the minimum first, second and third leading principal
+minors of the cleared matrices are respectively
+\[
+\begin{gathered}
+ 9158192821264,\\
+ 42487636980395624685896448,\\
+ 22346607575879882375504057248022751744,
+\end{gathered}
+\]
+all positive. No floating eigenvalue tolerance enters this exclusion.
+Every branch within this source budget therefore has homogeneous
+Kruskal rank at least four. Kruskal's criterion \(3k\ge2n+2\)
+\citep{kruskal}, together with uniqueness for \(n\le3\), excludes every
+nontrivial balanced component of at most five occurrences per branch.
+This also excludes any union of such components at the total branch
+budget; its components do not receive separate budgets.
+
+The native witness has 32 active patches, source costs \(32,32\), pair
+cost \(128\), equal tensors through degree three, and raw radial quartic
+difference \(77386652241408\).
+A rank-63 modular minor and the exact signed relation certify the
+one-dimensional kernel of its 64 active cubic columns.
+Its active collision is therefore irreducible.
+The two deployed target codes differ by three ticks, but both predicted
+classes are 1. This is a statistical separation, not a decision change
+or a minimum-support result.
+Under the recorded binary64 error contract, equal real ratios differ by
+at most one deployed tick, so the measured three-tick contrast also
+separates the excluded family at that precision.
+
+Starting from a branch with the stated Kruskal rank, every moment-preserving
+step affecting at most five responses is a permutation.
+The same multiset, and hence the same property, persists by induction.
+This rules out a change of quartic pooling along a single-image path in
+that fixed moment fibre, even outside the source budget.
+It does not restrict paths of pairs whose common moments change.
+
+\subsection{Saturated-lattice exclusion on a fixed source pairing}
+\label{supp:source-paired-lattice}
+
+For \(N=2m\) source patches, fix pairs \((s_i^+,s_i^-)\) and set
+\[
+ A_i^\pm=s_i^\pm\pm z_i,\qquad
+ B_i^\pm=s_i^\pm\mp z_i,\qquad z_i\in\mathbb Z^p.
+\]
+With \(c_i^\pm=Ws_i^\pm+b\) and \(w_i=Wz_i\), first moments cancel.
+Second- and third-moment equality is exactly
+\begin{align}
+ \sum_i\operatorname{sym}((c_i^+-c_i^-)\otimes w_i)&=0,\\
+ \sum_i\operatorname{sym}
+ (((c_i^+)^{\otimes2}-(c_i^-)^{\otimes2})\otimes w_i)&=0.
+ \label{supp:eq-source-linear-operator}
+\end{align}
+The pure displacement cubes cancel between the two members of each pair.
+Clearing denominators gives an integer operator \(\mathcal L_S\).
+This linearization depends on the fixed source midpoint and pairing.
+
+Let \(b_1,\ldots,b_s\) be a basis of the full lattice
+\(\ker_{\mathbb Z}\mathcal L_S\), ordered so that its first \(h<s\) rows
+span exactly the response-invisible subspace.
+For their Gram--Schmidt vectors, put
+\[
+ \lambda=\min_{j>h}\|b_j^*\|^2,\qquad
+ C_{\rm gamut}=\sum_{i,t}
+ \min(s_{it}^+,255-s_{it}^+,s_{it}^-,255-s_{it}^-)^2.
+\]
+A visible lattice vector has a last nonzero integer basis coefficient
+at some \(j>h\). Its component along \(b_j^*\) gives squared norm at
+least \(\lambda\), whereas native feasibility gives
+\(\|z\|^2\le C_{\rm gamut}\).
+Thus \(\lambda>C_{\rm gamut}\) excludes every visible native member.
+The branch source cost is \(2\|z\|^2\) and pair cost \(8\|z\|^2\).
+
+For source 573, cell 0, the reconstructed operator is \(156\times384\)
+with exact rank 156. The stored basis has 228 rows, annihilates the
+operator, and has 228 unit Smith invariant factors.
+Its row lattice is therefore primitive; equality of ranks identifies it
+with the complete integer kernel.
+The first 128 independent rows are invisible and span the full invisible
+subspace. Exact rational orthogonalization on the remaining rows gives
+\[
+ \lambda>737219883,\qquad
+ \|z\|^2\ge737219884
+ \quad\hbox{for every visible integer vector}.
+\]
+The source gamut instead gives \(C_{\rm gamut}=3621687\).
+This contradiction covers every support and amplitude under the declared
+adjacent pairing, even without additional distortion limits.
+Replay reconstructs the operator from the archived pixels and bank,
+checks annihilation, rank, Smith saturation and rational lengths;
+it does not rerun lattice search.
+A basis of a proper sublattice would not justify the conclusion.
+Other pairings, variable midpoints and other cells remain outside its scope.

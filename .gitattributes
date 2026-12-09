@@ -1,0 +1,4 @@
+data/pr/artifacts/** binary
+*.pdf binary
+*.npz binary
+*.zip binary

@@ -1,0 +1,9 @@
+# Python 3.12. Dependencies for current PR tables and native proof/pixel replays.
+# Neural re-inference uses the study-specific archived PyTorch environment.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+sympy==1.14.0
+scikit-learn==1.8.0
+python-flint==0.9.0
+Pillow==13.0.0

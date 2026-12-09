@@ -1,0 +1,66 @@
+% Standalone contribution/results fragment; no dependence on manuscript numbering.
+% Provenance: verified GPU V2 results, theory/results_v1/results.json
+% SHA256 abf51aed70bda686735e29710e591e4311410edf1cdf2cc857bfea072d4aa711.
+% Add the entries in natural_context_bib_additions.bib to the bibliography inputs.
+\subsection{Decision-fidelity guarantees on natural-image contexts}
+\label{sec:natural_context}
+
+Can a deterministic decoder of a fixed representation reproduce the
+teacher's decisions? Finite-fibre optimality and monotone forced-error
+counts answer this complementary question without fitting a decoder.
+We evaluate 400 uniformly drawn ImageNetV2 MatchedFrequency sources~\cite{recht2019imagenetv2} with a
+frozen ViT-B/16 teacher~\cite{dosovitskiy2021vit,torchvision_vit_b_16}.
+Six native patches are permuted in each otherwise unchanged crop.
+The teacher retains the \texttt{IMAGENET1K\_V1} checkpoint and its original
+1,000-class head. The interface applies its frozen, 768-dimensional
+\texttt{conv\_proj} to each normalized $16\times16$ patch separately,
+before positions and attention. It returns an ordered pair of means for
+the upper and lower triplets, computed in canonical RGB-byte order in
+float32. Equality means identical canonical float32 bytes, not a
+tolerance: all 20 candidate ordered pairs of mean vectors were verified
+distinct in each of the 395 eligible, 720-arrangement families. Supplementary
+Section~\ref{S-app:natural_context_interface} fixes the checkpoint hash,
+preprocessing, positions, summation order and class tie rule.
+
+In the 28 impossible families (Table~\ref{tab:natural_context}), every
+deterministic decoder of this interface fails the 95\% threshold; optimal fidelity ranges
+from 62.08\% to 93.89\%.
+The sequential rule evaluates the distinct indices of 64 prespecified
+within-fibre pairs (108--123 evaluations), then stops when the forced-error
+count reaches 37. It identifies all 28 impossibilities after 111--626
+evaluations. All 367 families compatible with the target receive 720 evaluations under this procedure.
+
+\begin{table}[htbp]
+\centering
+\normalsize
+\setstretch{1.0}
+\caption{Outcomes and costs over all 400 attempts. $A_i$ (sequential)
+and $B_i$ (exhaustive) denote the indicated cost for attempt $i$.
+Savings $(\sum_i B_i-\sum_i A_i)/\sum_i B_i$ are ratios of sums;
+positive values favour the sequential path. Intervals resample the 400 paired sources.
+Time is host elapsed phase time during GPU execution, not GPU-kernel time.}
+\label{tab:natural_context}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Outcome & Count & Share of 400 \\
+\midrule
+Constant teacher labels & 350 & 87.50\% \\
+Nonconstant, optimum $\geq95\%$ & 17 & 4.25\% \\
+Optimum $<95\%$ & 28 & 7.00\% \\
+Ineligible (repeated patch contents) & 5 & 1.25\% \\
+\midrule
+Relative cost saving & Estimate & 95\% interval \\
+Teacher image evaluations & $4.431\%$ & $[2.865,6.137]\%$ \\
+Host elapsed phase time & $-19.770\%$ & $[-21.821,-17.504]\%$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The obstruction needs no model-informed context adjustment. Fewer image
+evaluations yield no elapsed-time advantage: exhaustive evaluation and the
+sequential prefix use batches of 32, while adaptive continuation uses single
+images. These interventions establish fixed-interface fidelity limits,
+not fourth-moment attribution, learned-partition gains or recognition
+accuracy on unmodified photographs.
+Supplementary Section~\ref{S-app:natural_context_rules} details the separate
+statistical comparator, timing conventions and verification scope.

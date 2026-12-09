@@ -1,0 +1,12 @@
+{
+  "source_id": 6109,
+  "target_statistic_display": {
+    "A": "8.20",
+    "B": "4.74"
+  },
+  "head_scope": "overlapping-window affine head only",
+  "equal_other_inputs": 179,
+  "source_text_sha256_at_preparation": "4ed48c32f5d6912495534e63cb9af67b9e5ec3e3c737e1cf28816412b0190237",
+  "source_text": "sources/sections/introduction.tex",
+  "status": "Existing rounded display values, no new model evaluation"
+}

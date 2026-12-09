@@ -1,0 +1,879 @@
+{
+  "status": "PASS",
+  "command": "verify",
+  "manifest": {
+    "files": 5675,
+    "status": "PASS"
+  },
+  "new_wall_seconds": 7.284123700999771,
+  "result": {
+    "context40": {
+      "status": "PASS",
+      "records": 31,
+      "unique_source_pixel_pairs": 7,
+      "protected_tensor_equalities": 20336,
+      "exact_integer_source_and_pair_costs": true,
+      "exact_rational_box_margins": true,
+      "floating_lower_reduction_scaled_bound": 1638044113305600,
+      "exactness_threshold": 9007199254740992,
+      "ratio_absolute_error_bound": "1088/1125899906842607",
+      "ratio_error_derivation": {
+        "relative_upper": "9288674231451647/1267650600228220253559960109057",
+        "relative_lower": "3096224743817215/422550200076073511678312273237",
+        "chosen_relative": "17/1125899906842607"
+      },
+      "input_hashes": {
+        "panel.npz": "e81d2219d6fd9fcbb73e248c872a75353d06a1fbb6ce9a3aaa7561a8201a5232",
+        "witnesses.npz": "725ef676c505b58420228435c82ae4e34b4cdb3b0e891ff37bb68c23b6c323e2",
+        "results.json": "987091cbadb2dfac7f14ac1127fb5d9b65f48271300d05cf44df85f67677ecf3",
+        "protocol.json": "f3593fd3228967045fd13c59f92d539b14626cd6bc80545cef8a526c080cf715"
+      },
+      "checks": [
+        {
+          "index": 0,
+          "source": 1065,
+          "family": 0,
+          "background": "generated_common",
+          "method": "root",
+          "source_costs": [
+            60540,
+            60816
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            7470,
+            1987
+          ],
+          "winners": [
+            2,
+            3
+          ],
+          "minimum_exact_box_margin": "5309111/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "6e7258cea7edd83e1e57b26855406296a0cde4f15897d436d5caee9283d1d279",
+          "status": "PASS"
+        },
+        {
+          "index": 1,
+          "source": 1065,
+          "family": 0,
+          "background": "generated_common",
+          "method": "all",
+          "source_costs": [
+            60540,
+            60816
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            7470,
+            1987
+          ],
+          "winners": [
+            2,
+            3
+          ],
+          "minimum_exact_box_margin": "5309111/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "6e7258cea7edd83e1e57b26855406296a0cde4f15897d436d5caee9283d1d279",
+          "status": "PASS"
+        },
+        {
+          "index": 2,
+          "source": 1065,
+          "family": 0,
+          "background": "generated_common",
+          "method": "none",
+          "source_costs": [
+            60540,
+            60816
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            7470,
+            1987
+          ],
+          "winners": [
+            2,
+            3
+          ],
+          "minimum_exact_box_margin": "5309111/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "6e7258cea7edd83e1e57b26855406296a0cde4f15897d436d5caee9283d1d279",
+          "status": "PASS"
+        },
+        {
+          "index": 3,
+          "source": 1065,
+          "family": 0,
+          "background": "generated_common",
+          "method": "exhaustive",
+          "source_costs": [
+            60540,
+            60816
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            7470,
+            1987
+          ],
+          "winners": [
+            2,
+            3
+          ],
+          "minimum_exact_box_margin": "5309111/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "6e7258cea7edd83e1e57b26855406296a0cde4f15897d436d5caee9283d1d279",
+          "status": "PASS"
+        },
+        {
+          "index": 4,
+          "source": 6052,
+          "family": 0,
+          "background": "source",
+          "method": "root",
+          "source_costs": [
+            52764,
+            52068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39638,
+            19907
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "421163789/33554432000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "733e051f95e7a90e3b5c8e5c5a4ac90da03f9411ab3ae82472ded2f9de6d4084",
+          "status": "PASS"
+        },
+        {
+          "index": 5,
+          "source": 6052,
+          "family": 0,
+          "background": "source",
+          "method": "all",
+          "source_costs": [
+            52764,
+            52068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39638,
+            19907
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "421163789/33554432000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "733e051f95e7a90e3b5c8e5c5a4ac90da03f9411ab3ae82472ded2f9de6d4084",
+          "status": "PASS"
+        },
+        {
+          "index": 6,
+          "source": 6052,
+          "family": 0,
+          "background": "source",
+          "method": "none",
+          "source_costs": [
+            52764,
+            52068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39638,
+            19907
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "421163789/33554432000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "733e051f95e7a90e3b5c8e5c5a4ac90da03f9411ab3ae82472ded2f9de6d4084",
+          "status": "PASS"
+        },
+        {
+          "index": 7,
+          "source": 6052,
+          "family": 0,
+          "background": "source",
+          "method": "exhaustive",
+          "source_costs": [
+            52764,
+            52068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39638,
+            19907
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "421163789/33554432000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "733e051f95e7a90e3b5c8e5c5a4ac90da03f9411ab3ae82472ded2f9de6d4084",
+          "status": "PASS"
+        },
+        {
+          "index": 8,
+          "source": 6052,
+          "family": 0,
+          "background": "generated_common",
+          "method": "root",
+          "source_costs": [
+            34697,
+            34901
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            49152,
+            26176
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "667906457/16777216000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "2d4e0e9831f4ea1e13c1bbc6bcd513a7b834882fda4c57b824ad4659637778c7",
+          "status": "PASS"
+        },
+        {
+          "index": 9,
+          "source": 6052,
+          "family": 0,
+          "background": "generated_common",
+          "method": "all",
+          "source_costs": [
+            34697,
+            34901
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            49152,
+            26176
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "667906457/16777216000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "2d4e0e9831f4ea1e13c1bbc6bcd513a7b834882fda4c57b824ad4659637778c7",
+          "status": "PASS"
+        },
+        {
+          "index": 10,
+          "source": 6052,
+          "family": 0,
+          "background": "generated_common",
+          "method": "none",
+          "source_costs": [
+            34697,
+            34901
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            49152,
+            26176
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "667906457/16777216000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "2d4e0e9831f4ea1e13c1bbc6bcd513a7b834882fda4c57b824ad4659637778c7",
+          "status": "PASS"
+        },
+        {
+          "index": 11,
+          "source": 6052,
+          "family": 0,
+          "background": "generated_common",
+          "method": "geometry",
+          "source_costs": [
+            34697,
+            34901
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            49152,
+            26176
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "667906457/16777216000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "2d4e0e9831f4ea1e13c1bbc6bcd513a7b834882fda4c57b824ad4659637778c7",
+          "status": "PASS"
+        },
+        {
+          "index": 12,
+          "source": 6052,
+          "family": 0,
+          "background": "generated_common",
+          "method": "exhaustive",
+          "source_costs": [
+            34697,
+            34901
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            49152,
+            26176
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "667906457/16777216000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "2d4e0e9831f4ea1e13c1bbc6bcd513a7b834882fda4c57b824ad4659637778c7",
+          "status": "PASS"
+        },
+        {
+          "index": 13,
+          "source": 6052,
+          "family": 1,
+          "background": "source",
+          "method": "root",
+          "source_costs": [
+            48749,
+            49025
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            31935,
+            16088
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2092649349/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "d678310b76bb77a22ab25525b1a3231dd8c3d47adebd3fa0923e31067c86ad27",
+          "status": "PASS"
+        },
+        {
+          "index": 14,
+          "source": 6052,
+          "family": 1,
+          "background": "source",
+          "method": "all",
+          "source_costs": [
+            48749,
+            49025
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            31935,
+            16088
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2092649349/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "d678310b76bb77a22ab25525b1a3231dd8c3d47adebd3fa0923e31067c86ad27",
+          "status": "PASS"
+        },
+        {
+          "index": 15,
+          "source": 6052,
+          "family": 1,
+          "background": "source",
+          "method": "none",
+          "source_costs": [
+            48749,
+            49025
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            31935,
+            16088
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2092649349/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "d678310b76bb77a22ab25525b1a3231dd8c3d47adebd3fa0923e31067c86ad27",
+          "status": "PASS"
+        },
+        {
+          "index": 16,
+          "source": 6052,
+          "family": 1,
+          "background": "source",
+          "method": "exhaustive",
+          "source_costs": [
+            48749,
+            49025
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            31935,
+            16088
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2092649349/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "d678310b76bb77a22ab25525b1a3231dd8c3d47adebd3fa0923e31067c86ad27",
+          "status": "PASS"
+        },
+        {
+          "index": 17,
+          "source": 6052,
+          "family": 1,
+          "background": "generated_common",
+          "method": "root",
+          "source_costs": [
+            30948,
+            31068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39035,
+            20609
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2341190849/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "51b4b81b7437d8479ecd7c0ca8a0e813666c4bfd7a929aff885bcbf1569fd215",
+          "status": "PASS"
+        },
+        {
+          "index": 18,
+          "source": 6052,
+          "family": 1,
+          "background": "generated_common",
+          "method": "all",
+          "source_costs": [
+            30948,
+            31068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39035,
+            20609
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2341190849/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "51b4b81b7437d8479ecd7c0ca8a0e813666c4bfd7a929aff885bcbf1569fd215",
+          "status": "PASS"
+        },
+        {
+          "index": 19,
+          "source": 6052,
+          "family": 1,
+          "background": "generated_common",
+          "method": "none",
+          "source_costs": [
+            30948,
+            31068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39035,
+            20609
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2341190849/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "51b4b81b7437d8479ecd7c0ca8a0e813666c4bfd7a929aff885bcbf1569fd215",
+          "status": "PASS"
+        },
+        {
+          "index": 20,
+          "source": 6052,
+          "family": 1,
+          "background": "generated_common",
+          "method": "geometry",
+          "source_costs": [
+            30948,
+            31068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39035,
+            20609
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2341190849/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "51b4b81b7437d8479ecd7c0ca8a0e813666c4bfd7a929aff885bcbf1569fd215",
+          "status": "PASS"
+        },
+        {
+          "index": 21,
+          "source": 6052,
+          "family": 1,
+          "background": "generated_common",
+          "method": "exhaustive",
+          "source_costs": [
+            30948,
+            31068
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            39035,
+            20609
+          ],
+          "winners": [
+            0,
+            8
+          ],
+          "minimum_exact_box_margin": "2341190849/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "51b4b81b7437d8479ecd7c0ca8a0e813666c4bfd7a929aff885bcbf1569fd215",
+          "status": "PASS"
+        },
+        {
+          "index": 22,
+          "source": 8790,
+          "family": 0,
+          "background": "generated_common",
+          "method": "root",
+          "source_costs": [
+            23794,
+            23794
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            23180,
+            9801
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1458983/67108864000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "c61b6057299946dedb7bab61e0a8f09c07d4fa6e910cffbbd788ef405c1ee9b4",
+          "status": "PASS"
+        },
+        {
+          "index": 23,
+          "source": 8790,
+          "family": 0,
+          "background": "generated_common",
+          "method": "all",
+          "source_costs": [
+            23794,
+            23794
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            23180,
+            9801
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1458983/67108864000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "c61b6057299946dedb7bab61e0a8f09c07d4fa6e910cffbbd788ef405c1ee9b4",
+          "status": "PASS"
+        },
+        {
+          "index": 24,
+          "source": 8790,
+          "family": 0,
+          "background": "generated_common",
+          "method": "none",
+          "source_costs": [
+            23794,
+            23794
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            23180,
+            9801
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1458983/67108864000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "c61b6057299946dedb7bab61e0a8f09c07d4fa6e910cffbbd788ef405c1ee9b4",
+          "status": "PASS"
+        },
+        {
+          "index": 25,
+          "source": 8790,
+          "family": 0,
+          "background": "generated_common",
+          "method": "exhaustive",
+          "source_costs": [
+            23794,
+            23794
+          ],
+          "pair_cost": 5760,
+          "target_codes": [
+            23180,
+            9801
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1458983/67108864000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "c61b6057299946dedb7bab61e0a8f09c07d4fa6e910cffbbd788ef405c1ee9b4",
+          "status": "PASS"
+        },
+        {
+          "index": 26,
+          "source": 8790,
+          "family": 1,
+          "background": "generated_common",
+          "method": "root",
+          "source_costs": [
+            22132,
+            22132
+          ],
+          "pair_cost": 5320,
+          "target_codes": [
+            17971,
+            7309
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1215425869/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "7a65a75ba0cedc126f3878b5f76075e965ee94e899c2e06a0f0063462c58525a",
+          "status": "PASS"
+        },
+        {
+          "index": 27,
+          "source": 8790,
+          "family": 1,
+          "background": "generated_common",
+          "method": "all",
+          "source_costs": [
+            22132,
+            22132
+          ],
+          "pair_cost": 5320,
+          "target_codes": [
+            17971,
+            7309
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1215425869/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "7a65a75ba0cedc126f3878b5f76075e965ee94e899c2e06a0f0063462c58525a",
+          "status": "PASS"
+        },
+        {
+          "index": 28,
+          "source": 8790,
+          "family": 1,
+          "background": "generated_common",
+          "method": "none",
+          "source_costs": [
+            22132,
+            22132
+          ],
+          "pair_cost": 5320,
+          "target_codes": [
+            17971,
+            7309
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1215425869/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "7a65a75ba0cedc126f3878b5f76075e965ee94e899c2e06a0f0063462c58525a",
+          "status": "PASS"
+        },
+        {
+          "index": 29,
+          "source": 8790,
+          "family": 1,
+          "background": "generated_common",
+          "method": "geometry",
+          "source_costs": [
+            22132,
+            22132
+          ],
+          "pair_cost": 5320,
+          "target_codes": [
+            17971,
+            7309
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1215425869/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "7a65a75ba0cedc126f3878b5f76075e965ee94e899c2e06a0f0063462c58525a",
+          "status": "PASS"
+        },
+        {
+          "index": 30,
+          "source": 8790,
+          "family": 1,
+          "background": "generated_common",
+          "method": "exhaustive",
+          "source_costs": [
+            22132,
+            22132
+          ],
+          "pair_cost": 5320,
+          "target_codes": [
+            17971,
+            7309
+          ],
+          "winners": [
+            0,
+            2
+          ],
+          "minimum_exact_box_margin": "1215425869/134217728000",
+          "protected_tensor_equalities": 656,
+          "other_equal_codes": 179,
+          "pixel_sha256": "7a65a75ba0cedc126f3878b5f76075e965ee94e899c2e06a0f0063462c58525a",
+          "status": "PASS"
+        }
+      ],
+      "cpu_seconds": 0.11400951199999998,
+      "scope": "Every saved positive, including method duplicates; full protected response tensors and179othercodes; fixed original native affine head only"
+    },
+    "internal400": {
+      "model_source_cases": 400,
+      "correct_predictions": 321,
+      "ibp_at_one_second": 352,
+      "mean_value_at_one_second": 398,
+      "groups": [
+        {
+          "model": "dinov3",
+          "domain": "cifar10_1",
+          "cases": 100,
+          "ibp_at_one_second": 85,
+          "mean_value_at_one_second": 100
+        },
+        {
+          "model": "dinov3",
+          "domain": "fashion_mnist",
+          "cases": 100,
+          "ibp_at_one_second": 75,
+          "mean_value_at_one_second": 99
+        },
+        {
+          "model": "deit_tiny",
+          "domain": "cifar10_1",
+          "cases": 100,
+          "ibp_at_one_second": 95,
+          "mean_value_at_one_second": 100
+        },
+        {
+          "model": "deit_tiny",
+          "domain": "fashion_mnist",
+          "cases": 100,
+          "ibp_at_one_second": 97,
+          "mean_value_at_one_second": 99
+        }
+      ],
+      "order16_followup_cases": 2,
+      "timing_scope": "Counts use archived independent CPU timings; no new timing claim.",
+      "proof_scope": "This count check does not re-execute interval certificates; use internal-certificates."
+    },
+    "spatial": {
+      "registry_rows": 480,
+      "source_metric_rows": 8100,
+      "checkpoint_rows": 64800,
+      "compact_families_checked": 450,
+      "coverage": {
+        "dinov3/cifar10_1": {
+          "selected": 120,
+          "constructible": 120
+        },
+        "dinov3/fashion_mnist": {
+          "selected": 120,
+          "constructible": 105
+        },
+        "resnet18/cifar10_1": {
+          "selected": 120,
+          "constructible": 120
+        },
+        "resnet18/fashion_mnist": {
+          "selected": 120,
+          "constructible": 105
+        }
+      },
+      "nonconstant_teacher_maps": 391,
+      "nonconstant_maps_requiring_720_abstract_block_signatures": 379,
+      "exact_image_array_reconstructions": 450,
+      "encoder_calls": 0
+    }
+  }
+}

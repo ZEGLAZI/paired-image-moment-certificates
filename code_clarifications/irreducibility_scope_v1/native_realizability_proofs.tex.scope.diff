@@ -1,0 +1,60 @@
+--- manuscript_before/native_realizability_proofs.tex
++++ sources/supplement_parts/native_realizability_proofs.tex
+@@ -214,6 +214,11 @@
+ The proposed pairing must cover every active occurrence exactly once.
+ The following statements concern rational responses; denominators may be
+ cleared before integer and modular checks.
++Here a unit-weight subcollision selects submultisets from the original
++$A$ and $B$ branches while preserving the branch membership of each
++occurrence. Selection does not have to respect the proposed pairing;
++that restriction will follow from the complete kernel when its rank
++condition holds.
+ 
+ Let \(F\) have, as its \(4m\) unsigned columns, the evaluations of all
+ monomials through degree three at the \(A\) occurrences followed by the
+@@ -236,8 +241,8 @@
+  \ker_{\mathbb Q}F=\Phi(\ker_{\mathbb Q}R).
+  \label{supp:eq-complete-kernel}
+ \end{equation}
+-Under this equality, a proper nonempty balanced subcollision exists if
+-and only if a proper nonempty subset \(I\) satisfies
++Under this equality, a proper nonempty balanced subcollision within the
++original branches exists if and only if a proper nonempty subset \(I\) satisfies
+ \(\sum_{i\in I}\alpha_i z_i=0\).
+ \end{proposition}
+ 
+@@ -248,8 +253,10 @@
+ Since \(\Phi\) is injective, its nullspace image has dimension \(m-r\),
+ giving the rank upper bound. A matching lower bound gives equality of the
+ nested nullspaces.
+-Any unit-weight subcollision, regardless of reassignment of occurrences,
+-has coefficients in \(\{0,1\}\) on \(A\) and \(\{0,-1\}\) on \(B\).
++Any unit-weight subcollision formed by selecting occurrences from the
++original branches has coefficients in \(\{0,1\}\) on \(A\) and
++\(\{0,-1\}\) on \(B\). Their signs are fixed by branch membership,
++although the selected occurrences need not follow a prior matching.
+ Equation~\eqref{supp:eq-complete-kernel} forces it to equal \(\Phi(t)\),
+ and each \(A\) coordinate forces \(t_i\in\{0,1\}\).
+ Thus paired selection is a consequence of the full kernel, not an
+@@ -257,6 +264,12 @@
+ Conversely, any such proper binary subset supplies a balanced
+ subcollision. \hfill\(\square\)
+ 
++Allowing occurrences to move from one branch to the other would permit
++coefficients in \(\{-1,0,1\}\) on the unsigned columns. Under
++\eqref{supp:eq-complete-kernel}, that different problem would require
++testing ternary vectors in \(\ker R\), not only binary subsets.
++The proposition and the recorded certificates make no such claim.
++
+ The value \(r\) must be the exact rational rank, not merely a modular lower
+ estimate. For \(m\le16\), full-sum cancellation permits complement symmetry:
+ enumerating all nonempty subsets excluding the last pair tests at most
+@@ -273,7 +286,7 @@
+  \label{supp:eq-common-augmentation}
+ \end{equation}
+ the common columns are independent modulo the active column span.
+-For any subcollision of the complete pair, write its moment relation as
++For any branch-preserving subcollision of the complete pair, write its moment relation as
+ \(Fc+G\beta=0\), where \(\beta\) records net common multiplicities.
+ Equation~\eqref{supp:eq-common-augmentation} forces \(\beta=0\) and \(Fc=0\).
+ If the active collision is irreducible, \(c\) therefore selects all active

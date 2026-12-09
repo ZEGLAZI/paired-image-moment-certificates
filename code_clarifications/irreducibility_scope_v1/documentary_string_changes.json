@@ -1,0 +1,20 @@
+{
+  "audit_new_extension_positives.py": [
+    {
+      "before": "Every arbitrary unit-weight subcollision must therefore be a binary subset of complete pairs, and the complete exact subset enumeration excludes each proper one.",
+      "after": "Every unit-weight subcollision selected within the original A and B branches, without changing branch membership or imposing a prior matching, must therefore be a binary subset of complete pairs, and the complete exact subset enumeration excludes each proper one."
+    },
+    {
+      "before": "even with arbitrary reassignment of common occurrences.",
+      "after": "with arbitrary selection of common occurrences within their original branches."
+    },
+    {
+      "before": "including reassignment between branches.",
+      "after": "without requiring a prior matching of occurrences and without changing their original branch membership."
+    },
+    {
+      "before": "no arbitrary reassignment of common occurrences can split the active contrast into smaller balanced components.",
+      "after": "no branch-preserving selection of common occurrences can split the active contrast into smaller balanced components."
+    }
+  ]
+}

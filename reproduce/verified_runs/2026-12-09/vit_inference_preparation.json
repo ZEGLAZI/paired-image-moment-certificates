@@ -1,0 +1,122 @@
+{
+  "status": "PASS_PUBLIC_SCIENTIFIC_PREPARATION_AND_VALIDATION",
+  "date": "2026-12-09",
+  "scope": "Public scientific input assembly, unchanged collector help/import and validation only; no full 325-file closure or new GPU inference.",
+  "preparation": {
+    "status": "PASS_PUBLIC_SCIENTIFIC_GPU_STUDY_ASSEMBLY",
+    "scope": "Public scientific profile verification only; six administrative dependencies are explicitly omitted. No image decoding, model loading or inference.",
+    "input_archives": {
+      "IJCV_400_ImageNetV2_Protocole_Gele_Et_Code_2026_12_08.zip": {
+        "bytes": 4369327,
+        "sha256": "c0f796925a486374bf0ef4168f1f4c03f3db4dda4bcf48a61631285390cdb5ba"
+      },
+      "IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip": {
+        "bytes": 52671230,
+        "sha256": "a983da336b720ab0c9da6dde1e78fd9e5a7bb68429bcaae6dcf95387465e01b3"
+      },
+      "IJCV_GPU_V2_LIGHT(2).zip": {
+        "bytes": 11652233,
+        "sha256": "dec9acf516b51ff02b40916fbeb55bd4b039aaf8a693b9cdb43be8726ae69723"
+      },
+      "IJCV_GPU_V2_Audit_Consolide_Preuves_et_Code_2026_12_08.zip": {
+        "bytes": 2655410,
+        "sha256": "6ad0ab526d74e99a14b2b86fe974c00f504c09beb43b8e848f27804b35c430cf"
+      }
+    },
+    "original_gpu_freeze_sha256": "b376a7292dd39211487994d401c3b19a92152036c1b1f35c5f9abdf6dcf20a68",
+    "public_profile_sha256": "7c49c9705f3439c3b9b7c1727a12738723efcbeb65a3638449d76649196d9ee2",
+    "original_frozen_dependency_count": 325,
+    "retained_scientific_dependencies_checked": 319,
+    "omitted_administrative_members": [
+      {
+        "path": "PRE_RESULT_IJCV_REVIEW.md",
+        "sha256": "bd0d755bda614fbe4f2eb789e5bfd6e2614cf70ba60667ed890b002d321d99f4",
+        "bytes": 14302,
+        "reason": "Private pre-submission editorial assessment, not a numerical execution input."
+      },
+      {
+        "path": "PRE_RESULT_IJCV_REVIEW_RECEIPT.json",
+        "sha256": "d918584d9d9d654ec1813191df2979b51484aa0af93f79900737eca876d7946c",
+        "bytes": 2750,
+        "reason": "Private editorial review receipt."
+      },
+      {
+        "path": "root_prelaunch_review.json",
+        "sha256": "51fbd7745627b9349ab8afcc6505c35f04361f39e6316a6484bf2f390623af3b",
+        "bytes": 2095,
+        "reason": "Administrative coordinator review receipt."
+      },
+      {
+        "path": "backend_pooling_static_review.json",
+        "sha256": "e83c640a279ae8ac9e4569184091f9570dd43bd005a5d61c4c016688c554b3e5",
+        "bytes": 1234,
+        "reason": "Internal review narrative; current implementation and its synthetic test evidence remain unchanged."
+      },
+      {
+        "path": "deliverables/input_checkpoint_verification.json",
+        "sha256": "58ee10e947f78795a7a72e1497bb090b274ec5b9a8db0e51fddf5651f9429cb6",
+        "bytes": 712,
+        "reason": "Historical artifact delivery/packaging receipt; actual data manifest and source hashes remain available."
+      },
+      {
+        "path": "deliverables/library_input_checkpoint_save_receipt.json",
+        "sha256": "dae23d1d1ef3bedbed97df9ec2d24d0b1ce0563866d5a6ccfddb8c869e21f7b7",
+        "bytes": 1026,
+        "reason": "Private Library delivery identifiers and receipt."
+      }
+    ],
+    "original_full_freeze_closure_claimed": false,
+    "source_image_files_checked": 400,
+    "restored_gpu_members": {
+      "collect_stage8.py": {
+        "archive": "IJCV_GPU_V2_Audit_Consolide_Preuves_et_Code_2026_12_08.zip",
+        "member": "ijcv_reprise/stage8_natural_context_audit/postprocessing/kaggle_gpu_v2/conformity/collect_stage8_gpu_reconstructed.py",
+        "sha256": "d0e53d76c7eb4d38de1612e236baccd9a0dfa1eb79e75d05068f8e27dfe0683e"
+      },
+      "execution_config.json": {
+        "archive": "IJCV_GPU_V2_LIGHT(2).zip",
+        "member": "execution_config.json",
+        "sha256": "545aed843851fdf6f6abf47f481acf50b51a459480a19c1ce6b43b8e4f6a9f68"
+      },
+      "model_backend.py": {
+        "archive": "IJCV_GPU_V2_LIGHT(2).zip",
+        "member": "model_backend.py",
+        "sha256": "fceebacb927fa22a279bb0961dc5002b30e71abab64905dcb5867e994992d41f"
+      }
+    },
+    "retained_scientific_bytes_unchanged": true,
+    "historical_freeze_retained_unchanged_as_provenance": true,
+    "checkpoint": {
+      "relative_path": "weights/vit_b_16-c867db91.pth",
+      "sha256": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+      "bytes": 346328529,
+      "installed_and_verified": false
+    },
+    "neural_library_imported": false,
+    "new_neural_calls": 0,
+    "collection_started": false
+  },
+  "collector_validate": {
+    "status": "PASS_FROZEN_INPUTS_ONLY",
+    "binding": {
+      "freeze_sha256": "7c49c9705f3439c3b9b7c1727a12738723efcbeb65a3638449d76649196d9ee2",
+      "protocol_sha256": "ced3cdf4cb284019d8d4106f4d1074cb91ff656fe8f0c282a45f99703866f8f5",
+      "execution_config_sha256": "545aed843851fdf6f6abf47f481acf50b51a459480a19c1ce6b43b8e4f6a9f68",
+      "selection_sha256": "34417c2e682470cb135f17cf19ce14a48004a53b74581b412a5a81bdba54d80d",
+      "sampling_plans_sha256": "36efa60d7ae8c4a81aea2ad0803b5943e4f5645b452e0379e615f3eb67d378cb"
+    },
+    "sources": 400,
+    "replays": 20,
+    "new_neural_calls": 0,
+    "new_image_reads": 0
+  },
+  "collector_help_passed": true,
+  "collector_imported_without_torch_or_torchvision": true,
+  "omitted_administrative_files_absent": true,
+  "retained_inputs_match_historical_freeze": true,
+  "unchanged_source_image_and_checkpoint_bindings": true,
+  "new_neural_calls": 0,
+  "new_image_decodes": 0,
+  "checkpoint_present": false,
+  "public_helper_sha256": "731e6e0912f873ced7d517528535a6d50fdba17dd978126db3c22f4f4d4240b0"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS_DOCUMENTARY_SCOPE_CORRECTION_ONLY",
+  "files": [
+    {
+      "file": "sources/sections/construction.tex",
+      "before_sha256": "6cdd297c00ea32b66e3ee16354a53ddff4fdf3471de544477131723259b1f223",
+      "after_sha256": "c58a6f8b7cc73153a870f64ea1d15ee1b62d9c8b0696816a684fa6fc2f6a6a60",
+      "displayed_equations_identical": true,
+      "balanced_tex": true
+    },
+    {
+      "file": "sources/supplement_parts/native_realizability_proofs.tex",
+      "before_sha256": "376a4e90659295c771edfa32fa8db7f48596a4be9580ea0c3293274582856e4c",
+      "after_sha256": "aeb75b4a88868cbffb3c702904b60d36fd4058cf50b9279d922ee6abbbab1e46",
+      "displayed_equations_identical": true,
+      "balanced_tex": true
+    }
+  ],
+  "new_experimental_values": false
+}

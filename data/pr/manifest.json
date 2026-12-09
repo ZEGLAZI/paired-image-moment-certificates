@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "edition": "Pattern Recognition submission, 9 December 2026",
+  "repository": "ZEGLAZI/paired-image-moment-certificates",
+  "base_ref": "main",
+  "archives": [
+    {
+      "id": "native",
+      "name": "PR_Realisation_Native_Code_et_Certificats.zip",
+      "role": "Native realizations, coupled-construction confirmation and exact certificates",
+      "bytes": 114476816,
+      "sha256": "e52a43f2da0d0ff19862805f1f08413a0a7700412b90eb3d68879bbfbde0f488",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part001",
+          "bytes": 8388608,
+          "sha256": "fdf04f69a91810c40d42f7fa1785e5a3ea0031bec0ae79393dd07e09a0b75d03"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part002",
+          "bytes": 8388608,
+          "sha256": "1f9063c8cd95ab9e1273f2df583ff76e0dd635d3be4b59dc995d75cf3bc92500"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part003",
+          "bytes": 8388608,
+          "sha256": "a618f714d735a05d20c080e425f590c64562184b9ec3670496197b784ece4af1"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part004",
+          "bytes": 8388608,
+          "sha256": "b48f32e2449aef99afd7bd8cb15af379ec6fc310db0a96a2654823ad814b74d1"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part005",
+          "bytes": 8388608,
+          "sha256": "0acfb8edd00eea3af067206428edb7ab346decd3f2561807d5dbac6f2e7f7edb"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part006",
+          "bytes": 8388608,
+          "sha256": "b954bb7d54b05de9d19932821d9c51c9b087ad8d5940ae284abe341c5034f8ea"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part007",
+          "bytes": 8388608,
+          "sha256": "d5c4536d8b333a0a6219cb5f8106b571d34384f68fec01900416922773897cfb"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part008",
+          "bytes": 8388608,
+          "sha256": "13ffe6c8915efcb786a48e100378f3d97da4b6fc057a5eef9c66817fc3f2a685"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part009",
+          "bytes": 8388608,
+          "sha256": "b1d9f7b388bf78ef2d9a522a9c4d15ee7afc0b211f12e128dda40377cdb38a39"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part010",
+          "bytes": 8388608,
+          "sha256": "b0889fcf8ca7a0f964ff8301fc32be443a72ef4726961b4cb191fff447d3c723"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part011",
+          "bytes": 8388608,
+          "sha256": "431846d6a18fc3bd673391c8d1794d738a0d31910ef10cc102d0bbcf93ea6a7a"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part012",
+          "bytes": 8388608,
+          "sha256": "8b554cb146038c899de2ac1be52aa61e8d3ef4f1bdd3536fb7c40a05841ad6f6"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part013",
+          "bytes": 8388608,
+          "sha256": "e294ee747f54e6fe2bd9277c422afa7c286f4aa4e1b4fe7618700aa9223e26f1"
+        },
+        {
+          "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part014",
+          "bytes": 5424912,
+          "sha256": "ab2cc27c26761b3b455989bdefd3a8b3706ab83f43a004c82cd037b27523f04a"
+        }
+      ],
+      "publication_profile": "Public scientific copy; see PUBLIC_CURATION.json for original archive and retained scientific-member hashes, with non-scientific editorial notes omitted."
+    },
+    {
+      "id": "completion400",
+      "name": "Prototype_PR_Confirmation_400.zip",
+      "role": "Fixed-active context-completion study on 400 CIFAR-10 sources",
+      "bytes": 63031135,
+      "sha256": "0fd419c9c9775b0816e21df3fa077df0cd04d7af2440e87fc31a8169cb987550",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part001",
+          "bytes": 8388608,
+          "sha256": "63d375abc97052c20f2849a81229adbda52fa6aa1e81227807caccf1e133ab2c"
+        },
+        {
+          "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part002",
+          "bytes": 8388608,
+          "sha256": "0e059dfb3ceb6c6f73b2574c24b72e5f55cab18c2e31497a7f9eb5706758b82e"
+        },
+        {
+          "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part003",
+          "bytes": 8388608,
+          "sha256": "b0c27d5d11b03398013e88429b5ffe81cdcbc191f37f53182470752a9e6d66de"
+        },
+        {
+          "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part004",
+          "bytes": 8388608,
+          "sha256": "c4a4ae568d5b67a888cfd08c2f0d4efc92ba88c2d2197b392ca305654f32b96e"
+        },
+        {
+          "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part005",
+          "bytes": 8388608,
+          "sha256": "b53870072d3b289765b19c4d6bc820d2a700d2bd0baed2149a79083c7c301cf0"
+        },
+        {
+          "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part006",
+          "bytes": 8388608,
+          "sha256": "f390667074e23f3cc841b7d7c50157ad69e7a2292df9e4f02fe1a4beedcea48d"
+        },
+        {
+          "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part007",
+          "bytes": 8388608,
+          "sha256": "ca9899bb66a7c06303586b0e533a3bbdb96f2e3b5cf249b6740cb39968abc5a1"
+        },
+        {
+          "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part008",
+          "bytes": 4310879,
+          "sha256": "99c87e6c8ce155ef4981ad41073350277a07a8c4362b26b50ffc25377240386b"
+        }
+      ],
+      "publication_profile": "Public scientific copy; see PUBLIC_CURATION.json for original archive and retained scientific-member hashes, with non-scientific editorial notes omitted."
+    },
+    {
+      "id": "vit_audit",
+      "name": "IJCV_GPU_V2_Audit_Consolide_Preuves_et_Code_2026_12_08.zip",
+      "role": "ViT source-level results and arithmetic, representation and execution audit code",
+      "bytes": 2655410,
+      "sha256": "6ad0ab526d74e99a14b2b86fe974c00f504c09beb43b8e848f27804b35c430cf",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/vit_audit/IJCV_GPU_V2_Audit_Consolide_Preuves_et_Code_2026_12_08.zip.part001",
+          "bytes": 2655410,
+          "sha256": "6ad0ab526d74e99a14b2b86fe974c00f504c09beb43b8e848f27804b35c430cf"
+        }
+      ],
+      "publication_profile": "Public scientific copy; see PUBLIC_CURATION.json inside the archive for original input hashes and omitted non-scientific material."
+    },
+    {
+      "id": "vit_journals",
+      "name": "IJCV_GPU_V2_LIGHT(2).zip",
+      "role": "ViT original query and exhaustive decision journals",
+      "bytes": 11652233,
+      "sha256": "dec9acf516b51ff02b40916fbeb55bd4b039aaf8a693b9cdb43be8726ae69723",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/vit_journals/IJCV_GPU_V2_LIGHT(2).zip.part001",
+          "bytes": 8388608,
+          "sha256": "3deb56b3b7a3a7e664854fc5c82513eb3fe555c58f51d8d8503813f4aeaf5487"
+        },
+        {
+          "path": "data/pr/artifacts/vit_journals/IJCV_GPU_V2_LIGHT(2).zip.part002",
+          "bytes": 3263625,
+          "sha256": "a562ee3176278fd498c76d75e51aa6a7da36c47948a53d142a5c9a1f2feb49af"
+        }
+      ]
+    },
+    {
+      "id": "vit_objects_1",
+      "name": "IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip",
+      "role": "ViT saved preparation and compact audit objects, volume 1",
+      "bytes": 93706815,
+      "sha256": "4e57255c34c90eebaeabc2d1e3838b0e9bcfb3de4cd682ede68c6292ad723f35",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part001",
+          "bytes": 8388608,
+          "sha256": "c1a5c80092f5e85e3b8d2e378139501fed1673287f44908352400e622f451102"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part002",
+          "bytes": 8388608,
+          "sha256": "fd07031d837ceff32501a4d23321b895532ee8cb995b6185823d78d87a967ef9"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part003",
+          "bytes": 8388608,
+          "sha256": "b8541e35235b7a266a2fc228e19972eae0c6c8d231a3f2d32ac5e9cda1f4b073"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part004",
+          "bytes": 8388608,
+          "sha256": "fea591ed19b670e14782ed5336976eac4cb7c1ced8d28b518d25649272682891"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part005",
+          "bytes": 8388608,
+          "sha256": "1dfc8227ef3c89177d0fa706354e429a05bfab6433eacad428f7a4c881d21e9c"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part006",
+          "bytes": 8388608,
+          "sha256": "5883bea8d252c5b745c36d867f18fbd64e7fb9c3ab21f4579a3048e2962bf64c"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part007",
+          "bytes": 8388608,
+          "sha256": "33210916e3add6a101983737c36457a4a005b69618b0f3d7d34310026fb4668c"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part008",
+          "bytes": 8388608,
+          "sha256": "c5506887e4e306e7bb3f78b04a4554d27627d51be25cf8fc08cb3ea15682c07f"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part009",
+          "bytes": 8388608,
+          "sha256": "95f02a3ad376d03283ea2f149d2e10219d6dfc045a57583114754a58a9c56d28"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part010",
+          "bytes": 8388608,
+          "sha256": "9e6e2aa27652bf96e93dcf59d57595f0bb929ec322b0e7eef12cdde72bf480f3"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part011",
+          "bytes": 8388608,
+          "sha256": "f084460398f0d8858e5d7c3231d938795a96fd3da759ad464c0251296271140c"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_1/IJCV_GPU_V2_AUDIT_SUPPLEMENT_001.zip.part012",
+          "bytes": 1432127,
+          "sha256": "98031d44f8e482bfe06bb9718bc68bff49dc44137c44dd652057b5678972fcbf"
+        }
+      ]
+    },
+    {
+      "id": "vit_objects_2",
+      "name": "IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip",
+      "role": "ViT saved preparation and compact audit objects, volume 2",
+      "bytes": 57366410,
+      "sha256": "84a222f0f97266a530df0a1ee0b9d2de9ccd62476aa03d47fa3b0d2af2950570",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/vit_objects_2/IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip.part001",
+          "bytes": 8388608,
+          "sha256": "c7b97a27beb703cb3f1c0927c19e52eaf41a74c7de4274d40760dd595caaa069"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_2/IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip.part002",
+          "bytes": 8388608,
+          "sha256": "85a839de92baf8506086b16fbf3000a6354a7dbe1b846004a2fded8c6eb0a4c7"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_2/IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip.part003",
+          "bytes": 8388608,
+          "sha256": "072a310f48c42facd39728e825e48710e8564af4bebb7ecfa555c214a81e1ff3"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_2/IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip.part004",
+          "bytes": 8388608,
+          "sha256": "76ce4f5bc4b144f8b0f89df5c96cf26537af3c53645af4f43b9eb5bb12db8681"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_2/IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip.part005",
+          "bytes": 8388608,
+          "sha256": "289f2b4246ec3859cefbcc19db450586a54034dac1da5869da3c37b02fe7adb8"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_2/IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip.part006",
+          "bytes": 8388608,
+          "sha256": "c93aba9de527fb0cc8bd2ab7f83c2bf458e6cf3eb589bb9fe8546ff261d88e0b"
+        },
+        {
+          "path": "data/pr/artifacts/vit_objects_2/IJCV_GPU_V2_AUDIT_SUPPLEMENT_002.zip.part007",
+          "bytes": 7034762,
+          "sha256": "f762c92b99493cca02b04d592782faefd93a60be414c19500526ce83d84dca92"
+        }
+      ]
+    },
+    {
+      "id": "vit_index",
+      "name": "IJCV_GPU_V2_AUDIT_SUPPLEMENT_INDEX.zip",
+      "role": "ViT archive and object index",
+      "bytes": 187928,
+      "sha256": "7e62cd5be271c22b16d4a3a62172331ddf6a2e16fb6b404a91c7913a7edae5f9",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/vit_index/IJCV_GPU_V2_AUDIT_SUPPLEMENT_INDEX.zip.part001",
+          "bytes": 187928,
+          "sha256": "7e62cd5be271c22b16d4a3a62172331ddf6a2e16fb6b404a91c7913a7edae5f9"
+        }
+      ]
+    },
+    {
+      "id": "imagenet400_pixels",
+      "name": "IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip",
+      "role": "Selected 400 ImageNetV2 JPEGs and deterministic source-selection records",
+      "bytes": 52671230,
+      "sha256": "a983da336b720ab0c9da6dde1e78fd9e5a7bb68429bcaae6dcf95387465e01b3",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/imagenet400_pixels/IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip.part001",
+          "bytes": 8388608,
+          "sha256": "b2492abdadd75de65fd8db921540e7902a46fd8e8e0fe42b12bd67d027237483"
+        },
+        {
+          "path": "data/pr/artifacts/imagenet400_pixels/IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip.part002",
+          "bytes": 8388608,
+          "sha256": "32413737fbac0ece9370c906bd149ae8e50455f84ea41ae4beaefbe988bfbdc5"
+        },
+        {
+          "path": "data/pr/artifacts/imagenet400_pixels/IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip.part003",
+          "bytes": 8388608,
+          "sha256": "5b583bb0d374cba912f290466bc075f0e9b6804e82835752a2928faa9b7b6c4d"
+        },
+        {
+          "path": "data/pr/artifacts/imagenet400_pixels/IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip.part004",
+          "bytes": 8388608,
+          "sha256": "63cc13a7303e5858ffb59264942bc37f3e2e40a70333894867a43c165659be83"
+        },
+        {
+          "path": "data/pr/artifacts/imagenet400_pixels/IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip.part005",
+          "bytes": 8388608,
+          "sha256": "9441e9cb0664bafa794592e341b6b90be9f628b9614eb68520597c37dd37bb6f"
+        },
+        {
+          "path": "data/pr/artifacts/imagenet400_pixels/IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip.part006",
+          "bytes": 8388608,
+          "sha256": "de82bf86c1b0603ad86612fd314c7452e7f1294f6ac729386837fe7f3480f3a9"
+        },
+        {
+          "path": "data/pr/artifacts/imagenet400_pixels/IJCV_400_ImageNetV2_Donnees_Et_Selection_2026_12_08.zip.part007",
+          "bytes": 2339582,
+          "sha256": "ee6e1d7d5de310312ee1f6095978a8502f5254e3ef506686962370851ca716e7"
+        }
+      ]
+    },
+    {
+      "id": "imagenet400_code",
+      "name": "IJCV_400_ImageNetV2_Protocole_Gele_Et_Code_2026_12_08.zip",
+      "role": "Natural-context frozen protocol, generation code and neural teacher evaluation",
+      "bytes": 4369327,
+      "sha256": "c0f796925a486374bf0ef4168f1f4c03f3db4dda4bcf48a61631285390cdb5ba",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/imagenet400_code/IJCV_400_ImageNetV2_Protocole_Gele_Et_Code_2026_12_08.zip.part001",
+          "bytes": 4369327,
+          "sha256": "c0f796925a486374bf0ef4168f1f4c03f3db4dda4bcf48a61631285390cdb5ba"
+        }
+      ],
+      "publication_profile": "Public scientific copy; see PUBLIC_CURATION.json inside the archive for original input hashes and omitted non-scientific material."
+    },
+    {
+      "id": "continuation",
+      "name": "PR_Continuation_Code_and_Results.zip",
+      "role": "Exact context placement, internal Transformer confirmation, spatial-summary code and compact source-level evidence",
+      "bytes": 167736771,
+      "sha256": "ab8d761cd632ed98f0a05f69dead368add10f14888874de9cea18e1482a1e3d0",
+      "parts": [
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part001",
+          "bytes": 8388608,
+          "sha256": "d02613aa61b60abae7eddc9b2d09fb94c517f7780e05530a778399690ca728c2"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part002",
+          "bytes": 8388608,
+          "sha256": "c90c44e799e4b6de9ca31da755a14de6dd7d9805a401d45f4923062f8dfceaf0"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part003",
+          "bytes": 8388608,
+          "sha256": "6a8c076dc93b043a4483b443ab89d71959a4e1e836081248ca607e7895e92b4f"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part004",
+          "bytes": 8388608,
+          "sha256": "26ffdc80ba5cd12ade95814f6bf7ba38243301751b05983e210c6b47e436c48b"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part005",
+          "bytes": 8388608,
+          "sha256": "52f05409bcca047e0be8c06595c07873d0ee7cf4984e07966da6b10c4d29714c"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part006",
+          "bytes": 8388608,
+          "sha256": "d80e29356b05fc5c53c0269d3df64254221ed84ec2b0f68ab49ada68a803341c"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part007",
+          "bytes": 8388608,
+          "sha256": "86b0b92dde19959254c321b359749b7b656641dfa7646e8f4c7762714a58c853"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part008",
+          "bytes": 8388608,
+          "sha256": "4767ad549baf2191129c3d2824c3942420d5976a997789e1111a0679a3fa3ebf"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part009",
+          "bytes": 8388608,
+          "sha256": "497d3ea014709b736343d125bb058682d9cd1b529abd7562b9866a5b0bb7f393"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part010",
+          "bytes": 8388608,
+          "sha256": "90abfc42ddefc78130fc9e8f9f4174b09941aa21f54bd35613597849f4a8b4f0"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part011",
+          "bytes": 8388608,
+          "sha256": "c45f53768e0919c570007a4fa49cbe6ae8bf827166a9d6176e997a471f4e557e"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part012",
+          "bytes": 8388608,
+          "sha256": "236e1fef447585da3499222aebb239b0fbfeeff69a88830d4bc75308b0a212f9"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part013",
+          "bytes": 8388608,
+          "sha256": "4dcff371b2c9f2394bfc416bf6262926d8575f6ee28a7aa3604731f0aaf6da1b"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part014",
+          "bytes": 8388608,
+          "sha256": "9624aa80ffc4a5dbfb1d73754e3d581c056565eefbedfd6b611dd131a5209635"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part015",
+          "bytes": 8388608,
+          "sha256": "1ff5076b0f33a2d8563d98b86fd86cae9a7a747ab832bbf7170c06ab8e713b13"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part016",
+          "bytes": 8388608,
+          "sha256": "7e53c06bb97de64a574f27a3c7dbfde46b9c0356443d505f19c6b7056454b1a1"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part017",
+          "bytes": 8388608,
+          "sha256": "88d84f5ec17adeb065b144eaceb7a1159468fffc8e491d492a92f4b059e00391"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part018",
+          "bytes": 8388608,
+          "sha256": "cfe4e9094187136cbd8bfd3c9eead396dd5c41d75fe550434742e581c163720a"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part019",
+          "bytes": 8388608,
+          "sha256": "5bae3da14956da53001d30da067e342e584aa3153cc63735b3d09c1dd73e8b77"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part020",
+          "bytes": 8353219,
+          "sha256": "c0f84d24902ae6353a50895cf9e75ab8bfebd5a1300e879f73dc8a4712a9ee7a"
+        }
+      ],
+      "publication_profile": "Restricted to the studies and claims in Supplement S10/S12 and Tables S15/S16. Unreported campaigns and administrative material omitted; benchmark provenance and inspected numerical schemas documented in PUBLIC_CONTINUATION_SCOPE_REVIEW.md and PUBLIC_CURATION.json."
+    }
+  ],
+  "notes": [
+    "Scientific code, numerical outcomes and selected inputs are preserved. Public profiles omit only identified editorial and administrative material; original freezes and omitted-member hashes remain explicit provenance, and new public manifests identify the delivered bytes.",
+    "Files are split only for repository distribution; the downloader verifies each part and the reassembled ZIP.",
+    "Historical S1-S8 remain in the public cviu-v1.19 release."
+  ]
+}

@@ -1,0 +1,66 @@
+--- original/audit_new_extension_positives.py
++++ annotated/audit_new_extension_positives.py
+@@ -5,6 +5,12 @@
+ addition to the frozen verifier. Every archive row is accounted for, including
+ duplicates. Selected positive witnesses receive an exact modular cubic-rank
+ certificate; failure of this rank test is reported as inconclusive.
++
++SCOPE CLARIFICATION: all unit-weight subcollisions retain occurrence
++membership in the original A and B branches. The legacy output key
++irreducible_even_after_reassignment_certified denotes selection without
++a prior matching, not transfers between branches. The structured binary
++test makes no assertion excluding all ternary signed relations.
+ """
+ from __future__ import annotations
+ 
+@@ -178,6 +184,12 @@
+ 
+ 
+ def cubic_certificate(engine, entry, a, b, pairing_candidates=()):
++    """Check a realized trade with fixed original A/B membership.
++
++    Candidate pairings index rows within each branch. The signed moment
++    relation always has +1 on A and -1 on B. The legacy reassignment
++    flags retain this scope and the original output schema.
++    """
+     cell = entry["cell"]
+     pp = engine.native.patches(np.stack((a, b))).reshape(2, 4, 64, 12).astype(np.int64)
+     yy = pp @ engine.W.T
+@@ -185,6 +197,7 @@
+     aa, bb = yy[0, cell, active], yy[1, cell, active]
+     n = len(active)
+     matrix = moment_matrix(np.concatenate((aa, bb)).astype(object), 3)
++    # Branch signs are fixed in the unsigned moment frame [A, B].
+     relation = np.asarray([1] * n + [-1] * n, dtype=object)
+     require(not np.any(matrix @ relation), "Cubic full sign relation failed")
+     rank = modular_rank_certificate(matrix)
+@@ -222,7 +235,7 @@
+                 out.update(status="CERTIFIED_IRREDUCIBLE_STRUCTURED",
+                     irreducible_even_after_reassignment_certified=True,
+                     irreducibility_proof_method="complete structured rational kernel plus exhaustive binary subset exclusion",
+-                    proof="The verified geometry gives an explicit moment-kernel subspace. The matching certified rank proves it is the entire rational kernel. Every arbitrary unit-weight subcollision must therefore be a binary subset of complete pairs, and the complete exact subset enumeration excludes each proper one.")
++                    proof="The verified geometry gives an explicit moment-kernel subspace. The matching certified rank proves it is the entire rational kernel. Every unit-weight subcollision selected within the original A and B branches, without changing branch membership or imposing a prior matching, must therefore be a binary subset of complete pairs, and the complete exact subset enumeration excludes each proper one.")
+                 break
+             if check.get("reducible_certified"):
+                 out.update(status="CERTIFIED_REDUCIBLE",reducible_subcollision_certified=True)
+@@ -259,7 +272,7 @@
+             extension.update(status="CERTIFIED_NO_COMMON_RESPONSE_CATALYSIS",
+                 no_common_response_catalysis_certified=True,
+                 every_balanced_subcollision_contains_all_or_none_of_active_occurrences=True,
+-                proof="Distinct common columns are linearly independent modulo the active column span. Every subcollision therefore has zero net coefficient on each common response and an active relation in the certified active kernel. Unit-weight active irreducibility forces the latter to select either all active A/B occurrences or none, even with arbitrary reassignment of common occurrences.")
++                proof="Distinct common columns are linearly independent modulo the active column span. Every subcollision therefore has zero net coefficient on each common response and an active relation in the certified active kernel. Unit-weight active irreducibility forces the latter to select either all active A/B occurrences or none, with arbitrary selection of common occurrences within their original branches.")
+         else:
+             extension.update(status="INCONCLUSIVE_COMMON_EXTENSION",
+                 reason="The sufficient rank increment was not certified; no decomposition or catalysis is inferred.")
+@@ -433,9 +446,9 @@
+             n=c["response_active_count"]
+             extension=c["common_response_extension_certificate"]["status"]
+             lines.append(f"| {r['bank']} | {c['source']}/{c['cell']} | {n} | {c['active_response_affine_rank']} | {max(c['source_sse'])} | {c['homogeneous_cubic_rank_certificate']['rank']}/{2*n-1} | {c['status']} | {extension} |")
+-    lines += ["","A nonzero minor modulo 1 000 003 together with the exact full sign relation certifies rational rank 2n−1 when that threshold is reached. The unique relation then rules out every proper balanced subset, including reassignment between branches.","",
++    lines += ["","A nonzero minor modulo 1 000 003 together with the exact full sign relation certifies rational rank 2n−1 when that threshold is reached. The unique relation then rules out every proper balanced subset, without requiring a prior matching of occurrences and without changing their original branch membership.","",
+         "For larger common-centre families, a lower rank need not mean reducibility. A separate exact audit validates the actual antipodal geometry, computes the rational rank r of the signed-axis matrix R, and tests whether the cubic rank reaches its structural upper bound3m+r. Equality identifies the entire moment kernel. Only then can complete enumeration of all proper binary subsets certify irreducibility beyond the one-dimensional-kernel criterion. A discovered proper binary relation is replayed as a subcollision; any failed hypothesis leaves the status inconclusive.","",
+-        "The common-response extension checks one column per distinct response shared by both branches in the complete target cell. If these columns each increase the active rank, no arbitrary reassignment of common occurrences can split the active contrast into smaller balanced components. The complete pair still contains trivial common components. Failure of this sufficient increment test is inconclusive, and never a claim that a splitting exists.","",
++        "The common-response extension checks one column per distinct response shared by both branches in the complete target cell. If these columns each increase the active rank, no branch-preserving selection of common occurrences can split the active contrast into smaller balanced components. The complete pair still contains trivial common components. Failure of this sufficient increment test is inconclusive, and never a claim that a splitting exists.","",
+         "## Interpretation limits","",
+         "Irreducibility concerns a realized response trade. It does not show that the source needs that many sites, that the cost is globally minimal, or that a sequence of joint pair edits with changing common moments is impossible. The contrast-site count excludes common edits; their pixel costs are checked and reported separately. The analytic panel is a predetermined subset of the original-bank panel, not an additional independent sample.",""]
+     (OUT/"independent_fresh_extension_audit.md").write_text("\n".join(lines))

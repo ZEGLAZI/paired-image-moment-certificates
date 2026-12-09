@@ -1,23 +1,26 @@
 cff-version: 1.2.0
-message: "If you use these programs, please cite this software and identify the revision you used."
+message: "If you use these programs or experimental records, please cite this repository and the accompanying manuscript, and identify the Git revision and packages used."
 type: software
-title: "Matched RGB images certify moment dependence and the limits of cubic decision rules"
+title: "Moment-Preserving Image Interventions: Exact Realization and Decision Certificates"
 authors:
   - family-names: Zeglazi
     given-names: Oussama
   - family-names: Rziza
     given-names: Mohammed
 abstract: >-
-  Code for constructing matched image pairs and verifying the dependence of a
-  classifier decision on a fourth-order measurement, with experiments on
-  wavelet galleries, native RGB images and learned filter responses. Includes
-  decision-degree proofs and source-level predictive audits.
+  Research code and deposited records for native integer image interventions
+  that preserve specified moments, quantify source distortion, and certify
+  class decisions. Includes conditional minimax constructions, realization
+  obstructions, finite decision-degree and fixed-summary fidelity certificates,
+  table reconstruction, and stored-trace verification. Numerical guarantees
+  apply to the explicitly defined measurement chains and intervention domains
+  in the accompanying manuscript prepared for Pattern Recognition.
 repository-code: "https://github.com/ZEGLAZI/paired-image-moment-certificates"
 url: "https://github.com/ZEGLAZI/paired-image-moment-certificates"
 keywords:
-  - computer vision
-  - moment attribution
+  - pattern recognition
+  - moment-preserving image interventions
   - higher-order image statistics
-  - image classification
-  - decision verification
+  - certified decisions
+  - native integer images
   - reproducibility

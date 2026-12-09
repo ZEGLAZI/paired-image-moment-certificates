@@ -1,0 +1,99 @@
+\section{Fidelity limits from native image families}\label{sec:fidelity}
+
+With all pixels available, the quartet bounds the agreement of every score
+classifier of a stated degree, rather than one fitted surrogate~\citep{lime}.
+A fixed interface introduces a separate information restriction.
+
+\subsection{A sharp cubic bound for the quartet construction}
+
+Keep the matched sites fixed and write
+$I(t)=I_0+\sum_{h=1}^{4}t_hD_h$, with disjoint, nonempty integer RGB
+directions $D_h$ and in-range pixels. Let $\mathcal A$ contain the twelve
+distinct permutations of $(-5,0,0,5)$ and $\mathcal B$ the twenty-four
+permutations of $(-4,-3,3,4)$. Balanced agreement gives each family half
+the weight, shared equally among its images. Degree is total degree in
+the raw pixels.
+
+\begin{theorem}[Sharp cubic fidelity]\label{thm:cubic_fidelity}
+Suppose the reference classifier assigns one constant label to
+$\mathcal A$ and a different constant label to $\mathcal B$.
+Candidate score classifiers use a fixed total class order to break ties,
+independently of the image. Their maximum balanced agreement with scores
+of degree at most three is $7/8$; with uniform image weights it is
+$33/36$. Scores of degree four reproduce all labels.
+\end{theorem}
+
+\begin{proof}
+On this finite set, sufficiently small class constants in priority order
+make winning margins strict without changing decisions. A pixel polynomial
+of degree at most three restricts to that degree in $t$. Its permutation
+averages on the two families agree, because the power sums through degree
+three agree. Thus the difference of the two relevant class scores cannot
+strictly separate the families.
+
+For sharpness, charge two error units per image in $\mathcal A$ and one
+in $\mathcal B$, out of 48. Rows contain amplitude monomials through degree
+three, signed by family. A positive integer combination of retained rows that
+vanishes prevents all their required margins from being strictly positive.
+Supplementary Section~\ref*{S-app:degree} verifies these signed-polynomial
+witnesses~\citep{sherstov} on all 35 monomials across 890 canonical deletion
+states, excluding every error set costing at most five units.
+The cubic $(4-t_1^2)(9-2t_1)$ makes exactly three errors,
+all in $\mathcal A$ at $t_1=-5$, attaining both bounds. Any two errors
+cost at most four units and are therefore impossible. Finally,
+$\sum_h t_h^4-962$ equals $288$ on $\mathcal A$ and $-288$ on
+$\mathcal B$. Since
+$t_h=\langle D_h,I-I_0\rangle/\|D_h\|^2$, this separator is quartic
+in the pixels.
+\end{proof}
+
+Historical measurements verified the premise on all thirty selected
+matched-neighbourhood families. Separate ResNet-20, ResNet-56 and CifarNet
+grids gave 34 model--source cubic exclusions, with quartics fitting every
+full grid. Discovery and fitting used 19,050 variants; independent
+exclusion checks used 1,023, between five and 36 per case. These grids
+vary several statistics: the conclusion concerns local decision complexity,
+not isolated fourth-moment effects. On nine external ResNet-20 sources,
+quartics matched 1,055 of 1,152 held-out labels versus 1,049 for cubics:
+six more agreements, with gains on four sources and losses on four.
+Supplementary Section~\ref*{S-sec:degreehead} retains the studies and controls.
+
+\subsection{Exact fidelity through a fixed summary}
+
+Here the restriction is the retained observation, independently of score
+degree. Let a finite domain $\Omega$ contain $N$ equally weighted images
+with deterministic teacher labels $y_i$. A summary partitions it into
+fibres $H$ of identical observations. Let $n_{hc}$ count class $c$ in
+fibre $h$. Every deterministic decoder is constant on each fibre. Assigning a majority
+label to each fibre yields the exact minimum error count and maximum fidelity
+\begin{equation}
+ D_H=\sum_{h\in H}\bigl(|h|-\max_c n_{hc}\bigr),\qquad
+ F_H^*=1-D_H/N.\label{eq:fibre_fidelity}
+\end{equation}
+This is the classical conditional-majority optimum~\citep{devroye1996}.
+
+\begin{proposition}[Sharp completion bound]\label{prop:fibre_completion}
+For distinct queried indices $Q$, let $n_{hc}(Q)$ be the observed counts
+and $n_h(Q)=\sum_c n_{hc}(Q)$. Every completion of the unknown labels
+has minimum error count at least
+\begin{equation}
+ d_H(Q)=\sum_{h\in H}\bigl(n_h(Q)-\max_c n_{hc}(Q)\bigr).
+ \label{eq:fibre_partial}
+\end{equation}
+Equality is attainable over unrestricted label completions.
+\end{proposition}
+\begin{proof}
+A fibre label disagrees with at least its observed nonmajority count.
+Assigning every unknown label in that fibre to an observed majority
+attains the bound; choose any class in an empty fibre. The same majority
+argument with complete counts proves \eqref{eq:fibre_fidelity}.
+\end{proof}
+
+Thus $d_H(Q)>N(1-\tau)$ excludes fidelity of at least $\tau$ for every
+deterministic decoder of this summary. The denominator is the full domain
+$N$, not the query count. Each new label adds zero or one forced error,
+so refusal holds along any query path. Sharpness allows arbitrary
+completions, not necessarily realizable by the teacher. For $N=720$ and
+$\tau=0.95$, refusal requires 37 forced errors.
+Section~\ref{sec:natural_context} applies this criterion to spatial pooling;
+it gives no fourth-moment attribution.

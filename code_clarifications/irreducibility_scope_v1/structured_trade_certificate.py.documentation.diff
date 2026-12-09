@@ -1,0 +1,70 @@
+--- original/structured_trade_certificate.py
++++ annotated/structured_trade_certificate.py
+@@ -3,6 +3,15 @@
+ This file constructs no images. It identifies the entire rational moment
+ kernel from a geometric inclusion and a matching rank certificate, then tests
+ all binary subrelations. A larger rational kernel alone is not reducibility.
++
++SCOPE CLARIFICATION: a subcollision selects occurrences from the original
++A and B branches. Their branch membership never changes: its coefficients
++in the unsigned moment matrix are 0 or +1 on A and 0 or -1 on B. No prior
++matching of selected occurrences is required. The full-kernel equality
++forces paired binary selection; it does not certify ternary relations
++that would allow an occurrence to move to the opposite branch.
++The historical key arbitrary_occurrence_reassignment_covered is retained
++for compatibility and denotes only this branch-preserving scope.
+ """
+ from __future__ import annotations
+ 
+@@ -31,7 +40,12 @@
+ 
+ 
+ def binary_subset_test(columns,max_pairs=16):
+-    """Exhaustive exact sums, using complementation to halve the domain."""
++    """Exhaustive exact binary sums, using complement symmetry.
++
++    In certify(), the columns are the signed response axes R. A binary
++    mask selects complete pairs under Phi with their original A/B signs.
++    This routine does not enumerate ternary coefficients or branch flips.
++    """
+     columns=np.asarray(columns,dtype=object)
+     q,m=columns.shape
+     if not 1<=m<=max_pairs:
+@@ -67,6 +81,11 @@
+     The rank certificate belongs to moment_frame(concatenate((a,b))). Its
+     nonzero minor is independently verified here before an irreducibility
+     conclusion. R's rank is computed exactly over Q with FLINT.
++
++    The arrays a and b retain their original branch identities. For a
++    subcollision, A rows can only have coefficients 0 or +1 and B rows
++    only 0 or -1. The pairing is used to establish the full kernel; it
++    is not an assumed restriction on subcollisions before that proof.
+     """
+     a,b=np.asarray(a,dtype=object),np.asarray(b,dtype=object)
+     pairs=np.asarray(pairs,dtype=np.int64)
+@@ -117,6 +136,8 @@
+     rows=rank_certificate["pivot_rows"];columns=rank_certificate["pivot_columns"]
+     if len(rows)!=upper or len(columns)!=upper:
+         raise ValueError("Rank certificate has the wrong minor size")
++    # Unsigned columns remain ordered A then B. The next check supplies
++    # their fixed branch signs; no occurrence is transferred or relabelled.
+     F=moment_frame(np.concatenate((a,b)))
+     if np.any(F@np.asarray([1]*n+[-1]*n,dtype=object)):
+         raise ValueError("Exact full signed moment relation failed")
+@@ -129,12 +150,16 @@
+         kernel_formula="ker_Q F = Phi(ker_Q R); Phi repeats t_i twice on A and -t_i twice on B")
+     subsets=binary_subset_test(R,max_pairs)
+     result["binary_subset_certificate"]=subsets
++    # Legacy output-key wording below means arbitrary selection WITHIN
++    # the original branches, not reassignment from A to B or vice versa.
+     if subsets["status"]=="NO_PROPER_BINARY_RELATION":
+         result.update(status="CERTIFIED_IRREDUCIBLE",irreducible_certified=True,
+             arbitrary_occurrence_reassignment_covered=True)
+     elif subsets["status"]=="PROPER_BINARY_RELATION_FOUND":
+         selected=subsets["proper_zero_subset"]
+         selected_rows=pairs[selected].ravel().tolist()
++        # Positive contributions come from A and negative ones from B,
++        # exactly as in the original branch-preserving subcollision.
+         require_residual=moment_frame(a[selected_rows]).sum(1)-moment_frame(b[selected_rows]).sum(1)
+         if np.any(require_residual):raise ValueError("Proposed binary subcollision failed exact replay")
+         result.update(status="CERTIFIED_REDUCIBLE",reducible_certified=True,
