@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "original_archive_sha256": "ab8d761cd632ed98f0a05f69dead368add10f14888874de9cea18e1482a1e3d0",
+  "reviewed_target_archive_sha256": "db3b3eb5f79265b9ee2af53f56fbb2cd490ce1282f5a763f799c4802de2f6778",
+  "public_archive_sha256": "ce7f3e4a14ce3accc5aa815fb814bf45141d3b73f8e0c3f6b6670b009d51c2af",
+  "public_archive_bytes": 168612751,
+  "removed_members": [
+    {
+      "path": "research/ijcv_stage2/manuscript_additions.tex",
+      "sha256": "e863b1ffa0ba64aff9273580eaf99d8c29254d5d3dda0164d671c8ee9840e0a1"
+    },
+    {
+      "path": "spatial_followup/ijcv_reprise/stage7_targeted_estimation/partition_replication_n12/runtime/make_study2_manuscript_inputs.py",
+      "sha256": "8e74fd64cccec209f7cc85b824f435309b83bb578a87e830e161f345d04bae2e"
+    }
+  ],
+  "changed_members": [
+    {
+      "path": "PROVENANCE_AND_OMISSIONS.json",
+      "old_sha256": "d905916a28b0da131d755d352d4aca3a372c67b1eb12673352a0a46246c66f17",
+      "new_sha256": "8678e919a231402f824cb230939fbf65be60182e6486edb9d2d5dbce3ba92782"
+    },
+    {
+      "path": "PUBLIC_CONTINUATION_SCOPE_REVIEW.json",
+      "old_sha256": "864b9be289fe53b36afc952b6cd4c91e9a864ec1a61e1c6d9dd953372f5530c2",
+      "new_sha256": "0471c99e5f158b2ce301b21b0d971816bb637b7468c898b6098df69ba6d66ac1"
+    },
+    {
+      "path": "PUBLIC_CONTINUATION_SCOPE_REVIEW.md",
+      "old_sha256": "0e0422cdc5c0492d100e984d81e61590fd29b9662958929d046e86148d1f63b6",
+      "new_sha256": "0c5002c9ddfaf8e726f21176695e45b65158e6da9709104adfea68b37c3ca086"
+    },
+    {
+      "path": "PUBLIC_CURATION.json",
+      "old_sha256": "e0d19dffa8dfc21c6674ef8b670022bd65a2d70555e090b5a39701e3e5378897",
+      "new_sha256": "9cff2b09497d16173d87136ac50d36fca63830241b0f60c323a9f17e883c0d81"
+    },
+    {
+      "path": "PUBLIC_MANIFEST_SHA256.json",
+      "old_sha256": "7156b37c810a64415815cfe5517901441ba42d53a13a90c8095c2a1ec43f7f38",
+      "new_sha256": "913e8fcb2fa7679f8dd926575ebb11b97ba060dce29da0d08d99ad6a1d0d4221"
+    },
+    {
+      "path": "PUBLIC_REPRODUCTION.md",
+      "old_sha256": "5744551dcb947e77ae27ddc1dbc69ad607e7ad052f62ff3fbc60063068063aa8",
+      "new_sha256": "8ec5fca897fab2dbe1cc1499c625c4d950e781946cba123cd7b5fbad70ac8f95"
+    },
+    {
+      "path": "research/ijcv_stage2/README.md",
+      "old_sha256": "fc24d5359c8f032852bd2839c2c941cbd955949fccde8383de62be934ed5e3d1",
+      "new_sha256": "669b1896b20669d76895ce2f96ce3ed112cd733fc2427e88a7575d0581eb9ea8"
+    }
+  ],
+  "added_members": [],
+  "preserved_member_count": 5667,
+  "matches_reviewed_target_member_bytes": true,
+  "preserved_member_offsets_unchanged": true,
+  "erased_local_record_ranges": [
+    {
+      "path": "PROVENANCE_AND_OMISSIONS.json",
+      "offset": 0,
+      "length": 260666
+    },
+    {
+      "path": "PUBLIC_CONTINUATION_SCOPE_REVIEW.json",
+      "offset": 260666,
+      "length": 27094
+    },
+    {
+      "path": "PUBLIC_CONTINUATION_SCOPE_REVIEW.md",
+      "offset": 287760,
+      "length": 4909
+    },
+    {
+      "path": "PUBLIC_CURATION.json",
+      "offset": 292669,
+      "length": 316220
+    },
+    {
+      "path": "PUBLIC_MANIFEST_SHA256.json",
+      "offset": 608889,
+      "length": 251937
+    },
+    {
+      "path": "PUBLIC_REPRODUCTION.md",
+      "offset": 860826,
+      "length": 5358
+    },
+    {
+      "path": "research/ijcv_stage2/README.md",
+      "offset": 1104259,
+      "length": 6763
+    },
+    {
+      "path": "research/ijcv_stage2/manuscript_additions.tex",
+      "offset": 18504347,
+      "length": 12470
+    },
+    {
+      "path": "spatial_followup/ijcv_reprise/stage7_targeted_estimation/partition_replication_n12/runtime/make_study2_manuscript_inputs.py",
+      "offset": 154405827,
+      "length": 5953
+    }
+  ],
+  "zipfile_crc_validation": "PASS",
+  "independent_unzip_validation": "PASS",
+  "changed_8MiB_parts": [
+    1,
+    3,
+    19,
+    20,
+    21
+  ],
+  "storage_note": "Removed and replaced local records are zeroed. Retained scientific records keep their offsets; replacement metadata and the new central directory are written by Python zipfile."
+}

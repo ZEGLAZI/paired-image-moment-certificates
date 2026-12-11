@@ -61,6 +61,14 @@ Earlier experiment receipts and provenance entries retain their original
 container digests as historical references; current acquisition and integrity
 checks use the public manifest.
 
+Inherited manuscript inserts and drafting-only generators were also removed
+from the native, 400-source completion and continuation packages. Their
+scientific programs, inputs and recorded results remain byte-identical. The
+[native](../data/pr/curation/native_editorial_public_curation.json),
+[completion](../data/pr/curation/completion400_editorial_public_curation.json)
+and [continuation](../data/pr/curation/continuation_editorial_public_curation.json)
+receipts identify the excluded members and final public container hashes.
+
 Download selected companions without acquiring unrelated studies:
 
 ```sh

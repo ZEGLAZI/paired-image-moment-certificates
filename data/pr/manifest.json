@@ -8,13 +8,13 @@
       "id": "native",
       "name": "PR_Realisation_Native_Code_et_Certificats.zip",
       "role": "Native realizations, coupled-construction confirmation and exact certificates",
-      "bytes": 114476816,
-      "sha256": "e52a43f2da0d0ff19862805f1f08413a0a7700412b90eb3d68879bbfbde0f488",
+      "bytes": 114571277,
+      "sha256": "83dcc9747258ca1a0e2041d7e0c07b2c9e3d195867b54e24d749f6bce0904bef",
       "parts": [
         {
           "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part001",
           "bytes": 8388608,
-          "sha256": "fdf04f69a91810c40d42f7fa1785e5a3ea0031bec0ae79393dd07e09a0b75d03"
+          "sha256": "998d87941008cee7b37574461f2a6d51e9424264833d15aa9cfb6995ee834f55"
         },
         {
           "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part002",
@@ -78,23 +78,23 @@
         },
         {
           "path": "data/pr/artifacts/native/PR_Realisation_Native_Code_et_Certificats.zip.part014",
-          "bytes": 5424912,
-          "sha256": "ab2cc27c26761b3b455989bdefd3a8b3706ab83f43a004c82cd037b27523f04a"
+          "bytes": 5519373,
+          "sha256": "ae7c9b12104b4197505e0514c9d31024e3042a83b8b2578239a5dead648148cd"
         }
       ],
-      "publication_profile": "Public scientific copy; see PUBLIC_CURATION.json for original archive and retained scientific-member hashes, with non-scientific editorial notes omitted."
+      "publication_profile": "Public scientific copy. Inherited manuscript inserts and drafting-only generators are excluded; scientific code, inputs and results are unchanged. See PUBLIC_CURATION.json and data/pr/curation/native_editorial_public_curation.json."
     },
     {
       "id": "completion400",
       "name": "Prototype_PR_Confirmation_400.zip",
       "role": "Fixed-active context-completion study on 400 CIFAR-10 sources",
-      "bytes": 63031742,
-      "sha256": "80d7a79a01d0006dd488d0b46aa3e92bddc8819af39a63a1a5106871c5efc7e4",
+      "bytes": 63070137,
+      "sha256": "9f5d2ecab975ebb0a8e54229b8dd9a5899fd6e3f8b4441458b899f2c800b255a",
       "parts": [
         {
           "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part001",
           "bytes": 8388608,
-          "sha256": "63d375abc97052c20f2849a81229adbda52fa6aa1e81227807caccf1e133ab2c"
+          "sha256": "3849438bec74e705b987ca1b0851d8363a2763a8a651e02e1260798597d8fde9"
         },
         {
           "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part002",
@@ -114,7 +114,7 @@
         {
           "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part005",
           "bytes": 8388608,
-          "sha256": "b53870072d3b289765b19c4d6bc820d2a700d2bd0baed2149a79083c7c301cf0"
+          "sha256": "f3d13693a05eae82dbaa244d03a42d8d4080178fd8df1db6576c3766c3640a73"
         },
         {
           "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part006",
@@ -128,11 +128,11 @@
         },
         {
           "path": "data/pr/artifacts/completion400/Prototype_PR_Confirmation_400.zip.part008",
-          "bytes": 4311486,
-          "sha256": "2133c6f4c21d7a347906c2aaffafe9b829a60d96faf033d76ff0ecee85d5804e"
+          "bytes": 4349881,
+          "sha256": "e93a8bd89a890678ccac02ed7827ffa98d4a6c1e091ea88797d8d5390e2bb7d5"
         }
       ],
-      "publication_profile": "Public scientific copy. PUBLIC_CURATION.json records omitted editorial material and explicit runtime-path redactions in two portability reports. All numerical code, models, pixels, protocols, source-level outcomes and certificates are unchanged."
+      "publication_profile": "Public scientific copy. Inherited manuscript inserts and drafting-only generators are excluded; scientific code, inputs and results are unchanged. See PUBLIC_CURATION.json and data/pr/curation/completion400_editorial_public_curation.json."
     },
     {
       "id": "vit_audit",
@@ -358,13 +358,13 @@
       "id": "continuation",
       "name": "PR_Continuation_Code_and_Results.zip",
       "role": "Exact context placement, internal Transformer confirmation, spatial-summary code and compact source-level evidence",
-      "bytes": 167736771,
-      "sha256": "ab8d761cd632ed98f0a05f69dead368add10f14888874de9cea18e1482a1e3d0",
+      "bytes": 168612751,
+      "sha256": "ce7f3e4a14ce3accc5aa815fb814bf45141d3b73f8e0c3f6b6670b009d51c2af",
       "parts": [
         {
           "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part001",
           "bytes": 8388608,
-          "sha256": "d02613aa61b60abae7eddc9b2d09fb94c517f7780e05530a778399690ca728c2"
+          "sha256": "802726e2cd2d3285739e061bf4b591b693c072009c8843f853f325c84db6447a"
         },
         {
           "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part002",
@@ -374,7 +374,7 @@
         {
           "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part003",
           "bytes": 8388608,
-          "sha256": "6a8c076dc93b043a4483b443ab89d71959a4e1e836081248ca607e7895e92b4f"
+          "sha256": "efc146207052be7039a1f3b04b5bd56129b96ee61c68026a03ed379e2c80208d"
         },
         {
           "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part004",
@@ -454,15 +454,20 @@
         {
           "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part019",
           "bytes": 8388608,
-          "sha256": "5bae3da14956da53001d30da067e342e584aa3153cc63735b3d09c1dd73e8b77"
+          "sha256": "ba630a46522b8d8c118784115b8741f680eee625e2b00986fc4970bf04c2bacd"
         },
         {
           "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part020",
-          "bytes": 8353219,
-          "sha256": "c0f84d24902ae6353a50895cf9e75ab8bfebd5a1300e879f73dc8a4712a9ee7a"
+          "bytes": 8388608,
+          "sha256": "4b1c048526214162512caf5b312266cbae42de20c2f377194b2a96202d1c99f9"
+        },
+        {
+          "path": "data/pr/artifacts/continuation/PR_Continuation_Code_and_Results.zip.part021",
+          "bytes": 840591,
+          "sha256": "f1e8c646f990f5fc2018e69bc9675fbead1d581acc5694346871ee196366f9b3"
         }
       ],
-      "publication_profile": "Restricted to the studies and claims in Supplement S10/S12 and Tables S15/S16. Unreported campaigns and administrative material omitted; benchmark provenance and inspected numerical schemas documented in PUBLIC_CONTINUATION_SCOPE_REVIEW.md and PUBLIC_CURATION.json."
+      "publication_profile": "Public scientific copy. Manuscript fragments and the drafting-only generator are excluded; numerical code, inputs and results are unchanged. See PUBLIC_CURATION.json and data/pr/curation/continuation_editorial_public_curation.json."
     },
     {
       "id": "comparison",

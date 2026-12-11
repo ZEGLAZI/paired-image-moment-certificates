@@ -36,6 +36,10 @@ This reconstructs the twelve rows of **Table S17** from the fixed source records
 
 The complete checkout also contains archived pixel evidence. The downloader can select individual studies; `python reproduce/download_pr_artifacts.py --list` lists their identifiers.
 
+The full clone includes about 0.63 GB of current evidence packages. Assembling
+all 22 current and historical ZIPs requires about 1.04 GB before extraction,
+in addition to the checkout. The 5 MB figure above describes only the S17 ZIP.
+
 ## Reconstruct the V9 result tables
 
 To obtain the required records and reconstruct all **29 V9 tables**, numbered 1–6 and S1–S23:
@@ -45,7 +49,7 @@ python reproduce/download_pr_artifacts.py --output archives
 python reproduce/pr_v9_tables.py --archives archives --all --json reproduced_v9_tables.json
 ```
 
-For an existing checkout, preserve the old archive cache and use a new directory, such as `archives_v9`. The cleaned CPU, forest and recent-method packages have new hashes, and the downloader deliberately refuses to overwrite a different archive:
+For an existing checkout, preserve the old archive cache and use a new directory, such as `archives_v9`. Curated public packages have new hashes, and the downloader deliberately refuses to overwrite a different archive:
 
 ```sh
 python reproduce/download_pr_artifacts.py --output archives_v9

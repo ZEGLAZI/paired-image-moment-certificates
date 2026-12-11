@@ -24,7 +24,9 @@ remain unchanged; they are study identifiers rather than current result-table nu
 If this checkout already has an archive cache, keep that cache and download to
 an unused directory. The public CPU, forest and recent-method packages now
 have new hashes; the helper deliberately refuses to overwrite a different ZIP.
-For example:
+This also applies to the native, 400-source completion and continuation packages
+after removal of inherited manuscript inserts. Their scientific inputs,
+calculations and results are unchanged. For example:
 
 ```sh
 python reproduce/download_pr_artifacts.py --output archives_v9

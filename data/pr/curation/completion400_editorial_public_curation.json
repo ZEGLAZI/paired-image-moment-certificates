@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "original_archive_sha256": "80d7a79a01d0006dd488d0b46aa3e92bddc8819af39a63a1a5106871c5efc7e4",
+  "reviewed_target_archive_sha256": "af90e113c331d0316501cfae8b5c1adfcc186726c8e269ce032dd51c888525a2",
+  "public_archive_sha256": "9f5d2ecab975ebb0a8e54229b8dd9a5899fd6e3f8b4441458b899f2c800b255a",
+  "public_archive_bytes": 63070137,
+  "removed_members": [
+    {
+      "path": "output/PR_Manuscript_Insert_EN.md",
+      "sha256": "7111d95dac0bcdcdca7092f8c400cc42fb963e85ce93f63b629abdcebdc14b80"
+    },
+    {
+      "path": "research/pr_extension/phase5/manuscript_insert_EN.md",
+      "sha256": "7111d95dac0bcdcdca7092f8c400cc42fb963e85ce93f63b629abdcebdc14b80"
+    }
+  ],
+  "changed_members": [
+    {
+      "path": "PUBLIC_CURATION.json",
+      "old_sha256": "f82e0983c4fc9787e71f602563824648605c9eb497a6297ddd47188ae65b5edd",
+      "new_sha256": "c7f8149b433caad8344435ca730fe1be4a16ee28792d1cad32c88a1da4532965"
+    },
+    {
+      "path": "PUBLIC_CURATION_README.md",
+      "old_sha256": "fc499981c197e30a0c6ac67457bfe38a7a34a93ff6b6c77829436b260a8ce04a",
+      "new_sha256": "5f815a2c0ba9933425be4bb9f5bea2d7e68a3f3537fcb49731d6206219adc3d3"
+    },
+    {
+      "path": "README.md",
+      "old_sha256": "1510d3f817ae50648d077723393629ba96d18b6020f40008e6c58fc8bd538096",
+      "new_sha256": "49e1c3a21dc4ebfc409daaba79f9b05bae71aabbbbc5f42620ede24b8cafbff1"
+    },
+    {
+      "path": "research/pr_extension/phase5/README_PHASE5.md",
+      "old_sha256": "1510d3f817ae50648d077723393629ba96d18b6020f40008e6c58fc8bd538096",
+      "new_sha256": "49e1c3a21dc4ebfc409daaba79f9b05bae71aabbbbc5f42620ede24b8cafbff1"
+    }
+  ],
+  "added_members": [],
+  "preserved_member_count": 527,
+  "matches_reviewed_target_member_bytes": true,
+  "preserved_member_offsets_unchanged": true,
+  "erased_local_record_ranges": [
+    {
+      "path": "README.md",
+      "offset": 11356,
+      "length": 3659
+    },
+    {
+      "path": "output/PR_Manuscript_Insert_EN.md",
+      "offset": 42796,
+      "length": 4622
+    },
+    {
+      "path": "research/pr_extension/phase5/README_PHASE5.md",
+      "offset": 34203872,
+      "length": 3695
+    },
+    {
+      "path": "research/pr_extension/phase5/manuscript_insert_EN.md",
+      "offset": 61271291,
+      "length": 4641
+    },
+    {
+      "path": "PUBLIC_CURATION_README.md",
+      "offset": 62940680,
+      "length": 766
+    },
+    {
+      "path": "PUBLIC_CURATION.json",
+      "offset": 62941446,
+      "length": 29612
+    }
+  ],
+  "zipfile_crc_validation": "PASS",
+  "independent_unzip_validation": "PASS",
+  "changed_8MiB_parts": [
+    1,
+    5,
+    8
+  ],
+  "storage_note": "Removed and replaced local records are zeroed. Retained scientific records keep their offsets; replacement metadata and the new central directory are written by Python zipfile."
+}
