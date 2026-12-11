@@ -1,0 +1,39 @@
+{
+  "edition": "V9",
+  "scope": "Public code, experimental records and reproduction documentation only. Manuscript PDFs and LaTeX sources are excluded.",
+  "title": "Moment-Matched Image Pairs: Exact Native Construction and Decision Certificates",
+  "archives": [
+    {
+      "id": "comparison",
+      "name": "PR_Experiences_CPU_2026-12-09.zip",
+      "bytes": 5119463,
+      "sha256": "460019849e0b046e8fd016fc2fe0033d9e9f155a6d703ff30556674f9a77c985",
+      "original_v9_archive_sha256": "6333564145df4eaa6e345bd675cacfb80107d878e99539ee5cf19424b9c873dc",
+      "publication_profile": "Public packaging excludes manuscript excerpts. Scientific data and results are preserved; container-checksum bindings and manifests follow the public package. See data/pr/curation/."
+    },
+    {
+      "id": "forest",
+      "name": "Forest_certificate_records.zip",
+      "bytes": 15967567,
+      "sha256": "64d7a40b8c880ec0e2b05f2fc68f71600abfecdd9ba444b17f7d117982aca645",
+      "original_v9_archive_sha256": "e94763c8999d32c1da25cf6446d15e76bd03a7558e96ebbe53f573f9bffe267c",
+      "publication_profile": "Public packaging excludes manuscript excerpts. Scientific data and results are preserved; container-checksum bindings and manifests follow the public package. See data/pr/curation/."
+    },
+    {
+      "id": "recent",
+      "name": "Recent_method_comparisons.zip",
+      "bytes": 29762286,
+      "sha256": "8691df40c2ce7211697fee315f6cbe432ec239c54ed03450ad76189ba354383d",
+      "original_v9_archive_sha256": "4ee91ebf976d8735e126e6c5559c49c54bcf34728adba3921f368c14bfcc4d16",
+      "publication_profile": "Public packaging excludes manuscript excerpts. Scientific data and results are preserved; container-checksum bindings and manifests follow the public package. See data/pr/curation/."
+    },
+    {
+      "id": "deletion",
+      "name": "Fixed_feature_deletion.zip",
+      "bytes": 9245905,
+      "sha256": "db940e4bcd1400ff92fce09b20ae4038ae4dbac03e54ff376feb692470393abe",
+      "original_v9_archive_sha256": "db940e4bcd1400ff92fce09b20ae4038ae4dbac03e54ff376feb692470393abe",
+      "publication_profile": "Original scientific companion; complete archive bytes preserved."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "public_manuscript_inputs_absent": true,
+  "structured_certificates": 7,
+  "binary_masks": 106489,
+  "mathematical_functions_ast_unchanged": true,
+  "certificate_records_identical_to_historical_receipt": true,
+  "manuscript_documentation_status": "NOT_REQUESTED",
+  "manuscript_text_checks_performed": false,
+  "default_annotation_outputs_identical": [
+    "annotated/structured_trade_certificate.py",
+    "annotated/audit_new_extension_positives.py",
+    "documentary_string_changes.json",
+    "structured_trade_certificate.py.documentation.diff",
+    "audit_new_extension_positives.py.documentation.diff"
+  ],
+  "manuscript_diffs_generated": false,
+  "protected_file_sha256": {
+    "code_clarifications/irreducibility_scope_v1/original/audit_new_extension_positives.py": "93567e1ae7476a99c59e32062edb15863fee68c63476bdbad49a178ac08912aa",
+    "code_clarifications/irreducibility_scope_v1/original/structured_trade_certificate.py": "8db105ef0e983501f5a7d20dfa4e04d267d74fcaf4eaa37282e13765df5add04",
+    "code_clarifications/irreducibility_scope_v1/original/MANIFEST_SHA256.json": "1ca2a9c8e76e789ce80d635628086f127b7273bd23a9a2ba4441431fd10f1824",
+    "code_clarifications/irreducibility_scope_v1/original/original_extension_audit.json": "92f12469b92479e669790838b2a562b6a60cf3e99e31be0caee6f87cd2448a85",
+    "code_clarifications/irreducibility_scope_v1/original/structured_trade_self_test.json": "7d54253df6c4a6a1f37932256a71caf4e4d8c6ae012e1b82ae5c8c9bdcc82841",
+    "code_clarifications/irreducibility_scope_v1/original/analytic_extension_audit.json": "e5c07819b0844a64d41196440a90959e89feacbc422555a12513fb2acfa9da34",
+    "code_clarifications/irreducibility_scope_v1/original/structured_trade_theory.md": "5033782849705e81d5a34a26310b9e238aff90c0da842d4cfd529c1d4931e1ef",
+    "code_clarifications/irreducibility_scope_v1/annotated/audit_new_extension_positives.py": "b3b1079bb0913e3485df754546d3801b2fa5f63e0e3294283f61a7fdaf2f95fc",
+    "code_clarifications/irreducibility_scope_v1/annotated/structured_trade_certificate.py": "e600f497da2953bf300340ac6a97413c96f7dc577739326bd4184e117eac0104",
+    "code_clarifications/irreducibility_scope_v1/branch_scope_review_receipt.json": "098452356c3f350737b64099b09af54afe9c75cc3132c8e974040354da1f99bf",
+    "code_clarifications/irreducibility_scope_v1/extraction_receipt.json": "bdda9ec00c25d3308d02f5e2c76c49803693185116e1818d6d16e93f83432437",
+    "code_clarifications/irreducibility_scope_v1/manuscript_scope_checks.json": "7a972db0d792c20c11eee03d9c6d808b0dda9b2e3eca619e2f475e1f3186f8bf",
+    "code_clarifications/irreducibility_scope_v1/documentary_string_changes.json": "c4e45900d4536840f5986534467f807ad05b95a89abca9959705b43f9702d4ee",
+    "code_clarifications/irreducibility_scope_v1/structured_trade_certificate.py.documentation.diff": "188ae87647f91e6004fcfcf44a8effbd1b757b2938a86f0c19bd93888d578ae9",
+    "code_clarifications/irreducibility_scope_v1/audit_new_extension_positives.py.documentation.diff": "e4f6cedde14fef41a0ec25c880fd8dba32e32bdccd0ab779cc81366613554ef6"
+  }
+}

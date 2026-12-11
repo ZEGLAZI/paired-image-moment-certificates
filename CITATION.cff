@@ -1,25 +1,26 @@
 cff-version: 1.2.0
-message: "If you use these programs or experimental records, please cite this repository and the accompanying manuscript, and identify the Git revision and packages used."
+message: "If you use these programs or experimental records, please cite this repository and identify the Git revision and packages used."
 type: software
-title: "Moment-Preserving Image Interventions: Exact Realization and Decision Certificates"
+title: "Moment-Matched Image Pairs: Exact Native Construction and Decision Certificates"
 authors:
   - family-names: Zeglazi
     given-names: Oussama
   - family-names: Rziza
     given-names: Mohammed
 abstract: >-
-  Research code and deposited records for native integer image interventions
-  that preserve specified moments, quantify source distortion, and certify
-  class decisions. Includes conditional minimax constructions, realization
+  Research code and deposited records in evidence edition V9 for pairs of
+  native 8-bit RGB images with matching pooled affine-response moments through
+  order three. The common moments may differ from those of the source.
+  Includes conditional minimax constructions, realization
   obstructions, finite decision-degree and fixed-summary fidelity certificates,
   table reconstruction, and stored-trace verification. Numerical guarantees
   apply to the explicitly defined measurement chains and intervention domains
-  in the accompanying manuscript prepared for Pattern Recognition.
+  documented by the supplied code and frozen experimental protocols.
 repository-code: "https://github.com/ZEGLAZI/paired-image-moment-certificates"
 url: "https://github.com/ZEGLAZI/paired-image-moment-certificates"
 keywords:
   - pattern recognition
-  - moment-preserving image interventions
+  - moment-matched image pairs
   - higher-order image statistics
   - certified decisions
   - native integer images

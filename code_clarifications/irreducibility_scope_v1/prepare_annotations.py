@@ -2,9 +2,12 @@
 
 Original extracted bytes and historical certificate JSON files are read-only.
 Only docstrings, comments, and explicitly listed explanatory strings change.
+The default writes Python copies and diffs to a new output directory. Optional
+manuscript diffs require explicit paths to private before/after inputs.
 """
 from __future__ import annotations
 
+import argparse
 import difflib
 import hashlib
 import json
@@ -23,6 +26,29 @@ def replace_once(text, old, new):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--out', type=Path, default=Path('reproduced/annotations'),
+                        help='New output directory; existing outputs are not replaced.')
+    parser.add_argument('--private-manuscript-before-root', type=Path,
+                        help='Optional private directory containing the two previous TeX fragments.')
+    parser.add_argument('--private-manuscript-root', type=Path,
+                        help='Optional private LaTeX root containing the revised TeX files.')
+    args = parser.parse_args()
+    if (args.private_manuscript_before_root is None) != (args.private_manuscript_root is None):
+        parser.error('Both private manuscript roots are required to generate manuscript diffs.')
+    if args.out.exists():
+        raise FileExistsError('Choose a new output directory: ' + str(args.out))
+    manuscript_inputs = []
+    if args.private_manuscript_root is not None:
+        for name, relative in (
+            ('construction.tex', 'sections/construction.tex'),
+            ('native_realizability_proofs.tex', 'supplement_parts/native_realizability_proofs.tex'),
+        ):
+            before = args.private_manuscript_before_root / name
+            after = args.private_manuscript_root / relative
+            manuscript_inputs.append((name, relative, before.read_text(), after.read_text()))
+    output = args.out
+    (output / 'annotated').mkdir(parents=True)
     module = "structured_trade_certificate.py"
     original = (HERE / "original" / module).read_text()
     annotated = replace_once(
@@ -78,7 +104,7 @@ def main():
         "        # exactly as in the original branch-preserving subcollision.\n"
         "        require_residual=moment_frame(a[selected_rows]).sum(1)-moment_frame(b[selected_rows]).sum(1)\n",
     )
-    (HERE / "annotated" / module).write_text(annotated)
+    (output / "annotated" / module).write_text(annotated)
 
     driver = "audit_new_extension_positives.py"
     original_driver = (HERE / "original" / driver).read_text()
@@ -128,30 +154,29 @@ def main():
         "    # Branch signs are fixed in the unsigned moment frame [A, B].\n"
         "    relation = np.asarray([1] * n + [-1] * n, dtype=object)\n",
     )
-    (HERE / "annotated" / driver).write_text(annotated_driver)
+    (output / "annotated" / driver).write_text(annotated_driver)
 
     changes = {driver: [{"before": a, "after": b} for a, b in string_changes]}
-    (HERE / "documentary_string_changes.json").write_text(json.dumps(changes, indent=2) + "\n")
+    (output / "documentary_string_changes.json").write_text(json.dumps(changes, indent=2) + "\n")
     for name in (module, driver):
         a = (HERE / "original" / name).read_text().splitlines(keepends=True)
-        b = (HERE / "annotated" / name).read_text().splitlines(keepends=True)
+        b = (output / "annotated" / name).read_text().splitlines(keepends=True)
         diff = difflib.unified_diff(a, b, fromfile="original/" + name, tofile="annotated/" + name)
-        (HERE / (name + ".documentation.diff")).write_text("".join(diff))
+        (output / (name + ".documentation.diff")).write_text("".join(diff))
 
-    root = HERE.parents[1]
-    for name, rel in (
-        ("construction.tex", "sources/sections/construction.tex"),
-        ("native_realizability_proofs.tex", "sources/supplement_parts/native_realizability_proofs.tex"),
-    ):
-        a = (HERE / "manuscript_before" / name).read_text().splitlines(keepends=True)
-        b = (root / rel).read_text().splitlines(keepends=True)
-        (HERE / (name + ".scope.diff")).write_text("".join(difflib.unified_diff(
+    for name, rel, before, after in manuscript_inputs:
+        a = before.splitlines(keepends=True)
+        b = after.splitlines(keepends=True)
+        (output / (name + ".scope.diff")).write_text("".join(difflib.unified_diff(
             a, b, fromfile="manuscript_before/" + name, tofile=rel)))
     print(json.dumps({
         "status": "DOCUMENTARY_COPIES_PREPARED_NO_MODULE_EXECUTION",
-        "annotated_sha256": {n: sha256(HERE / "annotated" / n) for n in (module, driver)},
+        "annotated_sha256": {n: sha256(output / "annotated" / n) for n in (module, driver)},
         "historical_output_fields_preserved": True,
         "historical_certificate_json_modified": False,
+        "manuscript_diff_status": "GENERATED" if manuscript_inputs else "NOT_REQUESTED",
+        "manuscript_text_checks_performed": False,
+        "manuscript_diff_files": [name + ".scope.diff" for name, _, _, _ in manuscript_inputs],
     }, indent=2))
 
 

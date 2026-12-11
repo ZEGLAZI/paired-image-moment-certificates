@@ -1,7 +1,9 @@
-# Reproducing the experiments
+# Reproducing the V9 code and stored evidence
 
 Run the commands below from the repository root using Python 3.12. Keep
-archive contents unchanged and choose new output directories for each replay.
+downloaded ZIPs unchanged and choose new working and output directories for each replay.
+The current result identifiers are 1–6 and S1–S23; this guide uses
+`reproduce/pr_v9_tables.py`. The earlier `pr_tables.py` keeps its 22-table interface.
 
 ## 1. Download the identified inputs and prepare the environment
 
@@ -12,40 +14,70 @@ python -m pip install -r reproduce/requirements-pr.txt
 python reproduce/download_pr_artifacts.py
 ```
 
-The complete deposit comprises **19 archives**: eleven current packages identified
-in `data/pr/manifest.json`, plus the eight historical study archives. The table
-runner uses thirteen of those archives; the others support deeper interface,
+The complete deposit comprises **22 archives**: fourteen packages identified
+in `data/pr/manifest.json`, plus the eight historical study archives. The V9 table
+runner uses sixteen of those archives; the others support deeper interface,
 execution and neural replay checks. The download helper reconstructs the ZIP
 files and checks their digests. The historical `cviu-v1.19` archive names S1–S8
-remain unchanged; they are not the current supplement's section or table numbers.
+remain unchanged; they are study identifiers rather than current result-table numbers.
 
-## 2. Reconstruct the five main and seventeen supplementary tables
+If this checkout already has an archive cache, keep that cache and download to
+an unused directory. The public CPU, forest and recent-method packages now
+have new hashes; the helper deliberately refuses to overwrite a different ZIP.
+For example:
 
 ```sh
-python reproduce/pr_tables.py --archives archives
-python reproduce/pr_tables.py --archives archives --table 1
-python reproduce/pr_tables.py --archives archives --table S15 --table S16
-python reproduce/pr_tables.py --archives archives --table S17
+python reproduce/download_pr_artifacts.py --output archives_v9
+python reproduce/pr_v9_tables.py --archives archives_v9 --all --json reproduced_v9_fresh.json
 ```
 
-The first command checks all 22 tables. Any identifier `1`–`5` or `S1`–`S17`
+Use `--archives archives_v9` for subsequent table commands. The examples below
+use `archives`, as in a fresh checkout.
+
+## 2. Reconstruct Tables 1–6 and S1–S23
+
+```sh
+python reproduce/pr_v9_tables.py --archives archives
+python reproduce/pr_v9_tables.py --archives archives --table 1
+python reproduce/pr_v9_tables.py --archives archives --table S15 --table S16
+python reproduce/pr_v9_tables.py --archives archives --table S17
+```
+
+The first command checks all 29 tables. Any identifier `1`–`6` or `S1`–`S23`
 selects the corresponding current table; `--table` can be repeated. To retain
 the measured rows and input hashes in a new receipt:
 
 ```sh
-python reproduce/pr_tables.py --archives archives --all --json pr_table_replay.json
+python reproduce/pr_v9_tables.py --archives archives --all --json pr_v9_table_replay.json
 ```
 
 The [complete table and section map](../reproduce/PR_TABLE_MAP.md) lists the
 input records, calculations and former table identifiers. Calculations are
-compared with a separate transcription of the printed values. In particular,
+compared with the separate expected-value file `reproduce/pr_v9_table_values.json`. In particular,
 the program reconstructs the frozen source unions, counts contrast support
-directly from saved pixels, recomputes Table 4's source/pair squared errors and
-frozen affine winners, regenerates Table 5's 10,000 paired bootstrap samples,
+directly from saved pixels, recomputes Table 5's source/pair squared errors and
+frozen affine winners, regenerates Table 6's 10,000 paired bootstrap samples,
 reconstructs S16's AUC and stratified ratio intervals from source records, and
 reruns the frozen event analysis for S17. The last calculation uses the saved
 source/arm events, panels and bootstrap plan, without using the delivered
 coverage tables as inputs.
+
+The V9 runner adds the original forest tables (4, S18, S19), recent-method
+comparisons (S20–S22) and fixed-deletion checks (S23). For example:
+
+```sh
+python reproduce/download_pr_artifacts.py --output archives --only forest --only recent --only deletion
+python reproduce/pr_v9_tables.py --archives archives --table 4 --table S18 --table S19
+python reproduce/pr_v9_tables.py --archives archives --table S20 --table S21 --table S22
+python reproduce/pr_v9_tables.py --archives archives --table S23 --json reproduced_s23.json
+```
+
+S23 needs only the `deletion` archive. The V9 wrapper runs the supplied table
+and verification programs in temporary working directories and checks their
+outputs against separately stored expected values. S22 and S23 re-evaluate
+frozen decision rules from saved pixels; they do not train models, search for
+new images or measure new experimental CPU timings. See the [version map](PR_CURRENT.md)
+for the correspondence with the unchanged 22-table runner.
 
 These are checks of deposited observations. Counts do not become independent
 observations when the same sources are reused across operators or panels.
@@ -132,6 +164,90 @@ python evidence/completion400/research/pr_extension/phase5/replay_confirmation_w
 Its README provides the analytic-bank and 30/40 dB commands. These inspect
 saved witnesses; they do not run the subsequent coupled-support experiment.
 
+### V9 forest, editor and fixed-deletion companions
+
+The three direct ZIPs and their registry IDs are listed in
+[PR_CURRENT.md](PR_CURRENT.md#companion-archives). Obtain them with the download
+command above, then extract each into a fresh working directory:
+
+```sh
+python -m zipfile -e archives/Forest_certificate_records.zip evidence/v9_forest
+python -m zipfile -e archives/Recent_method_comparisons.zip evidence/v9_recent
+python -m zipfile -e archives/Fixed_feature_deletion.zip evidence/v9_deletion
+```
+
+Choose destinations that do not already exist. The original ZIPs remain
+unchanged. Run the following archive-level commands from the indicated
+extracted directory; return to the repository root before using repository
+commands elsewhere in this guide.
+
+**Forest: `evidence/v9_forest/`.**
+
+```sh
+python forest_tables.py
+python audit_results.py --inputs inputs --results results
+python replay_forest_transfer.py --out replay_unchanged_v9
+```
+
+`forest_tables.py` groups the source records for Table 4 and S18–S19. The pixel
+audit re-extracts moments, all 179 non-target codes, exact source/pair costs and
+all-rival forest bounds for saved positives; it regenerates `results/audit.csv`
+in this extracted working copy. The separate transfer replay checks the 177
+unchanged affine pairs under the frozen forest and writes to a new directory.
+
+Table 4 uses the original five-second run: 60 guided and 35 unguided successes
+among the 80 additional sources. S18 truncates those streams at 65,536
+proposals. S19 reports both retained-pair and distinct-source counts for
+common-context repair. Failed sources remain in coverage denominators.
+
+**Recent comparisons: `evidence/v9_recent/`.**
+
+```sh
+python summarize.py
+python audit_affine.py --s4 reviewer_forest/inputs/S4_foret_disjointe.zip --reviewer reviewer_forest
+python replay_forest.py reviewer_forest
+python replay_domains.py
+```
+
+`summarize.py` reconstructs S20 and S21 and rewrites `comparison.json` in the
+working copy. The two pixel replays check saved affine trajectories and forest
+witnesses. `replay_domains.py` checks the stored S22 domain counts and radii;
+omit `--write` to preserve its distributed CSVs. The box and segment tests
+permit different patterns of non-target variation and must remain distinct.
+
+The local ECED/SCE adaptations are evaluated on the frozen project classifier.
+Their records do not reproduce the original systems' semantic-quality
+benchmarks. The later CatCMA timing comparison records 61 guided successes,
+not the original run's 60. Its matched-proposal and CPU-budget results are
+separate comparisons. The archive's `train.py`, `generate.py` and
+`forest_compare.py` launch new training or generation; they are not part of
+these saved-evidence checks.
+
+**Fixed deletion: `evidence/v9_deletion/`.**
+
+```sh
+python verify_deletion.py --out reproduced_v9
+```
+
+This self-contained check reads `inputs.npz` and `provenance.json`, re-extracts
+moments and deployed codes from each saved RGB pair, verifies costs and class
+margins, and checks all 16 fixed radial subsets on each of four sets. Its 64
+subset checks compare grouping by deployed codes with grouping by complete
+raw tensors. It writes `table_S23.csv`, `subsets.csv` and `pairs.csv` to the new
+output directory.
+
+S23 uses the original 25 affine quartet, 60 guided forest, 177 affine CPU and
+35 unguided forest pairs. It counts reproducible decisions on those retained
+images. It does not estimate source coverage, new-data accuracy or the
+performance of a fitted decoder. The 177 pairs represent 64 sources, and the
+two forest sets share sources and some images. The 61 guided successes from
+the later timing comparison are not substituted into this test.
+
+The archive README files contain optional input reconstruction and fresh-search
+commands. Their older internal titles are preserved as provenance. Running a
+new search or neural model is a separate operation with the documented
+checkpoint, dependency and timing requirements.
+
 ## 4. Fixed-interface ViT evidence and execution scope
 
 ```sh
@@ -141,15 +257,21 @@ python reproduce/verify_vit_saved.py --archives archives --out reproduced/vit_sa
 This separate command checks the deposited interface/oracle and execution
 evidence. Its receipt states which stored objects were read and which
 consistency checks passed; it makes no new neural calls. The table-level
-aggregation and intervals remain available with `--table 5`.
+aggregation and intervals remain available with `--table 6`.
 
-Table 5 is reconstructed from all 400 primary source records. The consolidated
+Table 6 is reconstructed from all 400 primary source records. The consolidated
 GPU audit, light records, supplement index/object archives, frozen protocol and
 selected ImageNetV2 source files support deeper checks of the representation,
 teacher-label oracle, query order and paired execution costs. Its interface is
 the specified ordered pair of canonical float32 patch-embedding means, with
 exact byte equality; the certificate concerns deterministic decoders of that
 fixed interface.
+
+Table 6b now replays both recorded cost rows: **4.431% fewer teacher-image
+evaluations** and **−19.770% relative saving in elapsed GPU-run time**. The
+negative saving means that elapsed time increased. Both rows and their paired
+intervals are reconstructed from the archived source-level costs; this is not
+a new GPU timing measurement or a speedup claim.
 
 The 414 complete exhaustive floating-point score matrices are not present in
 the deposited material. Their original digests and compact label evidence
@@ -261,6 +383,6 @@ evaluation, which is not claimed by the table check.
 
 All experimental CPU and host elapsed phase times in the tables are the
 original recorded measurements. Repeating an experiment on another machine
-produces new timings. A replay's own runtime is not substituted into the paper.
-In particular, fewer teacher-image evaluations in Table 5 accompany increased
+produces new timings. A replay's own runtime is not substituted into the archived result.
+In particular, fewer teacher-image evaluations in Table 6 accompany increased
 host elapsed phase time; the result is not a GPU speedup claim.

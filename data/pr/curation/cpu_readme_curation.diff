@@ -1,0 +1,21 @@
+--- original/PR_Experiences_CPU_2026-12-09/README.md
++++ public/PR_Experiences_CPU_2026-12-09/README.md
+@@ -25,12 +25,12 @@
+ procedure in the remaining case of each panel. These data do not establish a
+ general distortion improvement or broad domain generalization.
+ 
+-The French report is available as `RAPPORT_EXPERIMENTAL.md` and
+-`RAPPORT_EXPERIMENTAL.pdf`. Ready-to-integrate English text and exact insertion
+-locations are in `equal_cpu_work/MANUSCRIPT_INSERT.tex` and `INTEGRATION_NOTE.md`;
+-the isolated compiled fragments are in `manuscript_fragments/`. They have not
+-been inserted into the unchanged baseline manuscript. This supplemental archive
+-is supplied separately; no new public repository release is implied.
++The French results report is available as `RAPPORT_EXPERIMENTAL.md` and
++`RAPPORT_EXPERIMENTAL.pdf`. Unpublished manuscript insertion text, compiled
++fragments and editorial integration instructions are omitted from this public
++experimental copy. `PUBLIC_CURATION.json` identifies every omission and binds
++the unchanged experimental members. Historical execution receipts retain their
++original provenance; this document curation does not rerun an experiment.
+ 
+ `equal_cpu_work/PROTOCOL_CLARIFICATIONS.md` explains the final budget grid and
+ the initial, non-operative 60-second field retained in the transfer identity

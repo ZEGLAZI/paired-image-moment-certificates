@@ -1,0 +1,416 @@
+{
+  "status": "PASS",
+  "scope": "Reconstruct all 29 current PR tables (6 main tables and S1--S23).\n\nThe legacy pr_tables.py interface and its expected values remain unchanged.\nIts calculators are reused, with legacy main Tables 4 and 5 mapped to current\nTables 5 and 6. Table 6 also reconstructs elapsed time with the same archived\nbootstrap plan as the query-count row. The three new companions supply main\nTable 4 and Tables S18--S23. Their unchanged aggregation/replay scripts run in\ntemporary directories, after verification of the complete archive checksums.\n\nThese are saved-record checks, not new experiments. S22 and S23 re-extract\nmeasurements from saved pixels and rescore frozen heads. No training, image\nsearch, teacher inference, or new experiment timing is performed.",
+  "tables": {
+    "4": {
+      "columns": [
+        "Sources",
+        "Unguided",
+        "Forest-guided",
+        "Guided only",
+        "Unguided only"
+      ],
+      "labels": [
+        "CIFAR-10",
+        "CIFAR-10.1, initial",
+        "CIFAR-10.1, additional"
+      ],
+      "values": [
+        [
+          50,
+          21,
+          36,
+          15,
+          0
+        ],
+        [
+          20,
+          7,
+          15,
+          8,
+          0
+        ],
+        [
+          80,
+          35,
+          60,
+          25,
+          0
+        ]
+      ]
+    },
+    "S18": {
+      "columns": [
+        "Sources",
+        "Unguided",
+        "Forest-guided"
+      ],
+      "labels": [
+        "CIFAR-10",
+        "CIFAR-10.1, initial",
+        "CIFAR-10.1, additional"
+      ],
+      "values": [
+        [
+          50,
+          17,
+          36
+        ],
+        [
+          20,
+          6,
+          13
+        ],
+        [
+          80,
+          28,
+          57
+        ]
+      ]
+    },
+    "S19": {
+      "columns": [
+        "Pairs",
+        "Eligible sources",
+        "Forest pairs",
+        "Forest sources",
+        "Original order, both heads: pairs",
+        "Original order, both heads: sources"
+      ],
+      "labels": [
+        "CIFAR-10",
+        "CIFAR-10.1",
+        "Total"
+      ],
+      "values": [
+        [
+          123,
+          46,
+          32,
+          22,
+          6,
+          5
+        ],
+        [
+          54,
+          18,
+          17,
+          8,
+          2,
+          2
+        ],
+        [
+          177,
+          64,
+          49,
+          30,
+          8,
+          7
+        ]
+      ]
+    },
+    "S20": {
+      "columns": [
+        "Direct annotated",
+        "Budgeted",
+        "Exact match",
+        "Exact + box-certified"
+      ],
+      "labels": [
+        "Four-site quartet",
+        "ECED, CIFAR adaptation",
+        "SCE, CIFAR adaptation"
+      ],
+      "values": [
+        [
+          null,
+          48,
+          48,
+          25
+        ],
+        [
+          193,
+          125,
+          0,
+          0
+        ],
+        [
+          200,
+          200,
+          0,
+          0
+        ]
+      ]
+    },
+    "S21": {
+      "columns": [
+        "2,048 proposals",
+        "8,192 proposals",
+        "Five CPU seconds"
+      ],
+      "labels": [
+        "Unguided",
+        "CatCMA with Margin",
+        "Forest-guided"
+      ],
+      "values": [
+        [
+          12,
+          18,
+          35
+        ],
+        [
+          21,
+          35,
+          40
+        ],
+        [
+          23,
+          39,
+          61
+        ]
+      ]
+    },
+    "S22": {
+      "columns": [
+        "Quartet",
+        "ECED",
+        "SCE"
+      ],
+      "labels": [
+        "Budgeted annotated switch",
+        "Identical non-target codes",
+        "Box, epsilon=0",
+        "Box, epsilon=0.001",
+        "Segment, epsilon=0",
+        "Segment, epsilon=0.001"
+      ],
+      "values": [
+        [
+          48,
+          125,
+          200
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          25,
+          0,
+          0
+        ],
+        [
+          48,
+          5,
+          0
+        ],
+        [
+          25,
+          2,
+          0
+        ]
+      ]
+    },
+    "S23": {
+      "columns": [
+        "Removed TL",
+        "Removed TR",
+        "Removed BL",
+        "Removed BR",
+        "Retained 0",
+        "Retained 1",
+        "Retained 2",
+        "Retained 3",
+        "Retained 4"
+      ],
+      "labels": [
+        "Affine, 25 quartets",
+        "Forest, 60 guided",
+        "Affine, 177 CPU pairs",
+        "Forest, 35 unguided"
+      ],
+      "values": [
+        [
+          8,
+          7,
+          4,
+          6,
+          25,
+          33,
+          40,
+          46,
+          50
+        ],
+        [
+          22,
+          22,
+          14,
+          2,
+          60,
+          82,
+          104,
+          118,
+          120
+        ],
+        [
+          43,
+          24,
+          65,
+          45,
+          177,
+          242,
+          287,
+          330,
+          354
+        ],
+        [
+          10,
+          10,
+          10,
+          5,
+          35,
+          45,
+          55,
+          65,
+          70
+        ]
+      ]
+    },
+    "S17": {
+      "labels": [
+        "CIFAR-10 (50 sources), 1s",
+        "CIFAR-10 (50 sources), 5s",
+        "CIFAR-10 (50 sources), 15s",
+        "CIFAR-10 (50 sources), 30s",
+        "CIFAR-10 (50 sources), 60s",
+        "CIFAR-10 (50 sources), 180s",
+        "CIFAR-10.1 (20 sources), 1s",
+        "CIFAR-10.1 (20 sources), 5s",
+        "CIFAR-10.1 (20 sources), 15s",
+        "CIFAR-10.1 (20 sources), 30s",
+        "CIFAR-10.1 (20 sources), 60s",
+        "CIFAR-10.1 (20 sources), 180s"
+      ],
+      "columns": [
+        "CPU cap (s)",
+        "Reference",
+        "Coupled",
+        "Difference (pp)",
+        "Paired 95% lower",
+        "Paired 95% upper"
+      ],
+      "values": [
+        [
+          1.0,
+          37.0,
+          37.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          40.0,
+          39.0,
+          -2.0,
+          -6.0,
+          0.0
+        ],
+        [
+          15.0,
+          40.0,
+          39.0,
+          -2.0,
+          -6.0,
+          0.0
+        ],
+        [
+          30.0,
+          40.0,
+          39.0,
+          -2.0,
+          -6.0,
+          0.0
+        ],
+        [
+          60.0,
+          40.0,
+          41.0,
+          2.0,
+          0.0,
+          6.0
+        ],
+        [
+          180.0,
+          40.0,
+          46.0,
+          12.0,
+          4.0,
+          20.0
+        ],
+        [
+          1.0,
+          13.0,
+          13.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          14.0,
+          13.0,
+          -5.0,
+          -10.0,
+          0.0
+        ],
+        [
+          15.0,
+          14.0,
+          13.0,
+          -5.0,
+          -10.0,
+          0.0
+        ],
+        [
+          30.0,
+          14.0,
+          13.0,
+          -5.0,
+          -10.0,
+          0.0
+        ],
+        [
+          60.0,
+          14.0,
+          15.0,
+          5.0,
+          -5.0,
+          15.0
+        ],
+        [
+          180.0,
+          14.0,
+          18.0,
+          20.0,
+          10.0,
+          30.0
+        ]
+      ]
+    }
+  },
+  "input_sha256": {
+    "Fixed_feature_deletion.zip": "db940e4bcd1400ff92fce09b20ae4038ae4dbac03e54ff376feb692470393abe",
+    "Forest_certificate_records.zip": "64d7a40b8c880ec0e2b05f2fc68f71600abfecdd9ba444b17f7d117982aca645",
+    "PR_Experiences_CPU_2026-12-09.zip": "460019849e0b046e8fd016fc2fe0033d9e9f155a6d703ff30556674f9a77c985",
+    "Recent_method_comparisons.zip": "8691df40c2ce7211697fee315f6cbe432ec239c54ed03450ad76189ba354383d"
+  },
+  "checked_table_count": 8
+}

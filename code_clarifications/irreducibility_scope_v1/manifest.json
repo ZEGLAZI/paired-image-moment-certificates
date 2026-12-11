@@ -4,8 +4,8 @@
   "new_inference_calls": 0,
   "files": {
     "code_clarifications/irreducibility_scope_v1/README.md": {
-      "sha256": "25e7d29aa2abe5e9811a24dedad8351ab78b4629bad57e28461a9919f34bd4a6",
-      "bytes": 4143
+      "sha256": "8c9db67089e027da6650b40796bf58d832f363f673c621ddfd042d1ff7a7defc",
+      "bytes": 5976
     },
     "code_clarifications/irreducibility_scope_v1/annotated/audit_new_extension_positives.py": {
       "sha256": "b3b1079bb0913e3485df754546d3801b2fa5f63e0e3294283f61a7fdaf2f95fc",
@@ -24,12 +24,8 @@
       "bytes": 6950
     },
     "code_clarifications/irreducibility_scope_v1/check_branch_scope.py": {
-      "sha256": "d326f2cf84c284d3a4c04cadaa6c1200d9b69c77f819ec0c4b71a89a78383895",
-      "bytes": 11049
-    },
-    "code_clarifications/irreducibility_scope_v1/construction.tex.scope.diff": {
-      "sha256": "b0937de5e58a720ef2ae7411b53939443d3c1b17719ae61765d192c2c604b0a5",
-      "bytes": 2891
+      "sha256": "b61f8d905db459153345403ef35215103cb8eccba409720a4d0d1f668fbefcdf",
+      "bytes": 11967
     },
     "code_clarifications/irreducibility_scope_v1/documentary_string_changes.json": {
       "sha256": "c4e45900d4536840f5986534467f807ad05b95a89abca9959705b43f9702d4ee",
@@ -39,21 +35,9 @@
       "sha256": "bdda9ec00c25d3308d02f5e2c76c49803693185116e1818d6d16e93f83432437",
       "bytes": 2224
     },
-    "code_clarifications/irreducibility_scope_v1/manuscript_before/construction.tex": {
-      "sha256": "6cdd297c00ea32b66e3ee16354a53ddff4fdf3471de544477131723259b1f223",
-      "bytes": 7107
-    },
-    "code_clarifications/irreducibility_scope_v1/manuscript_before/native_realizability_proofs.tex": {
-      "sha256": "376a4e90659295c771edfa32fa8db7f48596a4be9580ea0c3293274582856e4c",
-      "bytes": 18129
-    },
     "code_clarifications/irreducibility_scope_v1/manuscript_scope_checks.json": {
       "sha256": "7a972db0d792c20c11eee03d9c6d808b0dda9b2e3eca619e2f475e1f3186f8bf",
       "bytes": 767
-    },
-    "code_clarifications/irreducibility_scope_v1/native_realizability_proofs.tex.scope.diff": {
-      "sha256": "b1f323fa004908aeff47523208a16cff4b382f0acc3dad34cdb5394d67cf4fdf",
-      "bytes": 3234
     },
     "code_clarifications/irreducibility_scope_v1/original/MANIFEST_SHA256.json": {
       "sha256": "1ca2a9c8e76e789ce80d635628086f127b7273bd23a9a2ba4441431fd10f1824",
@@ -84,24 +68,14 @@
       "bytes": 7225
     },
     "code_clarifications/irreducibility_scope_v1/prepare_annotations.py": {
-      "sha256": "f03a39690641bfdb2b83ce6c45df5a66e04db9f5d87eac42b1f6b65c5e0ca667",
-      "bytes": 8226
+      "sha256": "c805b983b1761b99cbff9355038b2d52f94e96e92d0a413f1db9a59fc1f36052",
+      "bytes": 9872
     },
     "code_clarifications/irreducibility_scope_v1/structured_trade_certificate.py.documentation.diff": {
       "sha256": "188ae87647f91e6004fcfcf44a8effbd1b757b2938a86f0c19bd93888d578ae9",
       "bytes": 3831
-    },
-    "validation/IRREDUCIBILITY_REVIEW_RESPONSE.md": {
-      "sha256": "0ab142a57c5d6927ed7f479b71d2194e1cd61609689c3ae0cf42092b4e4faee2",
-      "bytes": 8491
-    },
-    "sources/sections/construction.tex": {
-      "sha256": "c58a6f8b7cc73153a870f64ea1d15ee1b62d9c8b0696816a684fa6fc2f6a6a60",
-      "bytes": 7387
-    },
-    "sources/supplement_parts/native_realizability_proofs.tex": {
-      "sha256": "aeb75b4a88868cbffb3c702904b60d36fd4058cf50b9279d922ee6abbbab1e46",
-      "bytes": 18930
     }
-  }
+  },
+  "manuscript_files_distributed": false,
+  "historical_receipts_preserved": true
 }

@@ -96,4 +96,4 @@ The original commands and frozen identities are in `equal_cpu_work/REPRODUCE_EQU
 
 The archived grid is 1, 5, 15, 30, 60 and 180 CPU seconds per source, with 30 seconds primary. Different processors may reach different search states within the same ceiling. A new search therefore produces new execution records, whose witnesses can be checked by the separate pixel verifier.
 
-The archive's integration notes describe its original preparation stage. The current manuscript is the consolidated edition under `paper/`, and this guide provides its repository entry points. The archive's scientific code, protocols and observations retain their recorded byte identities.
+The public comparison package contains the code, frozen protocols and observations for these checks. Editorial integration notes and manuscript excerpts are excluded from this public copy. The scientific files retain their recorded byte identities; the [curation receipt](../data/pr/curation/cpu_companion_public_curation.json) records the packaging changes and original archive identity. The [V9 version map](PR_CURRENT.md) identifies the current result-table interface.

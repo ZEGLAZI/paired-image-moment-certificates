@@ -4,6 +4,8 @@ Standard library only. Does not import either historical audit module, load
 images or weights, search for image candidates, or evaluate a classifier.
 Recomputes the small algebraic conditions from the saved response tables and
 checks that the documentary copies preserve executable numerical logic.
+No manuscript is required. Optional private-file hashes are recorded separately
+and do not constitute a manuscript-text validation.
 """
 from __future__ import annotations
 
@@ -202,6 +204,8 @@ def review_record(bank, index, record):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, default=Path('reproduced/branch_scope.json'))
+    parser.add_argument('--private-manuscript-root', type=Path,
+                        help='Optional private LaTeX root; record two file hashes only, not text-check results.')
     args = parser.parse_args()
     if args.out.exists():
         raise FileExistsError('Choose a new output path: ' + str(args.out))
@@ -236,7 +240,13 @@ def main():
             if record["status"] == "CERTIFIED_IRREDUCIBLE_STRUCTURED":
                 records.append(review_record(bank, index, record))
     assert len(records) == 7
-    root = HERE.parents[1]
+    manuscript_hashes = {}
+    if args.private_manuscript_root is not None:
+        manuscript_hashes = {
+            name: sha256(args.private_manuscript_root / name) for name in (
+                "sections/construction.tex",
+                "supplement_parts/native_realizability_proofs.tex")
+        }
     report = {
         "status": "PASS_BRANCH_PRESERVING_STRUCTURED_CERTIFICATES_AND_DOCUMENTARY_LOGIC_PARITY",
         "scope": "Seven saved active response trades; no cross-branch transfer assertion",
@@ -251,11 +261,10 @@ def main():
         "historical_modules_executed": False,
         "historical_source_and_results_modified": False,
         "historical_common_response_augmentation_only_read_and_proof_reviewed": True,
-        "new_manuscript_sha256": {
-            name: sha256(root / name) for name in (
-                "sources/sections/construction.tex",
-                "sources/supplement_parts/native_realizability_proofs.tex")
-        },
+        "new_manuscript_sha256": manuscript_hashes,
+        "manuscript_documentation_status": (
+            "PRIVATE_FILE_HASHES_RECORDED_ONLY" if manuscript_hashes else "NOT_REQUESTED"),
+        "manuscript_text_checks_performed": False,
         "review_program_sha256": sha256(Path(__file__)),
         "annotation_preparer_sha256": sha256(HERE / "prepare_annotations.py"),
         "cpu_seconds_for_bounded_check": time.process_time() - start,

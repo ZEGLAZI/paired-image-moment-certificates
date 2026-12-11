@@ -1,8 +1,9 @@
 # Branch membership in the structured irreducibility certificate
 
-This clarification accompanies the revision of Section `sec:irreducibility`
-and Supplementary Section `supp:structured-irreducibility`. It changes no
-numerical method, saved witness, historical certificate or validation result.
+This clarification records the scope of the structured irreducibility test.
+Its bounded mathematical check requires only the public Python and JSON files
+in this directory. It changes no numerical method, saved witness, historical
+certificate or validation result.
 
 ## The certified property
 
@@ -30,13 +31,15 @@ modules; they must not be interpreted as certifying cross-branch transfers.
   arithmetic, control flow, stopping rules and numerical constants remain
   unchanged.
 - `*.documentation.diff` shows the complete changes to both Python modules.
-- `manuscript_before/` and `*.scope.diff` preserve the two previous TeX fragments
-  and show their exact corrections.
 - `extraction_receipt.json` binds the original ZIP and extracted members.
 - `documentary_string_changes.json` explicitly lists the four allowed string
   changes in the driver. This whitelist is used in the AST comparison.
-- `branch_scope_review_receipt.json` records the actual bounded review and
-  its input/output code hashes.
+- `branch_scope_review_receipt.json` preserves the historical bounded review
+  and its input/output code hashes.
+- `manuscript_scope_checks.json` preserves the historical documentary checks.
+  Its manuscript hashes and pass status concern that earlier review. They are
+  not results of a new public-script run. The manuscript files and their TeX
+  diffs are not distributed here.
 
 The original modules and JSON results remain unchanged. The annotated modules
 are documentary counterparts of the archived modules, not a new experimental
@@ -74,9 +77,39 @@ read and its branch-preserving scope clarified; its additional rank minors
 were not rerun by this small check. It makes no claim to revalidate the
 classifier's image extraction, margins or source-distortion checks.
 
-The optional `prepare_annotations.py` script reconstructs the documentary
-copies and diffs from the preserved originals. It executes neither module.
+The optional `prepare_annotations.py` script reconstructs the Python
+documentary copies and diffs from the preserved originals. It executes neither
+module and writes to a new directory, leaving the distributed `original/`,
+`annotated/` and historical receipts unchanged:
 
-## Public entry point (9 December 2026)
+```bash
+python prepare_annotations.py --out reproduced/annotations
+```
 
-The bounded checker accepts `--out reproduced/branch_scope.json` and refuses to replace an existing output. This portability change affects receipt placement only; all certificate calculations and the stored original/annotated modules are unchanged. The two manuscript files whose hashes are recorded are supplied under `sources/`.
+The displayed output path is also the default. Existing output directories
+are never replaced. Python reconstruction is the complete default operation;
+no manuscript path is inferred from the repository.
+
+## Public entry point
+
+The bounded checker accepts `--out reproduced/branch_scope.json` and refuses
+to replace an existing output. With no private inputs, the receipt records
+`manuscript_documentation_status: NOT_REQUESTED`, an empty
+`new_manuscript_sha256` mapping, and `manuscript_text_checks_performed: false`.
+The seven certificate checks and documentary Python logic comparison still
+run in full.
+
+For a separate private record, `check_branch_scope.py` accepts
+`--private-manuscript-root PATH`. The directory must contain
+`sections/construction.tex` and
+`supplement_parts/native_realizability_proofs.tex`. This option records only
+their SHA-256 fingerprints, with status `PRIVATE_FILE_HASHES_RECORDED_ONLY`;
+it does not claim to validate manuscript text.
+
+Generating private manuscript diffs with `prepare_annotations.py` requires
+both `--private-manuscript-before-root PATH` (containing the two earlier TeX
+files by basename) and `--private-manuscript-root PATH` (the layout above).
+The diffs are written under `--out`. With neither private input, the helper
+generates no manuscript diff and reports `NOT_REQUESTED`. Supplying only one
+of the two private inputs is an error. Diff generation itself is not a
+manuscript-text validation.

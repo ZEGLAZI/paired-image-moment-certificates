@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "scope": "Reconstruct all 29 current PR tables (6 main tables and S1--S23).\n\nThe legacy pr_tables.py interface and its expected values remain unchanged.\nIts calculators are reused, with legacy main Tables 4 and 5 mapped to current\nTables 5 and 6. Table 6 also reconstructs elapsed time with the same archived\nbootstrap plan as the query-count row. The three new companions supply main\nTable 4 and Tables S18--S23. Their unchanged aggregation/replay scripts run in\ntemporary directories, after verification of the complete archive checksums.\n\nThese are saved-record checks, not new experiments. S22 and S23 re-extract\nmeasurements from saved pixels and rescore frozen heads. No training, image\nsearch, teacher inference, or new experiment timing is performed.",
+  "tables": {
+    "5": {
+      "labels": [
+        "Constructed cell",
+        "573, cell0",
+        "651, cell2"
+      ],
+      "columns": [
+        "Contrast patches",
+        "SourceSSE A",
+        "SourceSSE B",
+        "PairSSE",
+        "Winner A",
+        "Winner B"
+      ],
+      "values": [
+        [
+          32,
+          32,
+          32,
+          128,
+          1,
+          1
+        ],
+        [
+          4,
+          15742,
+          16070,
+          13000,
+          8,
+          3
+        ],
+        [
+          12,
+          45040,
+          44760,
+          19200,
+          9,
+          0
+        ]
+      ]
+    },
+    "6a": {
+      "labels": [
+        "Constant teacher",
+        "Nonconstant capable",
+        "Incompatible",
+        "Ineligible"
+      ],
+      "columns": [
+        "Count",
+        "Share of400 (%)"
+      ],
+      "values": [
+        [
+          350.0,
+          87.5
+        ],
+        [
+          17.0,
+          4.25
+        ],
+        [
+          28.0,
+          7.0
+        ],
+        [
+          5.0,
+          1.25
+        ]
+      ]
+    },
+    "6b": {
+      "columns": [
+        "Relative saving (%)",
+        "95% lower",
+        "95% upper"
+      ],
+      "labels": [
+        "Image evaluations",
+        "Elapsed GPU time"
+      ],
+      "values": [
+        [
+          4.431,
+          2.865,
+          6.137
+        ],
+        [
+          -19.77,
+          -21.821,
+          -17.504
+        ]
+      ]
+    }
+  },
+  "input_sha256": {
+    "IJCV_GPU_V2_Audit_Consolide_Preuves_et_Code_2026_12_08.zip": "6ad0ab526d74e99a14b2b86fe974c00f504c09beb43b8e848f27804b35c430cf",
+    "PR_Realisation_Native_Code_et_Certificats.zip": "e52a43f2da0d0ff19862805f1f08413a0a7700412b90eb3d68879bbfbde0f488"
+  },
+  "checked_table_count": 2
+}

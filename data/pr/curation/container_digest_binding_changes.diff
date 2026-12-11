@@ -1,0 +1,35 @@
+--- forest/original/run_study.py
++++ forest/public/run_study.py
+@@ -28,7 +28,7 @@
+ DATA=None
+ OUT=None
+ SIGNATURES={"S4_foret_disjointe.zip":"9c938265f64a70f0100de202f13956347d3382b3d3bae9a52543f701689e95b5",
+-            "PR_Experiences_CPU_2026-12-09.zip":"6333564145df4eaa6e345bd675cacfb80107d878e99539ee5cf19424b9c873dc"}
++            "PR_Experiences_CPU_2026-12-09.zip":"460019849e0b046e8fd016fc2fe0033d9e9f155a6d703ff30556674f9a77c985"}
+ 
+ 
+ def sha(b):
+
+--- forest/original/replay_forest_transfer.py
++++ forest/public/replay_forest_transfer.py
+@@ -18,7 +18,7 @@
+ 
+ S4_SHA = "31cae9f47877fa1a59f64aba6631044425ed3b591b9a8f675bb9ce2a78cffca5"
+ S4_SUBSET_SHA = "9c938265f64a70f0100de202f13956347d3382b3d3bae9a52543f701689e95b5"
+-COMPANION_SHA = "6333564145df4eaa6e345bd675cacfb80107d878e99539ee5cf19424b9c873dc"
++COMPANION_SHA = "460019849e0b046e8fd016fc2fe0033d9e9f155a6d703ff30556674f9a77c985"
+ FOREST_SHA = "e17195957119de53ed299e7a05394573b19e6b5869aac1b60a9f738694ffc4a9"
+ AUDIT_SHA = "6e2e375634268ef5ece23d1bd22b4a358ba94bba4156762420e44ffe53964feb"
+ COMPANION = "PR_Experiences_CPU_2026-12-09.zip"
+
+--- recent/original/reviewer_forest/run_study.py
++++ recent/public/reviewer_forest/run_study.py
+@@ -28,7 +28,7 @@
+ DATA=None
+ OUT=None
+ SIGNATURES={"S4_foret_disjointe.zip":"9c938265f64a70f0100de202f13956347d3382b3d3bae9a52543f701689e95b5",
+-            "PR_Experiences_CPU_2026-12-09.zip":"6333564145df4eaa6e345bd675cacfb80107d878e99539ee5cf19424b9c873dc"}
++            "PR_Experiences_CPU_2026-12-09.zip":"460019849e0b046e8fd016fc2fe0033d9e9f155a6d703ff30556674f9a77c985"}
+ 
+ 
+ def sha(b):

@@ -21,3 +21,4 @@ __pycache__/
 /sources/*.fls
 /sources/*.xdv
 /reproduced_*.json
+/pr_v9_table_replay.json
