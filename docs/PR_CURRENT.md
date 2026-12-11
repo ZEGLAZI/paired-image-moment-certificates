@@ -10,6 +10,7 @@ This page identifies the V9 code and stored records for **Moment-Matched Image P
 | V9 code-and-records inventory | [`data/pr/V9_CODE_RECORDS.json`](../data/pr/V9_CODE_RECORDS.json) |
 | Four V9 companion digests | [`data/pr/submission_v9.sha256`](../data/pr/submission_v9.sha256) |
 | V9 integration verification | [`reproduce/verified_runs/2026-12-11-v9/`](../reproduce/verified_runs/2026-12-11-v9/) |
+| Complete public reproduction | [`reproduce/verified_runs/2026-12-11-public/`](../reproduce/verified_runs/2026-12-11-public/) |
 
 Adding the forest, recent-method and deletion companions makes existing evidence accessible under the V9 result identifiers. Their scientific data, programs and numerical results are preserved. Public packaging excludes manuscript excerpts and records the exclusions in curation receipts; the repository update does not add a new experimental campaign.
 

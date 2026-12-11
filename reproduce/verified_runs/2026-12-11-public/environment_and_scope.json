@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "tested_commit": "05faf5c83b1ea321344d1355cf43b78bfd0ef5a2",
+  "input_origin": "Fresh public GitHub checkout and documented download command; no private archive cache",
+  "python": "Python 3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "pip_check": "No broken requirements found.",
+  "requirements_sha256": "7f5ba503e1cace8f7df79d6d2bc49d6e5472ab9e6e9a5eaf6cd4a515b29296a2",
+  "downloaded_archive_count": 22,
+  "downloaded_archive_bytes": 1039282545,
+  "table_input_archive_count": 16,
+  "checked_table_count": 29,
+  "checked_numeric_blocks": 31,
+  "checked_cells": 577,
+  "numeric_cells": 576,
+  "absent_cells": 1,
+  "command": [
+    "python",
+    "reproduce/pr_v9_tables.py",
+    "--archives",
+    "archives_v9",
+    "--all",
+    "--json",
+    "reproduced_v9_tables_final.json"
+  ],
+  "exit_code": 0,
+  "receipt_sha256": "e18d1765e547e3daf670c55414af1e1056ffba8b2eaf75dbe555177a9cc7bab8",
+  "scope": "Saved-record reconstruction, including the pixel/domain checks implemented in S22/S23; no new training, image search, teacher inference or experimental timing."
+}
