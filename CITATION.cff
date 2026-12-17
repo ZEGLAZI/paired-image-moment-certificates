@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these programs or experimental records, please cite this repository and identify the Git revision and packages used."
 type: software
+version: "9.8"
 title: "Moment-Matched Image Pairs: Exact Native Construction and Decision Certificates"
 authors:
   - family-names: Zeglazi
@@ -8,12 +9,13 @@ authors:
   - family-names: Rziza
     given-names: Mohammed
 abstract: >-
-  Research code and deposited records in evidence edition V9 for pairs of
+  Research code and deposited records in evidence edition V9.8 for pairs of
   native 8-bit RGB images with matching pooled affine-response moments through
   order three. The common moments may differ from those of the source.
   Includes conditional minimax constructions, realization
   obstructions, finite decision-degree and fixed-summary fidelity certificates,
-  table reconstruction, and stored-trace verification. Numerical guarantees
+  feature deletion, refitted forests, conditional feature evaluation,
+  table reconstruction and stored-trace verification. Numerical guarantees
   apply to the explicitly defined measurement chains and intervention domains
   documented by the supplied code and frozen experimental protocols.
 repository-code: "https://github.com/ZEGLAZI/paired-image-moment-certificates"

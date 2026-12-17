@@ -1,5 +1,8 @@
 # Reconstructing the V9 result tables
 
+> Historical V9 numbering. For V9.8 use the [current reproduction guide](V98.md). It maps the retained studies and the five additional experiments to their inputs.
+
+
 This guide covers the code and stored evidence for **Moment-Matched Image Pairs:
 Exact Native Construction and Decision Certificates**, evidence edition V9.
 The current result identifiers are `1`–`6` and `S1`–`S23`. Historical archives

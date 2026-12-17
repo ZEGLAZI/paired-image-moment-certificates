@@ -1,5 +1,8 @@
 # Reproducing the V9 code and stored evidence
 
+> Historical V9 numbering. For V9.8 use the [current reproduction guide](../reproduce/V98.md). It maps the retained studies and the five additional experiments to their inputs.
+
+
 Run the commands below from the repository root using Python 3.12. Keep
 downloaded ZIPs unchanged and choose new working and output directories for each replay.
 The current result identifiers are 1–6 and S1–S23; this guide uses

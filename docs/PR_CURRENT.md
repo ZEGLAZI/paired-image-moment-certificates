@@ -1,4 +1,7 @@
-# Current code and evidence: V9
+# V9 code and evidence
+
+> Historical V9 numbering. For V9.8 use the [current reproduction guide](../reproduce/V98.md). It maps the retained studies and the five additional experiments to their inputs.
+
 
 This page identifies the V9 code and stored records for **Moment-Matched Image Pairs: Exact Native Construction and Decision Certificates**, by Oussama Zeglazi and Mohammed Rziza.
 

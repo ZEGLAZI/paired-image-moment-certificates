@@ -2,13 +2,37 @@
 
 **Oussama Zeglazi and Mohammed Rziza**
 
-Research code and archived experimental records, **V9 evidence edition**. The programs construct and audit pairs of native 8-bit RGB images with matching pooled affine-response moments through degree three. They check source and inter-image costs, deployed feature equality and class margins.
+Research code and experimental records, **V9.8**. We construct pairs of 8-bit RGB images that agree in mixed response moments through order three. The programs check the changes in the pixel values, the protected features and the predicted classes. They also test which subsets of the radial inputs can preserve the decisions of a fixed classifier.
 
-[V9 evidence and version map](docs/PR_CURRENT.md) · [Reproduction guide](docs/REPRODUCING.md) · [Table-to-code map](reproduce/PR_TABLE_MAP.md) · [Citation](CITATION.cff)
+[Reproduction guide and table map](reproduce/V98.md) · [Data manifest](data/pr/v98.json) · [Citation](CITATION.cff)
 
-The current verification interface covers **29 result tables**, identified as `1`–`6` and `S1`–`S23`. The V9 repository update exposes existing records through that numbering; it does not introduce newly run experiments.
+## Check a feature deletion
 
-## Implementation and checks
+From a full checkout with Python 3.12, run
+
+```sh
+python reproduce/v98.py --example
+```
+
+This example uses only the standard library. The program groups 1,064 observations by the retained integer codes for all 16 choices of the four radial inputs. At 95% required agreement, only one of the 15 proper subsets remains possible. The maximum is a bound on these observations. Retraining a classifier on the original labels is a separate experiment.
+
+## Check the records
+
+```sh
+python -m pip install -r reproduce/requirements-v98.txt
+python reproduce/v98.py --all --work reproduction
+```
+
+Use a new working directory. This checks 6 main and 29 supplementary tables, including the original source counts, the integer decision witnesses, predictions of 30 refitted forests and the records of conditional measurements. The first run may download earlier data archives. Use `--extended` in place of `--all` for the five additional studies without those downloads.
+
+The [guide](reproduce/V98.md) separates table checks, verification from pixels, repeated proposal streams, training and timing. Third-party images and checkpoints are subject to their own terms. To cite a computation, record the Git commit, archive hashes, software versions and command.
+
+## Prior evidence
+
+The earlier commands remain available for reproducing V9, which uses a different numbering scheme. See the [V9 guide](docs/REPRODUCING.md), [V9 table map](reproduce/PR_TABLE_MAP.md) and [V9 archive index](docs/PR_CURRENT.md).
+
+<details>
+<summary>V9 implementation and archived workflows</summary>
 
 - **Native construction.** The stored constructors operate on integer images with explicit source and inter-image budgets. Common lower-order measurements match between the two variants and may differ from those of their source.
 - **Conditional cost and proof checks.** Coupled projection and context-preserving placement have fixed-family scopes. Geometric and integer-kernel verification programs replay the archived proof objects for their stated domains.
@@ -111,3 +135,5 @@ The main implementation of the native constructor is supplied in the `native` ar
 Use [CITATION.cff](CITATION.cff) and identify the Git revision and experimental packages used. Original datasets, pretrained checkpoints and bundled third-party components retain their provider terms and citations. No project-wide software license is declared in this repository.
 
 For scientific or reproduction questions, [open an issue](https://github.com/ZEGLAZI/paired-image-moment-certificates/issues) with the table or certificate identifier, the command, and the relevant environment details.
+
+</details>

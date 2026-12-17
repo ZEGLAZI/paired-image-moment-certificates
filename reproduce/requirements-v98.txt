@@ -1,0 +1,4 @@
+# Archived results and the V9 pixel verification tools, Python 3.12
+-r requirements-pr.txt
+numba==0.65.1
+llvmlite==0.47.0
